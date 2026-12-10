@@ -1,0 +1,406 @@
+{
+  "scenario": "Open file:// #library, render 16 catalog links, open #zigu until first engraved measure, play and collect 3 s of requestAnimationFrame callbacks. New Edge profile per sample, OS file caches retained; 1024x768, DPR 1, headless software compositing, system-default audio, automatic playback permission.",
+  "cpu": "AMD Ryzen 9 9955HX 16-Core Processor           ",
+  "os": "Windows 11 Home China 10.0.26300",
+  "ramBytes": 33483362304,
+  "browser": "Edg/158.0.4370.45",
+  "medians": {
+    "old": {
+      "catalogPaintMs": 693,
+      "songPaintMs": 862,
+      "playReadyMs": 104,
+      "librarySourceBytes": 227574262,
+      "libraryMemory.jsUsedBytes": 762548,
+      "libraryMemory.externalBackingBytes": 486322,
+      "scoreMemory.jsUsedBytes": 7909632,
+      "playbackMemory.jsUsedBytes": 23401872,
+      "playbackFrameIntervals.p50Ms": 16.699999999999818,
+      "playbackFrameIntervals.p95Ms": 16.799999999999272,
+      "playbackFrameIntervals.maxMs": 16.800000000000182,
+      "playbackFrameIntervals.framesOver33_4ms": 0
+    },
+    "next": {
+      "catalogPaintMs": 131,
+      "songPaintMs": 862,
+      "playReadyMs": 79,
+      "librarySourceBytes": 720464,
+      "libraryMemory.jsUsedBytes": 740608,
+      "libraryMemory.externalBackingBytes": 545931,
+      "scoreMemory.jsUsedBytes": 7330700,
+      "playbackMemory.jsUsedBytes": 21614900,
+      "playbackFrameIntervals.p50Ms": 16.699999999999818,
+      "playbackFrameIntervals.p95Ms": 16.799999999999727,
+      "playbackFrameIntervals.maxMs": 16.800000000000182,
+      "playbackFrameIntervals.framesOver33_4ms": 0
+    },
+    "single": {
+      "catalogPaintMs": 1044,
+      "songPaintMs": 943,
+      "playReadyMs": 88,
+      "librarySourceBytes": 218179064,
+      "libraryMemory.jsUsedBytes": 789616,
+      "libraryMemory.externalBackingBytes": 546038,
+      "scoreMemory.jsUsedBytes": 7339320,
+      "playbackMemory.jsUsedBytes": 21623988,
+      "playbackFrameIntervals.p50Ms": 16.699999999999818,
+      "playbackFrameIntervals.p95Ms": 16.700000000000728,
+      "playbackFrameIntervals.maxMs": 16.800000000000182,
+      "playbackFrameIntervals.framesOver33_4ms": 0
+    }
+  },
+  "samples": [
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "old",
+      "catalogPaintMs": 693,
+      "songPaintMs": 862,
+      "playReadyMs": 109,
+      "librarySourceBytes": 227574262,
+      "libraryFiles": [
+        "原版.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 762548,
+        "externalBackingBytes": 486322,
+        "domNodes": 4939
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7909632,
+        "externalBackingBytes": 8553382,
+        "domNodes": 11762
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 23416748,
+        "externalBackingBytes": 11332544,
+        "domNodes": 11762
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.4999999999995,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.700000000000728,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "next",
+      "catalogPaintMs": 132,
+      "songPaintMs": 862,
+      "playReadyMs": 92,
+      "librarySourceBytes": 720464,
+      "libraryFiles": [
+        "index.html",
+        "interface.css",
+        "runtime.js"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 740596,
+        "externalBackingBytes": 545931,
+        "domNodes": 3885
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7330700,
+        "externalBackingBytes": 8613683,
+        "domNodes": 10820
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21614900,
+        "externalBackingBytes": 11392747,
+        "domNodes": 10820
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.5000000000005,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.799999999999727,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "single",
+      "catalogPaintMs": 556,
+      "songPaintMs": 943,
+      "playReadyMs": 87,
+      "librarySourceBytes": 218179064,
+      "libraryFiles": [
+        "合唱练习台_2.0_单文件.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 789616,
+        "externalBackingBytes": 546038,
+        "domNodes": 4941
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7339812,
+        "externalBackingBytes": 8613836,
+        "domNodes": 11876
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21624264,
+        "externalBackingBytes": 11392994,
+        "domNodes": 11876
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.5,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.700000000000728,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "next",
+      "catalogPaintMs": 129,
+      "songPaintMs": 932,
+      "playReadyMs": 72,
+      "librarySourceBytes": 720464,
+      "libraryFiles": [
+        "index.html",
+        "interface.css",
+        "runtime.js"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 740608,
+        "externalBackingBytes": 545931,
+        "domNodes": 3885
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7344164,
+        "externalBackingBytes": 8613683,
+        "domNodes": 10820
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21616592,
+        "externalBackingBytes": 11392678,
+        "domNodes": 10820
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.5,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.799999999999727,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "single",
+      "catalogPaintMs": 1044,
+      "songPaintMs": 830,
+      "playReadyMs": 235,
+      "librarySourceBytes": 218179064,
+      "libraryFiles": [
+        "合唱练习台_2.0_单文件.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 789604,
+        "externalBackingBytes": 546038,
+        "domNodes": 4941
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7339320,
+        "externalBackingBytes": 8613836,
+        "domNodes": 11876
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21623988,
+        "externalBackingBytes": 11392994,
+        "domNodes": 11876
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.5999999999995,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.700000000000728,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "old",
+      "catalogPaintMs": 571,
+      "songPaintMs": 873,
+      "playReadyMs": 104,
+      "librarySourceBytes": 227574262,
+      "libraryFiles": [
+        "原版.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 762548,
+        "externalBackingBytes": 486322,
+        "domNodes": 4939
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7898528,
+        "externalBackingBytes": 8553382,
+        "domNodes": 11762
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 23395568,
+        "externalBackingBytes": 11332534,
+        "domNodes": 11762
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.5,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.799999999999272,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "single",
+      "catalogPaintMs": 1129,
+      "songPaintMs": 970,
+      "playReadyMs": 88,
+      "librarySourceBytes": 218179064,
+      "libraryFiles": [
+        "合唱练习台_2.0_单文件.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 789616,
+        "externalBackingBytes": 546038,
+        "domNodes": 4941
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7338100,
+        "externalBackingBytes": 8613836,
+        "domNodes": 11876
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21615172,
+        "externalBackingBytes": 11393064,
+        "domNodes": 11876
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.6,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.700000000000728,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "old",
+      "catalogPaintMs": 1097,
+      "songPaintMs": 829,
+      "playReadyMs": 96,
+      "librarySourceBytes": 227574262,
+      "libraryFiles": [
+        "原版.html"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 762548,
+        "externalBackingBytes": 486322,
+        "domNodes": 4939
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7909828,
+        "externalBackingBytes": 8553382,
+        "domNodes": 11762
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 23401872,
+        "externalBackingBytes": 11332475,
+        "domNodes": 11762
+      },
+      "playbackFrameIntervals": {
+        "frames": 180,
+        "measuredMs": 3000,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.799999999999727,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    },
+    {
+      "browser": "Edg/158.0.4370.45",
+      "mode": "next",
+      "catalogPaintMs": 131,
+      "songPaintMs": 807,
+      "playReadyMs": 79,
+      "librarySourceBytes": 720464,
+      "libraryFiles": [
+        "index.html",
+        "interface.css",
+        "runtime.js"
+      ],
+      "libraryMemory": {
+        "jsUsedBytes": 740608,
+        "externalBackingBytes": 545931,
+        "domNodes": 3885
+      },
+      "scoreMemory": {
+        "jsUsedBytes": 7329396,
+        "externalBackingBytes": 8613683,
+        "domNodes": 10820
+      },
+      "playbackMemory": {
+        "jsUsedBytes": 21613656,
+        "externalBackingBytes": 11392746,
+        "domNodes": 10820
+      },
+      "playbackFrameIntervals": {
+        "frames": 181,
+        "measuredMs": 3016.6,
+        "p50Ms": 16.699999999999818,
+        "p95Ms": 16.799999999999727,
+        "maxMs": 16.800000000000182,
+        "framesOver33_4ms": 0
+      },
+      "errors": []
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "原版.html",
+      "bytes": 227574262,
+      "modifiedUtc": "2026-12-02T06:43:54.830Z",
+      "sha256": "048e63264f4b1c4b62ce77706dcb437704f8bfb0b1334850ac26bd61cf7109c9"
+    },
+    {
+      "name": "index.html",
+      "bytes": 80825,
+      "modifiedUtc": "2026-12-02T09:46:25.983Z",
+      "sha256": "92fe27cb6d2db465cf70add58c8922a444bef143ee74545448df76ad34adafc3"
+    },
+    {
+      "name": "runtime.js",
+      "bytes": 544958,
+      "modifiedUtc": "2026-12-02T09:46:25.981Z",
+      "sha256": "bf6890e5e3cb0748ea14074092a6e7520e99ee3b54fe839daeec2175dcf3f3f4"
+    },
+    {
+      "name": "interface.css",
+      "bytes": 94681,
+      "modifiedUtc": "2026-12-02T09:46:25.983Z",
+      "sha256": "5590dbf9a22708588737f8137c8b53d320fab5b1978d5db0cf8ec95217ffc149"
+    },
+    {
+      "name": "合唱练习台_2.0_单文件.html",
+      "bytes": 218179064,
+      "modifiedUtc": "2026-12-02T09:46:28.409Z",
+      "sha256": "f2f6e251aef80378c6d2214b1b277bea296967f9634403dc2c0f908a68e82b3a"
+    }
+  ]
+}

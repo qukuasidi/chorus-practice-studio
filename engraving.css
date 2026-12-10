@@ -1,0 +1,22 @@
+
+.engraved-viewport {
+  background: #fffdf7;
+  border-radius: 11px;
+  touch-action: pan-x pan-y;
+  scrollbar-color: #a2b5ad #f0f4eb;
+}
+.engraved-viewport .score-rail { position: relative; contain: layout size; }
+.engraved-canvas { position: absolute; pointer-events: none; }
+.engraving-help:has(#engraving-help[hidden]) { display: none; }
+.engraving-help {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  color: #385c54;
+  margin: .6rem .9rem .2rem;
+  font-size: .86rem;
+}
+.arr-engraving { margin: .6rem 0; }
+.arr-engraving .score-viewport { height: 150px; min-height: 120px; border: 1px solid #d7e2d9; }
+.arr-engraving .arr-toolbar span { color: #385c54; font-size: .86rem; }

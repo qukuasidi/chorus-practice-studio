@@ -1,0 +1,2351 @@
+{
+  "sourceBytes": 227574262,
+  "sourceSha256": "048e63264f4b1c4b62ce77706dcb437704f8bfb0b1334850ac26bd61cf7109c9",
+  "resources": [
+    {
+      "path": "assets/asha/import-01.png",
+      "type": "image/png",
+      "id": "choir-file-0",
+      "bytes": 136273,
+      "sha256": "e75426efbd285fa20dc22acb9a147ae839cc22fb6fdd33337539d5055827863e"
+    },
+    {
+      "path": "assets/asha/import-02.png",
+      "type": "image/png",
+      "id": "choir-file-1",
+      "bytes": 162432,
+      "sha256": "10f753bac8eae176f4ecef4edec15821ee101824c8a02c755f88c3e7e00c1162"
+    },
+    {
+      "path": "assets/asha/import-03.png",
+      "type": "image/png",
+      "id": "choir-file-2",
+      "bytes": 177921,
+      "sha256": "3fb893672cc213a0aed5d373068e7cb1d0d0a155d434d652576fd0ec7e47bac4"
+    },
+    {
+      "path": "assets/asha/import-04.png",
+      "type": "image/png",
+      "id": "choir-file-3",
+      "bytes": 123887,
+      "sha256": "bceaae56e874d3664e76216423b6ac0e04945eacdf33f8a874e331ac6c06af60"
+    },
+    {
+      "path": "assets/asha/import-05.png",
+      "type": "image/png",
+      "id": "choir-file-4",
+      "bytes": 131587,
+      "sha256": "7292e1ca99ec858bfffda7a3a8db87318eb80901ab5e2d3fbcb7a18c11557da9"
+    },
+    {
+      "path": "assets/asha/import-06.png",
+      "type": "image/png",
+      "id": "choir-file-5",
+      "bytes": 126485,
+      "sha256": "3c9ba67613e1e771e4dd1bc9240a962485a304b0edfcce728e3bf5d64ccd9618"
+    },
+    {
+      "path": "assets/asha/import-07.png",
+      "type": "image/png",
+      "id": "choir-file-6",
+      "bytes": 131716,
+      "sha256": "e4418720583cf6de5239cd592bbfb27fa553037ab8ca7e0f33592b8a6c7bea4f"
+    },
+    {
+      "path": "assets/asha/import-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-7",
+      "bytes": 2753,
+      "sha256": "a6e21a47bb2f2b63395ea542f9a77fafdd097965ca71d7bf4b2f465a43814106"
+    },
+    {
+      "path": "assets/asha/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-8",
+      "bytes": 1632,
+      "sha256": "869f7197bfa1e46f59963fc7eb8e9f1cc2fe97a067c949f6c82e0d226db29af1"
+    },
+    {
+      "path": "assets/asha/recheck.csv",
+      "type": "text/csv",
+      "id": "choir-file-9",
+      "bytes": 96805,
+      "sha256": "4cfc8e5b42175f66d60a617a71d80b4288f0bc9f51d5ec1186b27a7cc888561c"
+    },
+    {
+      "path": "assets/asha/recheck.html",
+      "type": "text/html",
+      "id": "choir-file-10",
+      "bytes": 1690,
+      "sha256": "9cd306365054b9c4d8a986898c00437ab9950f8cb029d0ce3fa38a86e77363a1"
+    },
+    {
+      "path": "assets/asha/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-11",
+      "bytes": 1254406,
+      "sha256": "b8e56066b4517755473ef93c75405dc2b39f9748d05ee9985bfb473012093139"
+    },
+    {
+      "path": "assets/asha/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-12",
+      "bytes": 115169,
+      "sha256": "02540344af715d750e0da9f01b0bf0b5d2940e91b93ca1043ad313c31113fe88"
+    },
+    {
+      "path": "assets/asha/speech-marks.csv",
+      "type": "text/csv",
+      "id": "choir-file-13",
+      "bytes": 2982,
+      "sha256": "71abd4bc5f84c6ba0b7c93524c074fa75759ca33bd026e439f23e47f1325d573"
+    },
+    {
+      "path": "assets/caidiao/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-14",
+      "bytes": 1834,
+      "sha256": "4500dc584a94512150edc893f7cc85ca044ac3046cb0636ab5ace480977771eb"
+    },
+    {
+      "path": "assets/caidiao/lyrics-notation-review.html",
+      "type": "text/html",
+      "id": "choir-file-15",
+      "bytes": 1502,
+      "sha256": "b2230799c6cec83b1ad9129cd809d2a5173cf4089e87a38b22e5674e9f07a81b"
+    },
+    {
+      "path": "assets/caidiao/lyrics-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-16",
+      "bytes": 77704,
+      "sha256": "e833f0e42d5f641ae1c8542d3bc33ef8835363b22e96d401eac68e94b0c96cb9"
+    },
+    {
+      "path": "assets/caidiao/notation-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-17",
+      "bytes": 57024,
+      "sha256": "e25bd3474ae028ab686818fa007ac2e4d7d1766a6275d06626cef203bc754f2e"
+    },
+    {
+      "path": "assets/caidiao/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-18",
+      "bytes": 100471,
+      "sha256": "3725363601b2d8fb5cde7c4719b6fd53d2f5a8cf1a17de83ad0d86c9e9d03ede"
+    },
+    {
+      "path": "assets/caidiao/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-19",
+      "bytes": 103676,
+      "sha256": "cef934f63bfb7a7b5fe40598809b9184561ebf8c18b7da1f36f9aef1f7672846"
+    },
+    {
+      "path": "assets/caidiao/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-20",
+      "bytes": 96925,
+      "sha256": "31235bd6c4df1ae2fb104449a54d7f1ff1164812f6f5a15e450b31e558d89c72"
+    },
+    {
+      "path": "assets/caidiao/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-21",
+      "bytes": 113094,
+      "sha256": "a39ab37ad3edb29f8c466dee3f26f2713d3e9df290f253c5f9a06b918c824948"
+    },
+    {
+      "path": "assets/caidiao/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-22",
+      "bytes": 110211,
+      "sha256": "af7fb0a1dfdc9e2e14812c56db59148c670df39865c09dd4319839ac71171f7a"
+    },
+    {
+      "path": "assets/caidiao/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-23",
+      "bytes": 115915,
+      "sha256": "67a7c77d9076ebbf79e5c0e33f4c747f1f2069cb088b2f7f46704b8930cb70cd"
+    },
+    {
+      "path": "assets/caidiao/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-24",
+      "bytes": 117978,
+      "sha256": "dc0ffcb3b407a1a5eaaf21137e8801ba8a9f721e06fe64e8f3df572ea0f98dba"
+    },
+    {
+      "path": "assets/caidiao/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-25",
+      "bytes": 124632,
+      "sha256": "50d07d128d2d660522791fda9eb9eef01eaf9fc892233640853ee97567de04dc"
+    },
+    {
+      "path": "assets/caidiao/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-26",
+      "bytes": 155178,
+      "sha256": "db1c76e30fd396aa00b7f7b1839f30cf74e0d42a2d04eb66be522859ca9c3cc6"
+    },
+    {
+      "path": "assets/caidiao/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-27",
+      "bytes": 253157,
+      "sha256": "9cec0a8fddb94d780d8426931247d26b961982b94e20c46a32c3927ac68dcf2b"
+    },
+    {
+      "path": "assets/caidiao/score-review-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-28",
+      "bytes": 2166,
+      "sha256": "39ffb5b2629e12ec56e6e19ee2ab6ba48bd966ea4dff57183f20913af8bdbeb7"
+    },
+    {
+      "path": "assets/caidiao/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-29",
+      "bytes": 572544,
+      "sha256": "8d6bf056b6047134e9965c5a38937a9b68c9436fc96287b13e0dfc056dbedfe0"
+    },
+    {
+      "path": "assets/caidiao/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-30",
+      "bytes": 250931,
+      "sha256": "ea53bc925117e4c538663c1e4115d7cd5897f326b76357261b49ab45892a26b3"
+    },
+    {
+      "path": "assets/caidiao/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-31",
+      "bytes": 111479,
+      "sha256": "9164a6e31d6fb4e770b20fdb41e47f0ca8144944752a3560e3a207ea238a9440"
+    },
+    {
+      "path": "assets/catalog.js",
+      "type": "text/javascript",
+      "id": "choir-file-32",
+      "bytes": 4986,
+      "sha256": "c72727f3a46cb86bbb3975ba2890e5877aac513e80dc44ba28ab6ae9619e4350"
+    },
+    {
+      "path": "assets/chorus/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-33",
+      "bytes": 1848,
+      "sha256": "6f558b17d695dd3b9470a680c7989f3e65ed728f4d572b9f50df2bd8128a18bc"
+    },
+    {
+      "path": "assets/chorus/lyrics-verified.csv",
+      "type": "text/csv",
+      "id": "choir-file-34",
+      "bytes": 78285,
+      "sha256": "2f2714fc5082069feff04755b2162c80a0d2f740253e281bd37aad421ac472d0"
+    },
+    {
+      "path": "assets/chorus/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-35",
+      "bytes": 86773,
+      "sha256": "feaef9b3f3583afb4e832f9e2abd577607379c6ce09097c8bfb6f9a99d838375"
+    },
+    {
+      "path": "assets/chorus/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-36",
+      "bytes": 109739,
+      "sha256": "d8e0269ac05ff2bc3d309c5c66d495d459fc3c817135bc5443f89e07627a6f27"
+    },
+    {
+      "path": "assets/chorus/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-37",
+      "bytes": 120954,
+      "sha256": "2d56e989da01e16be3eb43562c4e378584f3e063ef61a88a93142838fff73fbc"
+    },
+    {
+      "path": "assets/chorus/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-38",
+      "bytes": 143240,
+      "sha256": "4b0e62d029dfee0d7f41c5ce57890dd0d60fbfc1e5b20ec7134c89a9b3d6182f"
+    },
+    {
+      "path": "assets/chorus/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-39",
+      "bytes": 136856,
+      "sha256": "062222d65f1ece83e41e3f8298f858307d956fd716cee80c383b677cdd13bb7e"
+    },
+    {
+      "path": "assets/chorus/page-10.png",
+      "type": "image/png",
+      "id": "choir-file-40",
+      "bytes": 118833,
+      "sha256": "da8cbb2c8eacf42134e62ebc93d9a465fd5bcef6851082febb0e515d8817e5e8"
+    },
+    {
+      "path": "assets/chorus/page-11.png",
+      "type": "image/png",
+      "id": "choir-file-41",
+      "bytes": 107057,
+      "sha256": "27e71ac2ad9afc364d298231e83b7b39fa2ce33c5dad9cf8a8fd45b5102419d0"
+    },
+    {
+      "path": "assets/chorus/page-12.png",
+      "type": "image/png",
+      "id": "choir-file-42",
+      "bytes": 112706,
+      "sha256": "458deecabf6affc99d89570e6bc74723efeece91adb46b822be212f649ac9412"
+    },
+    {
+      "path": "assets/chorus/page-13.png",
+      "type": "image/png",
+      "id": "choir-file-43",
+      "bytes": 118960,
+      "sha256": "2e26621c60d54f8f9792fca6a342a0f431686fc218dd1c50a4e45846c7c08087"
+    },
+    {
+      "path": "assets/chorus/page-14.png",
+      "type": "image/png",
+      "id": "choir-file-44",
+      "bytes": 98812,
+      "sha256": "3d7636c283ba26e009ba284503e79ec9a501f51117740259e18fd90c3d79eb5b"
+    },
+    {
+      "path": "assets/chorus/page-15.png",
+      "type": "image/png",
+      "id": "choir-file-45",
+      "bytes": 138476,
+      "sha256": "e23c0fc3345b6170721c51cf4724e510a034d7a5b7721444b3e74b0eafde30d8"
+    },
+    {
+      "path": "assets/chorus/page-16.png",
+      "type": "image/png",
+      "id": "choir-file-46",
+      "bytes": 134502,
+      "sha256": "8bea2553656a518ee584a8323d677673bc789e947470259e9d25d3edfb19d562"
+    },
+    {
+      "path": "assets/chorus/page-17.png",
+      "type": "image/png",
+      "id": "choir-file-47",
+      "bytes": 98960,
+      "sha256": "f54c9f304eec8647100564f03f19c3345e9512b4f2972b6bb9868f57ff7ee319"
+    },
+    {
+      "path": "assets/chorus/page-18.png",
+      "type": "image/png",
+      "id": "choir-file-48",
+      "bytes": 114579,
+      "sha256": "8796c586a7a5c10a9d34143f64c94d327204f4428a02ea4ea53a16eef96ce8fd"
+    },
+    {
+      "path": "assets/chorus/page-19.png",
+      "type": "image/png",
+      "id": "choir-file-49",
+      "bytes": 135533,
+      "sha256": "cafe833ba05486d131b36352b9e76a7baa70d05472a31abf82af883353a03833"
+    },
+    {
+      "path": "assets/chorus/page-20.png",
+      "type": "image/png",
+      "id": "choir-file-50",
+      "bytes": 55392,
+      "sha256": "a575ed070c10cc08fa9aafc153ea9060b4c2901898c03af59bd75dca7c30c909"
+    },
+    {
+      "path": "assets/chorus/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-51",
+      "bytes": 192270,
+      "sha256": "2655834b000919f7c22d8014cf1980af19ace6a8cc767a7b3738fd2370241dac"
+    },
+    {
+      "path": "assets/chorus/score-source-review.html",
+      "type": "text/html",
+      "id": "choir-file-52",
+      "bytes": 1506,
+      "sha256": "fcfe5aa7742eb1fcf8c96781effe5e85127a6c70cb1f32cddcb8ebd3cfcad830"
+    },
+    {
+      "path": "assets/chorus/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-53",
+      "bytes": 12476213,
+      "sha256": "ba06f023e7e212ccb43119ea63db35a8ecce8a1f140993e56de4a77be92c8c9f"
+    },
+    {
+      "path": "assets/chorus/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-54",
+      "bytes": 264568,
+      "sha256": "c8843238de7f123eb08eccdc0ff9c75cf17dbfd580a11324b334a108735d2a1d"
+    },
+    {
+      "path": "assets/chorus/symbols-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-55",
+      "bytes": 3330,
+      "sha256": "057a276664b16f4922093e58df6524791d89dccd41725506691d2f52652cd9d6"
+    },
+    {
+      "path": "assets/chorus/symbols-verified.csv",
+      "type": "text/csv",
+      "id": "choir-file-56",
+      "bytes": 39502,
+      "sha256": "a6bd8e7686e6284ec0fb864de75c3aaed53d5ba12c489b76b0213de9741175e1"
+    },
+    {
+      "path": "assets/chorus/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-57",
+      "bytes": 184538,
+      "sha256": "ae4cad861b071afd1e08b6ff288197e85d85d7d36fde9cb41051bd5cf0d7d66b"
+    },
+    {
+      "path": "assets/dropout-audit.html",
+      "type": "text/html",
+      "id": "choir-file-58",
+      "bytes": 49023,
+      "sha256": "07f5c3d348e836c0352283f6b96d16d99505f3b59427fabdfd5b119c5a531b66"
+    },
+    {
+      "path": "assets/english/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-59",
+      "bytes": 1866,
+      "sha256": "ad8e118e22260e4bcbdfd00f24077c8b9dccb8cd0f13c725778029285eb30299"
+    },
+    {
+      "path": "assets/english/lyrics-notation-review.html",
+      "type": "text/html",
+      "id": "choir-file-60",
+      "bytes": 1536,
+      "sha256": "e905775be531697f6f20bbbf1e680bd407a9ccda09c9dae1087a32249368c4fa"
+    },
+    {
+      "path": "assets/english/lyrics-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-61",
+      "bytes": 52169,
+      "sha256": "e6acba400ffac678e1ff888efdb947a613ce9b5a6178a685868c1389d39b7645"
+    },
+    {
+      "path": "assets/english/notation-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-62",
+      "bytes": 31243,
+      "sha256": "a17d49e0775d9bd2ca0e5f6a666fb32c7c3f7b6c7c28c920e1ce327db6a896b2"
+    },
+    {
+      "path": "assets/english/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-63",
+      "bytes": 64476,
+      "sha256": "be881527b2a103e1b0c8332fb604e080e4a93abe3c96a1cee0cd6f5b3248c014"
+    },
+    {
+      "path": "assets/english/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-64",
+      "bytes": 63480,
+      "sha256": "df31b1223be31bf9cda24eeb79d9236d426e0daa98337810060f1fe418d34739"
+    },
+    {
+      "path": "assets/english/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-65",
+      "bytes": 61730,
+      "sha256": "f62e5590158a3b4e292dbf8f16ba1390e45ee15635032e7f6c6612b74a348d15"
+    },
+    {
+      "path": "assets/english/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-66",
+      "bytes": 69650,
+      "sha256": "9305bdb2bb09ce234bb997ae2c8ec65cf080988f8ed57ed7591c879afc7a78b8"
+    },
+    {
+      "path": "assets/english/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-67",
+      "bytes": 68270,
+      "sha256": "4781224ef6fc19d885722a77c9fab7711513dd3a958180b65a5928ebde14024f"
+    },
+    {
+      "path": "assets/english/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-68",
+      "bytes": 64031,
+      "sha256": "0fc012c61c888b0af2d28e50b6e88e644133106023ec9c7401b034327a759ac3"
+    },
+    {
+      "path": "assets/english/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-69",
+      "bytes": 64041,
+      "sha256": "dce9960b0d7b4df456c7ff8e1761d289e12c47b44023a5eef0d244eb0b857f79"
+    },
+    {
+      "path": "assets/english/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-70",
+      "bytes": 73985,
+      "sha256": "41116c4f554a1fd7912dbde01995ab07a519ab8134067497bf1a50e4970750ff"
+    },
+    {
+      "path": "assets/english/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-71",
+      "bytes": 66810,
+      "sha256": "bec06983ddbbaa63ecbd91a83f9636b4dd63d1a66005dae61b36ebe307710f3f"
+    },
+    {
+      "path": "assets/english/page-10.png",
+      "type": "image/png",
+      "id": "choir-file-72",
+      "bytes": 70735,
+      "sha256": "bd4afebaa3481813b75ed05e8f2da821fd669b1547da7fc8c980a6ad1fd44c3d"
+    },
+    {
+      "path": "assets/english/page-11.png",
+      "type": "image/png",
+      "id": "choir-file-73",
+      "bytes": 24327,
+      "sha256": "960f7ad3902dbd238da32ee936a70460df99fa7ddccfc4b58d14b2c2cd903d3d"
+    },
+    {
+      "path": "assets/english/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-74",
+      "bytes": 182600,
+      "sha256": "2c231f8cfe6e513edae78da0c9941d25d94faf55a7cdd7501d4b1482f48cbcd9"
+    },
+    {
+      "path": "assets/english/score-review-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-75",
+      "bytes": 1435,
+      "sha256": "3be000a4fc0003e82737b62e6e6ec8cd400190be5718b190c1679a90d65938e2"
+    },
+    {
+      "path": "assets/english/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-76",
+      "bytes": 492180,
+      "sha256": "174b3dd5aa6e94053149a191f5ea9c20857ca3c425378d127acc747ca27993c9"
+    },
+    {
+      "path": "assets/english/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-77",
+      "bytes": 134155,
+      "sha256": "c0da886258c2c7d3f90c617af731097b1e561286f2f10346fb6631a8ff3ba330"
+    },
+    {
+      "path": "assets/english/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-78",
+      "bytes": 75257,
+      "sha256": "a5e8fb52a34e9048fc7339189fbed279d8dacb7d6b71d783dee013fb894b0918"
+    },
+    {
+      "path": "assets/grass/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-79",
+      "bytes": 2035,
+      "sha256": "6e132498f1fc8d651708b9c174c7321268d21fb3f0f6a6bfaea223e359a9a7eb"
+    },
+    {
+      "path": "assets/grass/lyrics-notation-review.html",
+      "type": "text/html",
+      "id": "choir-file-80",
+      "bytes": 1516,
+      "sha256": "8c38b23f2e04b44b73cf2ff1102b4b3d73f61c82daf5a996c2d284fa4e907e81"
+    },
+    {
+      "path": "assets/grass/lyrics-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-81",
+      "bytes": 22507,
+      "sha256": "b9655ec465f480302e5d162f54537718b960a22dd87943d587e7681ee9cb25c0"
+    },
+    {
+      "path": "assets/grass/notation-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-82",
+      "bytes": 10014,
+      "sha256": "82e0f337f4f6d6f0550480a011ce89c236180994fa0c1b799ba2a868cc3119c0"
+    },
+    {
+      "path": "assets/grass/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-83",
+      "bytes": 144688,
+      "sha256": "03531296c623774e87ced4c6f8315e35c6140206ef2252caaf4d9a1d19b651c3"
+    },
+    {
+      "path": "assets/grass/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-84",
+      "bytes": 131969,
+      "sha256": "b8787e2b347b3daf9a426cb841c3615aa06f9962451512f5299d81459f6ca313"
+    },
+    {
+      "path": "assets/grass/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-85",
+      "bytes": 150148,
+      "sha256": "365d5fc78df11c9ca011842fe794bbb246f5bdf9a4034723bb3c0c34c7f65e3e"
+    },
+    {
+      "path": "assets/grass/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-86",
+      "bytes": 152828,
+      "sha256": "33727e06e935754a81443beac112a26821cbb30d955237356e52e9bd61089031"
+    },
+    {
+      "path": "assets/grass/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-87",
+      "bytes": 132724,
+      "sha256": "ee204e54df1768dd03221a528341629074f4c70fa1596afc93fd41fd870dec89"
+    },
+    {
+      "path": "assets/grass/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-88",
+      "bytes": 155447,
+      "sha256": "4207bdecf8b0d9c499e300676c97fd03964941527d684a0889fe0caaaeced6ed"
+    },
+    {
+      "path": "assets/grass/score-review-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-89",
+      "bytes": 3219,
+      "sha256": "f72355c2a82378295add2e2d8fb553d8a0a8e59d6b94e3ceb55f4b2a282d8db8"
+    },
+    {
+      "path": "assets/grass/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-90",
+      "bytes": 1079725,
+      "sha256": "468efac431dc47521470cd7b2651aac305ee38ef1dc39ec405053d7d680b2d2f"
+    },
+    {
+      "path": "assets/grass/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-91",
+      "bytes": 75061,
+      "sha256": "2617cecd17ac66c81cf3a24983335222aaa7c855bc7c13e3584d715dd48acf1d"
+    },
+    {
+      "path": "assets/grass/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-92",
+      "bytes": 34983,
+      "sha256": "d1fd9f49d94a87afd49c0a17eb26fdd73e676b0592e93e4510c9536a71f7bbdf"
+    },
+    {
+      "path": "assets/honor/import-01.png",
+      "type": "image/png",
+      "id": "choir-file-93",
+      "bytes": 137142,
+      "sha256": "ed670c0ce8ab7a216638345e89c82b2c3a01cdd098412da587c8e34507e84bbf"
+    },
+    {
+      "path": "assets/honor/import-02.png",
+      "type": "image/png",
+      "id": "choir-file-94",
+      "bytes": 145992,
+      "sha256": "6d49429712e5e69dd01258104bfdeb8560f1d5ad7a0c8bd39b345cc6bffc486d"
+    },
+    {
+      "path": "assets/honor/import-03.png",
+      "type": "image/png",
+      "id": "choir-file-95",
+      "bytes": 154724,
+      "sha256": "11aa34942073f78767a47bcb1879000feeeb7582888647c25e3275abf3f3229b"
+    },
+    {
+      "path": "assets/honor/import-04.png",
+      "type": "image/png",
+      "id": "choir-file-96",
+      "bytes": 131381,
+      "sha256": "5d451861229613993ed14bf60bb73202cbaa37867dd24bdade19eee13e572005"
+    },
+    {
+      "path": "assets/honor/import-05.png",
+      "type": "image/png",
+      "id": "choir-file-97",
+      "bytes": 155240,
+      "sha256": "72f77d7a182af96751fe171a41fd79f0322bf6dcc95c51a34b6f807dad73fed0"
+    },
+    {
+      "path": "assets/honor/import-06.png",
+      "type": "image/png",
+      "id": "choir-file-98",
+      "bytes": 141147,
+      "sha256": "3acd279a1ac38eec09a50cd047e93c74d212404ed07a56589844f375069f336d"
+    },
+    {
+      "path": "assets/honor/import-07.png",
+      "type": "image/png",
+      "id": "choir-file-99",
+      "bytes": 123301,
+      "sha256": "4d4fa670d9df9608c378fbb88c0d846e2bbc7516fb43f79a9da9d94ab00800c4"
+    },
+    {
+      "path": "assets/honor/import-08.png",
+      "type": "image/png",
+      "id": "choir-file-100",
+      "bytes": 63040,
+      "sha256": "1cedd46160889f2f01cbafe38be2ce64514264be877ee8a3f449b77400659223"
+    },
+    {
+      "path": "assets/honor/import-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-101",
+      "bytes": 2057,
+      "sha256": "ff6abac11f50fd25baf10c98cbc0b67bfa0660b5ac2e824b492fba333f5e55ff"
+    },
+    {
+      "path": "assets/honor/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-102",
+      "bytes": 1598,
+      "sha256": "ad2929b75acbe9eb7062e79b93dfbba65ca326989f34c385ee00da15485666e1"
+    },
+    {
+      "path": "assets/honor/recheck.csv",
+      "type": "text/csv",
+      "id": "choir-file-103",
+      "bytes": 84964,
+      "sha256": "06b1e725f647d53c8482bab942c17a8c441852b38054111d754130a5fe274824"
+    },
+    {
+      "path": "assets/honor/recheck.html",
+      "type": "text/html",
+      "id": "choir-file-104",
+      "bytes": 1217,
+      "sha256": "568a760d4c5c42c4a6909baf1cff0deffa91cc0f8bf5e1cbe66352c6e2a06c76"
+    },
+    {
+      "path": "assets/honor/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-105",
+      "bytes": 159916,
+      "sha256": "761ed4c5db259d5f1d640c984e8f3a271429c439ca781d4b95686ce5411a07a4"
+    },
+    {
+      "path": "assets/honor/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-106",
+      "bytes": 93928,
+      "sha256": "6b295871a82d1c7ef7624d676d7c5c24b9e6cdf8e3b788fe7a70f0d0029c088d"
+    },
+    {
+      "path": "assets/hope/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-107",
+      "bytes": 1957,
+      "sha256": "2f34d038e6e4eb1de5059f8e7650d052036a0c2e60be68c890bfe55f6e47a956"
+    },
+    {
+      "path": "assets/hope/lyrics-alignment.csv",
+      "type": "text/csv",
+      "id": "choir-file-108",
+      "bytes": 52925,
+      "sha256": "1b56ffa0eeca824b7059c309125051ea74330de2b32a03da9ae4aa7e2dfbfdef"
+    },
+    {
+      "path": "assets/hope/lyrics-questions.csv",
+      "type": "text/csv",
+      "id": "choir-file-109",
+      "bytes": 49,
+      "sha256": "c453e61bbbdfcb6fed84c598f86ccf0b956e34db20711a83ab57f6df624ff747"
+    },
+    {
+      "path": "assets/hope/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-110",
+      "bytes": 112281,
+      "sha256": "d9c17d3ce878ff29a774dc9804f8d6e450292c0061c457a725e2ef86f3c24804"
+    },
+    {
+      "path": "assets/hope/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-111",
+      "bytes": 110690,
+      "sha256": "2040990ceb844a430b65babcffe08ce3d134fc84366f676fdff7182bcb7dc4c2"
+    },
+    {
+      "path": "assets/hope/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-112",
+      "bytes": 129761,
+      "sha256": "c5368735b5fdeb132316af9b526fec94e1fab7d3732555887444e4dd55356a1d"
+    },
+    {
+      "path": "assets/hope/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-113",
+      "bytes": 123006,
+      "sha256": "4f24fe8335db634ef78a2446135dbff5a48191aa430b20c7e3a3b9691febf8e9"
+    },
+    {
+      "path": "assets/hope/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-114",
+      "bytes": 106215,
+      "sha256": "6ba277cb658cb631d3e035601e480a5d59966637f8ad531eff7ad89b33656e8a"
+    },
+    {
+      "path": "assets/hope/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-115",
+      "bytes": 105446,
+      "sha256": "04acd46903b2878e7a2d702987b3083e02c741549a2879c52b71dd32e55281d2"
+    },
+    {
+      "path": "assets/hope/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-116",
+      "bytes": 122015,
+      "sha256": "2dea4db0c2af462a583bb38d041b16b7d8525398fb867a2da4a146dd12ec2d6d"
+    },
+    {
+      "path": "assets/hope/page-10.png",
+      "type": "image/png",
+      "id": "choir-file-117",
+      "bytes": 131236,
+      "sha256": "7b1cf36dba25ce0be6addb178b3027fa394e284d3cbaeff47c980d48bc6f19f5"
+    },
+    {
+      "path": "assets/hope/page-11.png",
+      "type": "image/png",
+      "id": "choir-file-118",
+      "bytes": 126729,
+      "sha256": "80f8ad5a8e261aa3b8b8fda588ed3974b250276fb04002c8e3ec78398959856f"
+    },
+    {
+      "path": "assets/hope/page-12.png",
+      "type": "image/png",
+      "id": "choir-file-119",
+      "bytes": 130593,
+      "sha256": "f3301e8793b2f9df76c63f2235de3d3471b11f019a908c0b533c27b4b12876c7"
+    },
+    {
+      "path": "assets/hope/page-13.png",
+      "type": "image/png",
+      "id": "choir-file-120",
+      "bytes": 63071,
+      "sha256": "520076592f6985d800d971008a4860267bf82206f9eca84f0df0eb4e78d983dd"
+    },
+    {
+      "path": "assets/hope/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-121",
+      "bytes": 226065,
+      "sha256": "9b82c3279cb61f53418b606e8e33f15cdb68c7397c767205232a76ce590283d0"
+    },
+    {
+      "path": "assets/hope/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-122",
+      "bytes": 453002,
+      "sha256": "3788484179bd979a6feecc745bbb2923f3fe3a27ae194a827d4aff7f8c6758c8"
+    },
+    {
+      "path": "assets/hope/slurs-alignment.csv",
+      "type": "text/csv",
+      "id": "choir-file-123",
+      "bytes": 508,
+      "sha256": "5d6920fa999357e08e8b89d70a8e9671f065e29f73663c65382b43d350e922db"
+    },
+    {
+      "path": "assets/hope/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-124",
+      "bytes": 129458,
+      "sha256": "8ad43fb6b2fbd78ae4b17685753166badac909d6fb8bcac32f3d997be3d01d46"
+    },
+    {
+      "path": "assets/hope/symbols-alignment.csv",
+      "type": "text/csv",
+      "id": "choir-file-125",
+      "bytes": 4804,
+      "sha256": "94354499a59b409caec2c714890b3399af9923c6a5bf2fb4b9ee7f2e219a582a"
+    },
+    {
+      "path": "assets/hope/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-126",
+      "bytes": 59273,
+      "sha256": "f275b8a1d7161f9e6e8c6b3970fdb299cbc290020c56031f90758af4af123ee8"
+    },
+    {
+      "path": "assets/lead/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-127",
+      "bytes": 1759,
+      "sha256": "a560d03d8f68d99717b7a6e3018cc8b2a908a538d3dfc3f5403840a57dbc5894"
+    },
+    {
+      "path": "assets/lead/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-128",
+      "bytes": 95343,
+      "sha256": "9770d1f5964d0b8c9b1a9b69af3b42932efc7def6ebd6b1d6c7e77b9763f9b76"
+    },
+    {
+      "path": "assets/lead/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-129",
+      "bytes": 93348,
+      "sha256": "bc242e8c5157cdc67c58d9a859087752d32af074722f44431f6e8b469071723f"
+    },
+    {
+      "path": "assets/lead/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-130",
+      "bytes": 120757,
+      "sha256": "513040dc26c4e4ee41f628741dce59520b50f036d8cd4a0e40e6c03a4ea27c75"
+    },
+    {
+      "path": "assets/lead/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-131",
+      "bytes": 150215,
+      "sha256": "214c00680ee69002607b8f4c20bb649dbba56d370d222413ee3c6cabd8c481ab"
+    },
+    {
+      "path": "assets/lead/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-132",
+      "bytes": 119104,
+      "sha256": "c059db98fd1cf64b0693e03b4bdd5360e6a24ebc7ece0dc51750eb8f828a182f"
+    },
+    {
+      "path": "assets/lead/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-133",
+      "bytes": 100013,
+      "sha256": "9bd826ea5e2a60cb57f1015618cf185b613edb16481931593d7bbcfdad88d00a"
+    },
+    {
+      "path": "assets/lead/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-134",
+      "bytes": 114040,
+      "sha256": "022bcf730f3877c2a663e76bfe2d31c07797f8cf907c4949519e8f910b142454"
+    },
+    {
+      "path": "assets/lead/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-135",
+      "bytes": 129784,
+      "sha256": "c17a6f8fc8c1bcbbfdb2e9b91aeb8abe268f008c03f1648ccb15266979d59401"
+    },
+    {
+      "path": "assets/lead/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-136",
+      "bytes": 123630,
+      "sha256": "45c2b96d18f98cbf15107fdbea4ee4f86ba4b66875e6ba76005fdd08b175477f"
+    },
+    {
+      "path": "assets/lead/page-10.png",
+      "type": "image/png",
+      "id": "choir-file-137",
+      "bytes": 132061,
+      "sha256": "457e6c1610a51bd1d9388724d889862ee6fe9892a55854c055f880c3687ea239"
+    },
+    {
+      "path": "assets/lead/page-11.png",
+      "type": "image/png",
+      "id": "choir-file-138",
+      "bytes": 116086,
+      "sha256": "6fc6d9d206e84e25c2f2a5ba81aa80f04a480460ffa40d30140ef62be86af06a"
+    },
+    {
+      "path": "assets/lead/page-12.png",
+      "type": "image/png",
+      "id": "choir-file-139",
+      "bytes": 104332,
+      "sha256": "f619790673f3179d98f95a8fdf3aa006e4219137cdfda3cbf6ae9cfd32443e2c"
+    },
+    {
+      "path": "assets/lead/page-13.png",
+      "type": "image/png",
+      "id": "choir-file-140",
+      "bytes": 150676,
+      "sha256": "cbae1fcf5a38cc5a757f45a68cdca0e32c8b268e3a541bac62d10ae6c6fa5191"
+    },
+    {
+      "path": "assets/lead/piano-audit.html",
+      "type": "text/html",
+      "id": "choir-file-141",
+      "bytes": 243714,
+      "sha256": "9b5d56989c46c84bdb273302480e77ab1a3482e1d8a5ed51c64df2c3fd301cb6"
+    },
+    {
+      "path": "assets/lead/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-142",
+      "bytes": 218515,
+      "sha256": "d2c0ee36a91c8a322bda02ec20179311595403d27278e5854d3bc1f439880bfd"
+    },
+    {
+      "path": "assets/lead/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-143",
+      "bytes": 697290,
+      "sha256": "ff78dc83373a79d581b2b204ea578be0aedcce6b4d342e58a02645fa712b0eca"
+    },
+    {
+      "path": "assets/lead/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-144",
+      "bytes": 160631,
+      "sha256": "ac47046cc34bb824ba18cc8e3a69f365f7c366eeea17d11389fa6412e654efba"
+    },
+    {
+      "path": "assets/lead/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-145",
+      "bytes": 102842,
+      "sha256": "7aca310c51d5948ccd9e0cc4c446b591bf8ff93a2bf5b253018ab7a5bd7cec59"
+    },
+    {
+      "path": "assets/lead/奏法符号核验.csv",
+      "type": "text/csv",
+      "id": "choir-file-146",
+      "bytes": 4405,
+      "sha256": "e863ab17131c923c31a4458005c05c9c183731e5e2704bb001469eaabf7213ed"
+    },
+    {
+      "path": "assets/lead/歌词逐音复核.csv",
+      "type": "text/csv",
+      "id": "choir-file-147",
+      "bytes": 46879,
+      "sha256": "408f9685af6e946091b4b12546fc8fe40882d1586448ff6ba36a37dfada5d7aa"
+    },
+    {
+      "path": "assets/lead/谱面待核符号.csv",
+      "type": "text/csv",
+      "id": "choir-file-148",
+      "bytes": 146,
+      "sha256": "25b9db1ac66ab4d21e2a00cced6c756aa6020173f1a18cc8fb4a974fc84d418b"
+    },
+    {
+      "path": "assets/lyrics-review.html",
+      "type": "text/html",
+      "id": "choir-file-149",
+      "bytes": 4094,
+      "sha256": "984bc31978fb793ac6dc1a33671f17b4a9f93f96ddd6a2b1e9ae0ec3a4e6019a"
+    },
+    {
+      "path": "assets/peach/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-150",
+      "bytes": 1894,
+      "sha256": "f003120f5fb46627ad9f3fa2bccd63f69d2dd2b5fa4597813587b35e6c431b74"
+    },
+    {
+      "path": "assets/peach/lyrics-notation-review.html",
+      "type": "text/html",
+      "id": "choir-file-151",
+      "bytes": 1568,
+      "sha256": "07a6f1696a6b9fab555e170b3f30295f920b248c8475988e64e6edfaa6833f16"
+    },
+    {
+      "path": "assets/peach/lyrics-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-152",
+      "bytes": 21616,
+      "sha256": "3f69057c8b4097debae0650f2c6f9d1d75b083b962d2265c505c21d6622379ee"
+    },
+    {
+      "path": "assets/peach/notation-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-153",
+      "bytes": 17412,
+      "sha256": "b06e704569d7f185292d5ab76aef01630ab60d9070f4e1dd80c6ec6e0c4c8663"
+    },
+    {
+      "path": "assets/peach/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-154",
+      "bytes": 77961,
+      "sha256": "348b909aefa077efaee04a9ab4c3e91ace89e043deae7910499e8ef97346ec81"
+    },
+    {
+      "path": "assets/peach/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-155",
+      "bytes": 99719,
+      "sha256": "df9cdc9b0f799be61e1a08240240970cde2bfe588ef883931b2b0aa044695f48"
+    },
+    {
+      "path": "assets/peach/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-156",
+      "bytes": 106111,
+      "sha256": "38984cd43a4b9bfb8c93a8b6a94a9c117b6a6742a61cdfc00ca03d7040a1faa7"
+    },
+    {
+      "path": "assets/peach/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-157",
+      "bytes": 84239,
+      "sha256": "b1c5a2ef899f647b5b3be50a5c675064f142251cbaaf0c276c641bac66a27a1b"
+    },
+    {
+      "path": "assets/peach/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-158",
+      "bytes": 107185,
+      "sha256": "e649acfef0de95476b48b53d5261a27a714f9f399c54eac8b7b71ce48ad72f40"
+    },
+    {
+      "path": "assets/peach/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-159",
+      "bytes": 103061,
+      "sha256": "ca4475c9b5c1229b8f8c91305a0ba45fc8f879807090937769be8f34caf519b1"
+    },
+    {
+      "path": "assets/peach/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-160",
+      "bytes": 99784,
+      "sha256": "d00b1ebd1f90bad866c92f6ec27e5f3d147d9d671d03589a733001b34d59b482"
+    },
+    {
+      "path": "assets/peach/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-161",
+      "bytes": 103374,
+      "sha256": "e0249fe8b1cfae273853c8c91264e8e4f856151e84b34d43b715c7836e91e155"
+    },
+    {
+      "path": "assets/peach/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-162",
+      "bytes": 48583,
+      "sha256": "63e6a1c300941695104a712099ee98ed76832370125e2bd910e9b61abb75fbb9"
+    },
+    {
+      "path": "assets/peach/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-163",
+      "bytes": 158818,
+      "sha256": "969a5ba622da3e0abc3e45369ef03e1809faca4cb809c1bbef51fc21b6ba9822"
+    },
+    {
+      "path": "assets/peach/score-review-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-164",
+      "bytes": 1022,
+      "sha256": "be260b3f6d75aa7dc4b75da14a95961c2020eb6ea91b5523d082730a82f81d09"
+    },
+    {
+      "path": "assets/peach/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-165",
+      "bytes": 166960,
+      "sha256": "85ed769bc2aa5a971ee3ff7c9d0b54ab8690d6903cfa171b718040af8b9889c2"
+    },
+    {
+      "path": "assets/peach/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-166",
+      "bytes": 108366,
+      "sha256": "bdf9cc431135800ebdf7d9a38b6c20c5719af8d9227dacf063f3643149cd767c"
+    },
+    {
+      "path": "assets/peach/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-167",
+      "bytes": 38558,
+      "sha256": "b190a658f674bdb5a657b8b04568efe1af21d18e40c3481ce8fce8ee6f44d178"
+    },
+    {
+      "path": "assets/polaris/import-03.png",
+      "type": "image/png",
+      "id": "choir-file-168",
+      "bytes": 167838,
+      "sha256": "df8473c26cf18b693b05f550a819b617461d7e34f51c475415edb38462085779"
+    },
+    {
+      "path": "assets/polaris/import-04.png",
+      "type": "image/png",
+      "id": "choir-file-169",
+      "bytes": 177423,
+      "sha256": "d05a24a970f382da615d0aa6dc302a4ed3cb763e17e25d1a802c65b689380b6c"
+    },
+    {
+      "path": "assets/polaris/import-05.png",
+      "type": "image/png",
+      "id": "choir-file-170",
+      "bytes": 166825,
+      "sha256": "f0d5138ab8acafd3e561f6948ce353c7fa428360e31ff2829b841ceed1a732e6"
+    },
+    {
+      "path": "assets/polaris/import-06.png",
+      "type": "image/png",
+      "id": "choir-file-171",
+      "bytes": 168225,
+      "sha256": "2397d559e797abbd2a0e8a5b1ed152a2bd8ea9e96bafca257977393671162f55"
+    },
+    {
+      "path": "assets/polaris/import-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-172",
+      "bytes": 2473,
+      "sha256": "0cd0233a0e5453432ba82a60b1e25998f5b3b18da598598195a022bc1d21252a"
+    },
+    {
+      "path": "assets/polaris/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-173",
+      "bytes": 1621,
+      "sha256": "92bbc49b2a26032fbd60d73bbb97537576a57aef112b4889c85e34704229f397"
+    },
+    {
+      "path": "assets/polaris/recheck.csv",
+      "type": "text/csv",
+      "id": "choir-file-174",
+      "bytes": 27809,
+      "sha256": "9c12624a7a822097fcf12390694bbfe6d8b9cc65a679339eb31d4b28d70f3afa"
+    },
+    {
+      "path": "assets/polaris/recheck.html",
+      "type": "text/html",
+      "id": "choir-file-175",
+      "bytes": 1731,
+      "sha256": "2b5ae3bfedb68d574c4c3fb11f116674ec788fa98fef6ae200f551823204688a"
+    },
+    {
+      "path": "assets/polaris/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-176",
+      "bytes": 1705425,
+      "sha256": "2f08578ecca05998b1d2edca5191a5d2363e66df317032379ead27086eb214eb"
+    },
+    {
+      "path": "assets/polaris/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-177",
+      "bytes": 51120,
+      "sha256": "1c1488988bff76e35c96dcf8369d20b0339dbc6632b9102a1d74b34060f2b5c5"
+    },
+    {
+      "path": "assets/practice-audit.html",
+      "type": "text/html",
+      "id": "choir-file-178",
+      "bytes": 4780,
+      "sha256": "3068320624a1da565a38d1cf778149240e9436b53e226094b5eb04561081b837"
+    },
+    {
+      "path": "assets/river/Bravura-LICENSE.txt",
+      "type": "text/plain",
+      "id": "choir-file-179",
+      "bytes": 4420,
+      "sha256": "bdca252186865f3b2c0e76da4a4e335c14ba1d37f80194fca254ddfa88e84fbf"
+    },
+    {
+      "path": "assets/river/Bravura.otf",
+      "type": "font/otf",
+      "id": "choir-file-180",
+      "bytes": 889228,
+      "sha256": "cdf0f893ee1fdb64b7f6713d71ee0dcfc349c0ac01429a8e451b01a9e79f5f3b"
+    },
+    {
+      "path": "assets/river/import-02.png",
+      "type": "image/png",
+      "id": "choir-file-181",
+      "bytes": 910576,
+      "sha256": "1802a3f4d909e2207ff57783da342affd5a387f876b531df76eeaadb165361c5"
+    },
+    {
+      "path": "assets/river/import-03.png",
+      "type": "image/png",
+      "id": "choir-file-182",
+      "bytes": 938590,
+      "sha256": "9d95d7f9d333ce6f913df9053b4ffe5e31d9589690edde490149c06a7a2e14a3"
+    },
+    {
+      "path": "assets/river/import-04.png",
+      "type": "image/png",
+      "id": "choir-file-183",
+      "bytes": 1227641,
+      "sha256": "7c7b9478974794f1c2444591e8143ec10a1c3ab02c2b2efea08289c3c4f75aca"
+    },
+    {
+      "path": "assets/river/import-05.png",
+      "type": "image/png",
+      "id": "choir-file-184",
+      "bytes": 862679,
+      "sha256": "bd94874786fc4c6f8cc51315ebdd18427b8ddbbb6a505d449c9616f4f14b0e69"
+    },
+    {
+      "path": "assets/river/import-06.png",
+      "type": "image/png",
+      "id": "choir-file-185",
+      "bytes": 879738,
+      "sha256": "ad19c78ef19f1448be705a0b11b48053c2a3b7292c194aa97a4240ac4b68bda1"
+    },
+    {
+      "path": "assets/river/import-07.png",
+      "type": "image/png",
+      "id": "choir-file-186",
+      "bytes": 849049,
+      "sha256": "0e8b05d1d636705c522ce10259ed66b65d38b23f36ca4a4d362f4e0bf737f990"
+    },
+    {
+      "path": "assets/river/import-08.png",
+      "type": "image/png",
+      "id": "choir-file-187",
+      "bytes": 913961,
+      "sha256": "eaea3cceaf3c39a65f1b46f78258fb3bbb13fc0833946d99f99a9fb79e69cd4b"
+    },
+    {
+      "path": "assets/river/import-09.png",
+      "type": "image/png",
+      "id": "choir-file-188",
+      "bytes": 732016,
+      "sha256": "3c94066371f22894fd440360a004d336d30199dd509426025d4731de28763c51"
+    },
+    {
+      "path": "assets/river/import-10.png",
+      "type": "image/png",
+      "id": "choir-file-189",
+      "bytes": 1212989,
+      "sha256": "c2e95cfad507c25d84e2760432620817b2bafc0cc685ed708c412d4911fa4f7b"
+    },
+    {
+      "path": "assets/river/import-11.png",
+      "type": "image/png",
+      "id": "choir-file-190",
+      "bytes": 887228,
+      "sha256": "f27a6c8d82c7ac098a5f1a5ff5c9f1f8d113048b6e4093396c4e3a5b84bccd3b"
+    },
+    {
+      "path": "assets/river/import-12.png",
+      "type": "image/png",
+      "id": "choir-file-191",
+      "bytes": 1054177,
+      "sha256": "8e323e3b08e64ddbf8bb8504f9a5b66a5784e809915041ddc58295d1213f6b94"
+    },
+    {
+      "path": "assets/river/import-13.png",
+      "type": "image/png",
+      "id": "choir-file-192",
+      "bytes": 1129374,
+      "sha256": "045ce0ae5453b32b7f8dd59a32d1dcea853b73b5831e15f3d8ccb0ecde0564aa"
+    },
+    {
+      "path": "assets/river/import-14.png",
+      "type": "image/png",
+      "id": "choir-file-193",
+      "bytes": 751733,
+      "sha256": "80c613f07042b8fe4dc052d020c7708a436b01da2e33f894cfa620642a32a64e"
+    },
+    {
+      "path": "assets/river/import-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-194",
+      "bytes": 3048,
+      "sha256": "3ccccb3473ef72ce600c758e0919ebb1483fcfbe25e64b80f4d003bc188d53ad"
+    },
+    {
+      "path": "assets/river/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-195",
+      "bytes": 1824,
+      "sha256": "608544b1846cb85c25884c60dbb895165762cfc7715ceaba5ad793c4ebc4cf18"
+    },
+    {
+      "path": "assets/river/note-reference.csv",
+      "type": "text/csv",
+      "id": "choir-file-196",
+      "bytes": 68847,
+      "sha256": "4b597f50d95da444798a0bf0c7c1d8d57a61a63cd32084d3ecdbd79cc95079e9"
+    },
+    {
+      "path": "assets/river/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-197",
+      "bytes": 64596,
+      "sha256": "fb0b0e120955817e5ff3749d907f3ed6506b4388285513ce248e135d73004e72"
+    },
+    {
+      "path": "assets/river/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-198",
+      "bytes": 113318,
+      "sha256": "d889827db491ac765b7c317cb34d5708da32fa39990d6af2380b47e9ade26034"
+    },
+    {
+      "path": "assets/river/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-199",
+      "bytes": 110585,
+      "sha256": "c4c173b42c7467957630eca31293c75ef4f01920ef2691c03ad0aabf3665ba63"
+    },
+    {
+      "path": "assets/river/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-200",
+      "bytes": 102160,
+      "sha256": "9b2c6d175cbe172b113c406f22779c7f0b8ef692f7e8e5fe3610a568e39a80fd"
+    },
+    {
+      "path": "assets/river/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-201",
+      "bytes": 118812,
+      "sha256": "d18a612007a89e7a06466c1066fbb2fddb757bb87abf03b86d4c58d45bf618b2"
+    },
+    {
+      "path": "assets/river/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-202",
+      "bytes": 116410,
+      "sha256": "d4fb55dd1110c72e2160491b83fe846b13f1480ee2df86aa271a03d153ffc4bd"
+    },
+    {
+      "path": "assets/river/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-203",
+      "bytes": 132705,
+      "sha256": "1df976bc103a8d8303cff4236c6cceae1e6d230ce7bcce9bcc0a4191836b01cc"
+    },
+    {
+      "path": "assets/river/page-08.png",
+      "type": "image/png",
+      "id": "choir-file-204",
+      "bytes": 118946,
+      "sha256": "4b28d36c6ceb7854e2e8ebff1dc9de41fc0b42e46322ee51ca0e42aef4d7c5d1"
+    },
+    {
+      "path": "assets/river/page-09.png",
+      "type": "image/png",
+      "id": "choir-file-205",
+      "bytes": 71546,
+      "sha256": "114b002bb49242057749a72e53accb095f80e14d55c7bcb6b2930aca613bb293"
+    },
+    {
+      "path": "assets/river/piano-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-206",
+      "bytes": 205190,
+      "sha256": "8592aed940b0c5b48ecbb9946a70db04dcc469368b2118d6d9c71e46255b5058"
+    },
+    {
+      "path": "assets/river/play-order.html",
+      "type": "text/html",
+      "id": "choir-file-207",
+      "bytes": 9783,
+      "sha256": "15e408a806c81db38d0cbff1d53311cce24bcb256772b045cee4cb85d68bde2d"
+    },
+    {
+      "path": "assets/river/score-scan.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-208",
+      "bytes": 9120364,
+      "sha256": "75660c026ce63ca225114dd762a2311ccb3cec48eb6e8e52e79ce6545c55bf91"
+    },
+    {
+      "path": "assets/river/score-vocal-reference.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-209",
+      "bytes": 168457,
+      "sha256": "e3a4f86e54fc95f31cdeec128692c1f1e1a9562ce363e2c0af452a02cb37973a"
+    },
+    {
+      "path": "assets/river/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-210",
+      "bytes": 12589127,
+      "sha256": "25a0a49cf31ee19c314931e34bf0dae5451000c3c283590e0083ef3ee3501ab8"
+    },
+    {
+      "path": "assets/river/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-211",
+      "bytes": 268128,
+      "sha256": "4146a164d44ada656f9f35313eef1d748a86c28529c2271578a638eec689e211"
+    },
+    {
+      "path": "assets/river/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-212",
+      "bytes": 87619,
+      "sha256": "e0d81d79b69f258322501ea93875e2a2a9a19b05cc961ce201bc17cdaf58af5e"
+    },
+    {
+      "path": "assets/river/制谱工程.json",
+      "type": "application/json",
+      "id": "choir-file-213",
+      "bytes": 1369396,
+      "sha256": "a316ecb7cba89ccc9c87e68a4199073980d744da2018fc9a8ec838114b3fc994"
+    },
+    {
+      "path": "assets/river/练习谱.musicxml",
+      "type": "application/vnd.recordare.musicxml+xml",
+      "id": "choir-file-214",
+      "bytes": 1401482,
+      "sha256": "8f92092f0b44b0fb18e59d98dd4f4899e308ed1553f90e02add8e73bdc1f906d"
+    },
+    {
+      "path": "assets/samples/cello.js",
+      "type": "text/javascript",
+      "id": "choir-file-215",
+      "bytes": 967668,
+      "sha256": "06138bb1aad5cf4012dfd12a48bc6f88a122909ae9b1de4e6705586f4459b53f"
+    },
+    {
+      "path": "assets/samples/clarinet.js",
+      "type": "text/javascript",
+      "id": "choir-file-216",
+      "bytes": 716171,
+      "sha256": "47767920f2dc86ecc3ea84d037c1e17e714873102c62b3c92b179d38f5680d1f"
+    },
+    {
+      "path": "assets/samples/credits.html",
+      "type": "text/html",
+      "id": "choir-file-217",
+      "bytes": 1654,
+      "sha256": "b52558efbb4f8cc337b8cb19229acb221ffe26f2c406fb9bbf0f8425df48d3d4"
+    },
+    {
+      "path": "assets/samples/flute.js",
+      "type": "text/javascript",
+      "id": "choir-file-218",
+      "bytes": 712506,
+      "sha256": "ce061cb5b00e136951382475b10c98e11b4ea63f6f26f83d22b49817591977f9"
+    },
+    {
+      "path": "assets/samples/grand/36-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-219",
+      "bytes": 512030,
+      "sha256": "9942c9450372af081f17f63e9cf670605d793b0e56fdc582bf6949d8eee3bf2d"
+    },
+    {
+      "path": "assets/samples/grand/36-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-220",
+      "bytes": 512029,
+      "sha256": "2ab2421ba295c3047f48631758fd8ea891656f65b34f9b5b074251f815ac4ad3"
+    },
+    {
+      "path": "assets/samples/grand/36-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-221",
+      "bytes": 512029,
+      "sha256": "56b33a0b7abe9a23f1a15ff848a8bcb1aa53526d6807ff09a60ae0e3e5d24f0d"
+    },
+    {
+      "path": "assets/samples/grand/42-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-222",
+      "bytes": 512030,
+      "sha256": "5f6aea9047cbda16ca13285484ad95e0e65767afbe643798d98be974bddca113"
+    },
+    {
+      "path": "assets/samples/grand/42-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-223",
+      "bytes": 512029,
+      "sha256": "5564220c87bbd51b9459bc5a438528ffa231db48a8467d7c7d76b3a848fcf2bd"
+    },
+    {
+      "path": "assets/samples/grand/42-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-224",
+      "bytes": 512029,
+      "sha256": "1f536b104c772efd3c3fda7a4edae0587337ad3672379fd6ecda3b74e0b85898"
+    },
+    {
+      "path": "assets/samples/grand/48-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-225",
+      "bytes": 512030,
+      "sha256": "73260c1ff6c45bbc5f2f09d4ab7e1bf168c5629e1d7809306be69c8b0b9a7e9e"
+    },
+    {
+      "path": "assets/samples/grand/48-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-226",
+      "bytes": 512029,
+      "sha256": "18928e2bcedb328bf09f47cd2b163e32e4c8b46edefc5853774fd021dc5c2189"
+    },
+    {
+      "path": "assets/samples/grand/48-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-227",
+      "bytes": 512029,
+      "sha256": "630ecafd8c15a31a4e8b4c49a34bacb11ef5b2a4f3cfc95373143a99e14c7813"
+    },
+    {
+      "path": "assets/samples/grand/54-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-228",
+      "bytes": 512030,
+      "sha256": "6c8b1daaa855ba6697907dd1edad3292d9b5d7f2ace3873d018ce00779a345c9"
+    },
+    {
+      "path": "assets/samples/grand/54-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-229",
+      "bytes": 512029,
+      "sha256": "1787d42e8abd5d9eb81a854ab9ed1eaf3c172e6e60c005974770c6a125971c18"
+    },
+    {
+      "path": "assets/samples/grand/54-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-230",
+      "bytes": 512029,
+      "sha256": "ebcffe450edac9d12f2c26ce602ed9f7836c0988e27171e85a64eb271c813cb5"
+    },
+    {
+      "path": "assets/samples/grand/60-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-231",
+      "bytes": 512030,
+      "sha256": "80cd316a9fba70dc27c8883b50c707c9488f84d1e39daea30588399eab844a9c"
+    },
+    {
+      "path": "assets/samples/grand/60-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-232",
+      "bytes": 512029,
+      "sha256": "9cef6f5113c73fc6391d6ed6932d96403cc834375cfd6c4f3bbcc27a9d7fc8a5"
+    },
+    {
+      "path": "assets/samples/grand/60-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-233",
+      "bytes": 512029,
+      "sha256": "75249b067c9a50b0441c7b3fdd313d23b0ba2d8f6d70af4fd7ab3c096481823a"
+    },
+    {
+      "path": "assets/samples/grand/66-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-234",
+      "bytes": 512030,
+      "sha256": "80d0d66cc5c7d20d85a5820844dc9f0acffdd965ee9cad1721e0cbec31431fe5"
+    },
+    {
+      "path": "assets/samples/grand/66-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-235",
+      "bytes": 512029,
+      "sha256": "8cba41d850f43b646e17fe73a2ec687d3d453c3c0268b360ea071d269acf8540"
+    },
+    {
+      "path": "assets/samples/grand/66-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-236",
+      "bytes": 512029,
+      "sha256": "65bf25b9dbebf03a991c5bcda0d82128bd59ed9c0f87dde01a07c829cc787283"
+    },
+    {
+      "path": "assets/samples/grand/72-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-237",
+      "bytes": 512030,
+      "sha256": "7921b2457d10e30a3155c9286dd3dddd0f1de0b394cc97e073eba297863285ad"
+    },
+    {
+      "path": "assets/samples/grand/72-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-238",
+      "bytes": 512029,
+      "sha256": "a39a82eb55ad8c8f549d59a9fb304411b3f17b5881c851e442980c1a00770e7b"
+    },
+    {
+      "path": "assets/samples/grand/72-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-239",
+      "bytes": 512029,
+      "sha256": "71fd33000f27f9c502d261c199911b274c14e45714a60243a2e374635859eedc"
+    },
+    {
+      "path": "assets/samples/grand/78-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-240",
+      "bytes": 512030,
+      "sha256": "ce6b7ce4754e8d7d47e85e23a4dbd7cf9a878b36fc35b20dd1e0818386735986"
+    },
+    {
+      "path": "assets/samples/grand/78-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-241",
+      "bytes": 512029,
+      "sha256": "0ce94f2ef973c8478dcdba9c9c2ef9a43aa2fbaf2fcd6749917b551ebb0d8213"
+    },
+    {
+      "path": "assets/samples/grand/78-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-242",
+      "bytes": 512029,
+      "sha256": "2d2a67637e74a42e34f6a756430901160695c9e3f887bdc248dc4d28f186d836"
+    },
+    {
+      "path": "assets/samples/grand/84-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-243",
+      "bytes": 394846,
+      "sha256": "f947028ebfa7a907db7c8b87ed5262123baf2d80771352a224cbd1cb53e3a627"
+    },
+    {
+      "path": "assets/samples/grand/84-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-244",
+      "bytes": 318929,
+      "sha256": "1bbfccdba28d9214a266b394f41952503ff59204dbd5bde8cb5b5f93ecaadf85"
+    },
+    {
+      "path": "assets/samples/grand/84-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-245",
+      "bytes": 388529,
+      "sha256": "99fc2eb13f33bb0dd0e019317f569b9e3fa5277ac13dd20c08f58e8d3064dccb"
+    },
+    {
+      "path": "assets/samples/grand/90-15.js",
+      "type": "text/javascript",
+      "id": "choir-file-246",
+      "bytes": 371006,
+      "sha256": "d5529f2c7ed0e55e8fa1a9783f21df5d519168c97198aa018075fbf1d0b0f439"
+    },
+    {
+      "path": "assets/samples/grand/90-3.js",
+      "type": "text/javascript",
+      "id": "choir-file-247",
+      "bytes": 350085,
+      "sha256": "0b11a6fe5c4d5076f0247cdc790fe6c0145eed6dcdbb5b46d6801605e5d1c8db"
+    },
+    {
+      "path": "assets/samples/grand/90-9.js",
+      "type": "text/javascript",
+      "id": "choir-file-248",
+      "bytes": 375013,
+      "sha256": "47f38c7f2747b73d0acba5de456776771434af55c2da4cd53e14645fb53a4f06"
+    },
+    {
+      "path": "assets/samples/grand/LICENSE.txt",
+      "type": "text/plain",
+      "id": "choir-file-249",
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    },
+    {
+      "path": "assets/samples/oboe.js",
+      "type": "text/javascript",
+      "id": "choir-file-250",
+      "bytes": 636611,
+      "sha256": "b2c119ddd6074a6620c16969d7477ed9134aa616a11a982756c83a447052ae96"
+    },
+    {
+      "path": "assets/samples/organ.js",
+      "type": "text/javascript",
+      "id": "choir-file-251",
+      "bytes": 1518330,
+      "sha256": "389c0db1b630077e633b585a3be0edf2959d5c105d618c71c1323dcd8ea3d3b0"
+    },
+    {
+      "path": "assets/samples/piano.js",
+      "type": "text/javascript",
+      "id": "choir-file-252",
+      "bytes": 8512888,
+      "sha256": "9658c421cb0af6c2b7bada9767cb47ec902d92775181e2ef87876ea330783cbf"
+    },
+    {
+      "path": "assets/samples/trumpet.js",
+      "type": "text/javascript",
+      "id": "choir-file-253",
+      "bytes": 747432,
+      "sha256": "3e0491330dec1c81075f1f61863232a5f7aae79869ee947e74bcb9720731fe35"
+    },
+    {
+      "path": "assets/samples/viola.js",
+      "type": "text/javascript",
+      "id": "choir-file-254",
+      "bytes": 966014,
+      "sha256": "699f2b5d82694d385ceb2ec131759847c7338aac912662b8b26219f0e96ce2bd"
+    },
+    {
+      "path": "assets/samples/violin.js",
+      "type": "text/javascript",
+      "id": "choir-file-255",
+      "bytes": 1097646,
+      "sha256": "fad1a18fa23abeba449fb50fe07503530a775c052e17d84c4afc56e306109d51"
+    },
+    {
+      "path": "assets/studio/about.html",
+      "type": "text/html",
+      "id": "choir-file-256",
+      "bytes": 9628,
+      "sha256": "31114c921fe4fe9b94c62738158bf74cbdf8ca676d02b267d54bb315b9af3803"
+    },
+    {
+      "path": "assets/studio/choir-lines.html",
+      "type": "text/html",
+      "id": "choir-file-257",
+      "bytes": 9010,
+      "sha256": "7fd4db3531a5b4c612be955d94e1d68e5b7b97df5b811e09f580f5e098da85ec"
+    },
+    {
+      "path": "assets/studio/part-audit.html",
+      "type": "text/html",
+      "id": "choir-file-258",
+      "bytes": 28026,
+      "sha256": "c164352dc81d49c0c8a751bffa1b2a7753c586170cf124fc226059274fc79377"
+    },
+    {
+      "path": "assets/studio/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-259",
+      "bytes": 4471,
+      "sha256": "ad537d3c5d5d092aaa8479a6e1e13d1fa95a78ef071686577ab41b3ba7a10ef1"
+    },
+    {
+      "path": "assets/studio/verovio-COPYING-LESSER.txt",
+      "type": "text/plain",
+      "id": "choir-file-260",
+      "bytes": 7651,
+      "sha256": "a5681bf9b05db14d86776930017c647ad9e6e56ff6bbcfdf21e5848288dfaf1b"
+    },
+    {
+      "path": "assets/studio/verovio-COPYING.txt",
+      "type": "text/plain",
+      "id": "choir-file-261",
+      "bytes": 35148,
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+    },
+    {
+      "path": "assets/studio/verovio.js",
+      "type": "text/javascript",
+      "id": "choir-file-262",
+      "bytes": 8064247,
+      "sha256": "cc7e271895a93038e0ef91904159671e583e4995e5a94e68a506d543ed600293"
+    },
+    {
+      "path": "assets/wan/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-263",
+      "bytes": 1824,
+      "sha256": "db0332c669dea855c91581c4b6788c4ef8f2bedd203eb417fee02cb5681f9416"
+    },
+    {
+      "path": "assets/wan/lyrics-verified.csv",
+      "type": "text/csv",
+      "id": "choir-file-264",
+      "bytes": 14831,
+      "sha256": "03c758486097289d71254939f32a9ffb3433daeadd6754bb94f69b3b50399531"
+    },
+    {
+      "path": "assets/wan/page-19.png",
+      "type": "image/png",
+      "id": "choir-file-265",
+      "bytes": 88820,
+      "sha256": "26fd6185ffa059b12834aa0c573e82ab935f73f09c229dccc788a28cf0acdb4b"
+    },
+    {
+      "path": "assets/wan/page-22.png",
+      "type": "image/png",
+      "id": "choir-file-266",
+      "bytes": 68813,
+      "sha256": "d70da435938367edc3ba03b76bf68aaa6074ddadbbd6589192cb11f07a9d0e89"
+    },
+    {
+      "path": "assets/wan/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-267",
+      "bytes": 151452,
+      "sha256": "b52cada69a43ab2c74d0e3811815e9863fc6f2eab1a363859d654bffac008717"
+    },
+    {
+      "path": "assets/wan/score-source-review.html",
+      "type": "text/html",
+      "id": "choir-file-268",
+      "bytes": 1497,
+      "sha256": "565ef2c24576f8230f770a0acd0c8bca40b3811cfdfb240304c5ed49e214fff7"
+    },
+    {
+      "path": "assets/wan/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-269",
+      "bytes": 1512072,
+      "sha256": "81d0ca52b25faed53b78c56f536b14a70e58b2d5baf3fe702c0bbdf12d480999"
+    },
+    {
+      "path": "assets/wan/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-270",
+      "bytes": 64070,
+      "sha256": "ba074cb01a66214190c20502fb281eeedf4c5f4254d5df1bf9de7c893197fb99"
+    },
+    {
+      "path": "assets/wan/symbols-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-271",
+      "bytes": 495,
+      "sha256": "258d0e7b63dfab56a62e97623849837fb42aa7a8b95efe27f710a8c384c13caa"
+    },
+    {
+      "path": "assets/wan/symbols-verified.csv",
+      "type": "text/csv",
+      "id": "choir-file-272",
+      "bytes": 4723,
+      "sha256": "184dd28d0384b3de41a929324fd347388e9d628c67446ccaaa7d8f9fec992578"
+    },
+    {
+      "path": "assets/wan/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-273",
+      "bytes": 47251,
+      "sha256": "2f155ae7982bb661aed5edd4a6a95022e67528d5b92cd6ffab059d98a577888d"
+    },
+    {
+      "path": "assets/wind/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-274",
+      "bytes": 1472,
+      "sha256": "66f28f6f107183d90336c35a3117b9af728cb4efd75ec0fddb811345f1851cf2"
+    },
+    {
+      "path": "assets/wind/practice.musicxml",
+      "type": "application/vnd.recordare.musicxml+xml",
+      "id": "choir-file-275",
+      "bytes": 433006,
+      "sha256": "b6d03862137f23582f33b67dc150ad77912dba4aaa4695629ac7dc408d2f0f2b"
+    },
+    {
+      "path": "assets/wind/project.json",
+      "type": "application/json",
+      "id": "choir-file-276",
+      "bytes": 404833,
+      "sha256": "f7ff33319a5a8ec4fafe2c3938ba614fd9bd2dc94eefaa83f820377a7141a7c3"
+    },
+    {
+      "path": "assets/wind/review.html",
+      "type": "text/html",
+      "id": "choir-file-277",
+      "bytes": 1211,
+      "sha256": "06781caecac50f0d8824364e4025e3908f53501dc3523f1c57de0e88797d6fc4"
+    },
+    {
+      "path": "assets/wind/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-278",
+      "bytes": 140564,
+      "sha256": "6fcee8676c31857bde14d0f3d46e9837bedc4bd478c75d29aed290ec76462845"
+    },
+    {
+      "path": "assets/wind/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-279",
+      "bytes": 405010,
+      "sha256": "4ba29c582d9ca91ff041527a273619f9472d13ead34d07d009fad02de492a46e"
+    },
+    {
+      "path": "assets/wind/verify.csv",
+      "type": "text/csv",
+      "id": "choir-file-280",
+      "bytes": 79696,
+      "sha256": "b6fcae3da13fc54ab88b6dfa2b4f2646ad828ed79e88a33352ab3c5ceb60bdc9"
+    },
+    {
+      "path": "assets/wind/制谱工程.json",
+      "type": "application/json",
+      "id": "choir-file-281",
+      "bytes": 205277,
+      "sha256": "ca69ba36f4ac3a9537a7a107be7f2caa53cf7442c593ff3117195ec051cefb16"
+    },
+    {
+      "path": "assets/wind/练习谱.musicxml",
+      "type": "application/vnd.recordare.musicxml+xml",
+      "id": "choir-file-282",
+      "bytes": 190866,
+      "sha256": "a177e039d04c734485bf5b5ead1b992ed0aea6167205c9f2a647b0b883822b6f"
+    },
+    {
+      "path": "assets/world/divisi-review.html",
+      "type": "text/html",
+      "id": "choir-file-283",
+      "bytes": 22804,
+      "sha256": "ef6b30c3082b6bfbff143edd1b1185b99745fc2e0b188c0cf24e025ef83798f3"
+    },
+    {
+      "path": "assets/world/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-284",
+      "bytes": 2559,
+      "sha256": "23961ecec1ee08562ed35a252edfbfd12cec8016f0169aaa0c0e215ecc8793fe"
+    },
+    {
+      "path": "assets/world/lyrics-notation-review.html",
+      "type": "text/html",
+      "id": "choir-file-285",
+      "bytes": 1526,
+      "sha256": "cf969b3e53febe8066578d7ea3913d466aa1cb275818e5de268b45e0010b417b"
+    },
+    {
+      "path": "assets/world/lyrics-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-286",
+      "bytes": 38413,
+      "sha256": "35b94649b792d7a54ab249ae28905d081d0f9af6524ee0b13a62e036d1a1151c"
+    },
+    {
+      "path": "assets/world/notation-review.csv",
+      "type": "text/csv",
+      "id": "choir-file-287",
+      "bytes": 36240,
+      "sha256": "3b090c810bbc4906b5c65a8637571032a3af1bb7277b03db2511eb3c284aa8c2"
+    },
+    {
+      "path": "assets/world/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-288",
+      "bytes": 81312,
+      "sha256": "bd3411c6d1f62a2c6175c17fffdfbd1fab7efc57c457d0595a33c9e1acfe3d60"
+    },
+    {
+      "path": "assets/world/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-289",
+      "bytes": 103256,
+      "sha256": "2c38e02b2400a2fb9bdfba0b5962204c29bef2ac585afeac53cea8f9f9c97a0a"
+    },
+    {
+      "path": "assets/world/page-03.png",
+      "type": "image/png",
+      "id": "choir-file-290",
+      "bytes": 131417,
+      "sha256": "956207f676ce12b7f066e18a5d6988808db6997e0f1ffa8c0e82d22350569d2f"
+    },
+    {
+      "path": "assets/world/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-291",
+      "bytes": 117691,
+      "sha256": "3fe6f97f1e4e68276aebb5e4b6946579bc756cb19831fb28a7085fae648eb09d"
+    },
+    {
+      "path": "assets/world/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-292",
+      "bytes": 104911,
+      "sha256": "8502f89cabc2a55af4b7a154167f888225290818b77408d98350107d1fd6bb91"
+    },
+    {
+      "path": "assets/world/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-293",
+      "bytes": 65170,
+      "sha256": "cc6bfdda2cc2fad1581a3e9a8e804ec4bc9213adbde51a57a5be9179c2191ebe"
+    },
+    {
+      "path": "assets/world/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-294",
+      "bytes": 151054,
+      "sha256": "8ab4dd64cb38fd1e49f6263984c7396630915a9093fb8b7e17cc31f5f4c78148"
+    },
+    {
+      "path": "assets/world/score-review-pending.csv",
+      "type": "text/csv",
+      "id": "choir-file-295",
+      "bytes": 8812,
+      "sha256": "085b554babcb211f80d5e74c405fbb9734fab6e6bec77fd03e6dfd897e5638bf"
+    },
+    {
+      "path": "assets/world/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-296",
+      "bytes": 576724,
+      "sha256": "9fca71c4ee00e987e2b818cc52eca853fc041cdb88e29ff88b2d168fa027f1a0"
+    },
+    {
+      "path": "assets/world/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-297",
+      "bytes": 208946,
+      "sha256": "968b804949cf40048e53673f19f7b569f1208de1f213029696aeab39c6b2906c"
+    },
+    {
+      "path": "assets/world/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-298",
+      "bytes": 86898,
+      "sha256": "122fd8017de132ee3e4ea7a36bbaa0e06845c70af3af7c39213ca2da3bab6177"
+    },
+    {
+      "path": "assets/world/tenor-audit.html",
+      "type": "text/html",
+      "id": "choir-file-299",
+      "bytes": 75466,
+      "sha256": "aa02cfbd66385175dc7a67d8a0068f08a8c3ce7fdcc347c82778b3139b44c777"
+    },
+    {
+      "path": "assets/youth/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-300",
+      "bytes": 2026,
+      "sha256": "2f761593ddb1051d0892245afa3553d0e6f010428ee0559897b9a45e2ae0fcac"
+    },
+    {
+      "path": "assets/youth/page-01.png",
+      "type": "image/png",
+      "id": "choir-file-301",
+      "bytes": 588097,
+      "sha256": "eb1a7d26786925dbda1b98a3fbab0caadef6e142471dd17a9b2d09ef0aaee64d"
+    },
+    {
+      "path": "assets/youth/page-02.png",
+      "type": "image/png",
+      "id": "choir-file-302",
+      "bytes": 566322,
+      "sha256": "121610f1f035a8186b10945295c325cef59662a47db92aeb240204ca681d5131"
+    },
+    {
+      "path": "assets/youth/page-04.png",
+      "type": "image/png",
+      "id": "choir-file-303",
+      "bytes": 597641,
+      "sha256": "fa94c533b6ca4147dd2c713c188b81f8be74eb234107b4058842e9e5b93b5353"
+    },
+    {
+      "path": "assets/youth/page-05.png",
+      "type": "image/png",
+      "id": "choir-file-304",
+      "bytes": 577498,
+      "sha256": "d6e0786a7d576d1f3881c31ee8bef12e6de1baa729e28b3ca5e7088f6f261e42"
+    },
+    {
+      "path": "assets/youth/page-06.png",
+      "type": "image/png",
+      "id": "choir-file-305",
+      "bytes": 583810,
+      "sha256": "2dd2ab18317fa240c362ed6e972db0f4d1684b61fb913a57cad263c7da4de3ff"
+    },
+    {
+      "path": "assets/youth/page-07.png",
+      "type": "image/png",
+      "id": "choir-file-306",
+      "bytes": 533654,
+      "sha256": "8c33e79b30bfcb2b1d33cdfe86baf7f7f89ff2eb7e6c73d1ef606dabb56ea042"
+    },
+    {
+      "path": "assets/youth/piano-audit.html",
+      "type": "text/html",
+      "id": "choir-file-307",
+      "bytes": 158774,
+      "sha256": "afe136ea384cfa259dfa27bf7d06b89ed37cb5d304e8c5d670e5c1bf6fc0efc8"
+    },
+    {
+      "path": "assets/youth/printed-audit.html",
+      "type": "text/html",
+      "id": "choir-file-308",
+      "bytes": 171481,
+      "sha256": "37dd092533ad64e78424a0c3388d46951836948d7fd4dc1176eaaa13cd094a88"
+    },
+    {
+      "path": "assets/youth/score-staff-guide.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-309",
+      "bytes": 18762236,
+      "sha256": "56b1e683928f76845e65c7d7b811abac889c7759c6338599c787b01f710e056f"
+    },
+    {
+      "path": "assets/youth/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-310",
+      "bytes": 18734094,
+      "sha256": "eebac067297141b85bca7063cbe0ce5bdb5bc9862f9124a0286686288b430b77"
+    },
+    {
+      "path": "assets/youth/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-311",
+      "bytes": 136440,
+      "sha256": "e57e02b3f809e610daa269c3aa99b5f6b7371c3b4e33cc99ff2da3b53d1ff7cd"
+    },
+    {
+      "path": "assets/youth/t2-audit.csv",
+      "type": "text/csv",
+      "id": "choir-file-312",
+      "bytes": 120812,
+      "sha256": "d29f60724ea7bb9995a69801b1b4a546edb8375afda617bcdd32dbb66436ac3d"
+    },
+    {
+      "path": "assets/youth/奏法符号核验.csv",
+      "type": "text/csv",
+      "id": "choir-file-313",
+      "bytes": 3208,
+      "sha256": "023df142d908a4b264ee796cc335179deab9525725194b16024437bf4c0fd5a1"
+    },
+    {
+      "path": "assets/youth/歌词逐音复核.csv",
+      "type": "text/csv",
+      "id": "choir-file-314",
+      "bytes": 37764,
+      "sha256": "3b5b2d3498896631cdbc19ddb3c0fd1a0d9e01a454e9cd5e93e7fcfe682f10f7"
+    },
+    {
+      "path": "assets/youth/谱面待核符号.csv",
+      "type": "text/csv",
+      "id": "choir-file-315",
+      "bytes": 143,
+      "sha256": "8102b60243ba02e36e280c47341c3ba6a09ad54052bec9a93dbb5fe03e06fba5"
+    },
+    {
+      "path": "assets/zigu/lyric-symbol-review.html",
+      "type": "text/html",
+      "id": "choir-file-316",
+      "bytes": 1616,
+      "sha256": "4fcec33cf7db4ba742ff83c0b8641c3f600bd252553f97c25e3c28f2dbe1f4cb"
+    },
+    {
+      "path": "assets/zigu/page-match.csv",
+      "type": "text/csv",
+      "id": "choir-file-317",
+      "bytes": 3455,
+      "sha256": "fc7b1d9824bfd81838698fc481d5895f2b4e69eb14c470ca314b8301ab79ed14"
+    },
+    {
+      "path": "assets/zigu/practice.musicxml",
+      "type": "application/vnd.recordare.musicxml+xml",
+      "id": "choir-file-318",
+      "bytes": 1143827,
+      "sha256": "7861efbabaa639e07a94c52dd9b9df0b7dc20ca1a562a09faacaafe185c8b43b"
+    },
+    {
+      "path": "assets/zigu/project.json",
+      "type": "application/json",
+      "id": "choir-file-319",
+      "bytes": 1152375,
+      "sha256": "7b34cc2315491aae135c401ef4eaa38fd6870156def45e73598f97e0d86111ce"
+    },
+    {
+      "path": "assets/zigu/review.html",
+      "type": "text/html",
+      "id": "choir-file-320",
+      "bytes": 2219,
+      "sha256": "ad8e2aad52808c63ebf568bb4e53937ee190f6415985fda8a383a9abecc200cb"
+    },
+    {
+      "path": "assets/zigu/score.pdf",
+      "type": "application/pdf",
+      "id": "choir-file-321",
+      "bytes": 4746398,
+      "sha256": "bd4721f65bc553da82f84b566b6e352ebfac16dfc5bb39cd5cf1681cf815338e"
+    },
+    {
+      "path": "assets/zigu/song.js",
+      "type": "text/javascript",
+      "id": "choir-file-322",
+      "bytes": 1152510,
+      "sha256": "a4dae0694b20bcc2bf659e614749c79016b88929614ada613d05adf18fdd9533"
+    },
+    {
+      "path": "assets/zigu/verify.csv",
+      "type": "text/csv",
+      "id": "choir-file-323",
+      "bytes": 142675,
+      "sha256": "b385cd6db5d8974c70d0fc265c925cb3be517a35dd593e2a7a15d4018a8affeb"
+    },
+    {
+      "path": "assets/zigu/制谱工程.json",
+      "type": "application/json",
+      "id": "choir-file-324",
+      "bytes": 1152375,
+      "sha256": "7b34cc2315491aae135c401ef4eaa38fd6870156def45e73598f97e0d86111ce"
+    },
+    {
+      "path": "assets/zigu/练习谱.musicxml",
+      "type": "application/vnd.recordare.musicxml+xml",
+      "id": "choir-file-325",
+      "bytes": 1143827,
+      "sha256": "7861efbabaa639e07a94c52dd9b9df0b7dc20ca1a562a09faacaafe185c8b43b"
+    },
+    {
+      "path": "style.css",
+      "type": "text/css",
+      "id": "choir-file-326",
+      "bytes": 19996,
+      "sha256": "9284548afc9b092b97f5d50bd2f781556a8c20ccaa3f7b6af90194519fbc5405"
+    },
+    {
+      "path": "pitch.css",
+      "type": "text/css",
+      "id": "choir-file-327",
+      "bytes": 1881,
+      "sha256": "148de4bbe757153a3bdfa0573b5410065652d876fbbcc085d9cd4148daaace97"
+    },
+    {
+      "path": "measure.css",
+      "type": "text/css",
+      "id": "choir-file-328",
+      "bytes": 2607,
+      "sha256": "ce92884feddb506c26bb473853db453d684605f7d851e13d8ef373ff4433c51c"
+    },
+    {
+      "path": "engraving.css",
+      "type": "text/css",
+      "id": "choir-file-329",
+      "bytes": 709,
+      "sha256": "38aa4eaff7dc70935edaecfd3682be91d1667ed847cc68ada7d524a919498ff2"
+    },
+    {
+      "path": "studio.css",
+      "type": "text/css",
+      "id": "choir-file-330",
+      "bytes": 38375,
+      "sha256": "d325a2bc85fe5cca22e833c385bb44e3652a1ab47deb6bd992da57677778120a"
+    },
+    {
+      "path": "welcome.css",
+      "type": "text/css",
+      "id": "choir-file-331",
+      "bytes": 12357,
+      "sha256": "56b2d413f3a5493a0598fe11ecfbb848d10ece6583f0cec881741f221726cb31"
+    },
+    {
+      "path": "welcome.html",
+      "type": "text/html",
+      "id": "choir-file-332",
+      "bytes": 295,
+      "sha256": "5ed793c7bc87fbcc6261475dde708b0c0396cead265aebf4cfc93e04f85bbc1e"
+    },
+    {
+      "path": "letter.html",
+      "type": "text/html",
+      "id": "choir-file-333",
+      "bytes": 341,
+      "sha256": "07721bf7659caacd05413f574ba23c2e647071cc63a26e58f6358d5ed85040e0"
+    },
+    {
+      "path": "README.md",
+      "type": "text/markdown;charset=utf-8",
+      "id": "choir-file-334",
+      "bytes": 47742,
+      "sha256": "eb504ead8490e2c6f368cfcda0e1b87a9c87b8bc460ee4d0817f25a6291b66b1"
+    }
+  ]
+}

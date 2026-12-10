@@ -1,0 +1,63 @@
+snapshotSession() {
+    if (!concert || preview || rhythmBlocked) return null;
+    const position = transport?.position() ?? seek;
+    const cue = concert.song.cues[Math.max(0,lastAtOrBefore(edges,position))];
+    const selected = $('listen-part').selectedOptions[0];
+    return {position,bar:cue?.[3],pass:cue?.[4],a:pointA,b:pointB,loop,
+      originBar:startIndex,originPass:startPass,
+      soloTrack:selected?.value || null, soloName:selected?.text || null,
+      rate:Number($('rate').value),click:$('click').checked,clickVolume:Number($('click-volume').value)};
+  },
+  restoreSession(state, resume) {
+    if (!state || !concert || preview || rhythmBlocked) return;
+    const length=concert.song.length;
+    const time=v=>typeof v==='number' && Number.isFinite(v) && v>=0 && v<=length;
+    if(resume && Number.isInteger(state.originBar)) setBar(state.originBar,state.originPass || 1);
+    if(time(state.a)) pointA=state.a;
+    if(time(state.b)) pointB=state.b;
+    loop=Boolean(state.loop && pointA!==null && pointB!==null && pointB-pointA>=.18);
+    updateLoop(false);
+    const rate=Number(state.rate);
+    if(Number.isFinite(rate) && rate>=.5 && rate<=2) {
+      presetRate(rate);
+      (score.performance??=studioMixBlank()).rate=rate;
+    }
+    if(typeof state.click==='boolean') {
+      const cfg=score.performance??=studioMixBlank();
+      cfg.click=$('click').checked=state.click;
+      $('click-volume-label').hidden=!state.click;
+      if(Number.isFinite(state.clickVolume)) cfg.clickVolume=Number($('click-volume').value=within(state.clickVolume,0,100));
+    }
+    const track=trackSettings.find(t=>t.id===state.soloTrack) || (state.soloTrack && trackSettings.find(t=>t.label===state.soloName));
+    if(track) {
+      $('listen-part').value=track.id;
+      $('listen-part').dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    if(resume && time(state.position)) {
+      const cue=concert.song.cues[Math.max(0,lastAtOrBefore(edges,state.position))];
+      if(cue) firstSoundReached(cue[3]-1);
+      startAt(state.position);
+    }
+  },
+  rehearsalRange() {
+    flush();
+    if (!concert || preview || rhythmBlocked) return null;
+    const position = transport?.position() ?? seek;
+    return {
+      cues: concert.song.cues.map(cue => ({bar: cue[3], pass: cue[4], start: cue[0], end: cue[1]})),
+      current: Math.max(0, lastAtOrBefore(edges, position)),
+      a: pointA, b: pointB, enabled: loop
+    };
+  },
+  setRehearsalRange(first, last) {
+    flush();
+    const cues = concert?.song.cues;
+    if (preview || rhythmBlocked || !Number.isInteger(first) || !Number.isInteger(last) ||
+        !cues?.[first] || !cues[last] || last < first || cues[last][1] - cues[first][0] < .18) return false;
+    pointA = cues[first][0];
+    pointB = cues[last][1];
+    loop = true;
+    updateLoop();
+    startAt(pointA);
+    return true;
+  },

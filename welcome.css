@@ -1,0 +1,264 @@
+
+body:has(.welcome-page) {
+  background: #f5f1e8;
+  color: #1d383a;
+}
+
+#app:has(.welcome-page) {
+  max-width: 100%;
+  padding: 0;
+}
+
+.welcome-page {
+  --welcome-ink: #193c40;
+  --welcome-border: #d7cbb5;
+  --welcome-space: clamp(1rem, 5vw, 4rem);
+  line-height: 1.65;
+}
+
+.welcome-hero {
+  background:
+    repeating-linear-gradient(0deg, transparent 0 10px, #9fbbad56 11px 12px, transparent 13px 18px) right 7% center / min(38%, 30rem) 89px no-repeat,
+    #183d40;
+  border-bottom: 4px solid #c7a26b;
+  color: #fbf7ed;
+  padding: clamp(2rem, 8vh, 5rem) var(--welcome-space);
+}
+
+.welcome-content,
+.welcome-tools {
+  max-width: 67rem;
+  margin-inline: auto;
+}
+
+.welcome-content .welcome-group { color: #edce95; letter-spacing: .12em; }
+.welcome-content h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin-block: .22rem; }
+.welcome-subtitle { color: #e3e9df; margin: .28rem 0 1.45rem; max-width: 26em; }
+
+.start-practice,
+.welcome-actions a,
+.welcome-letter,
+.welcome-guide summary {
+  min-height: 2.75rem;
+  border-radius: .48rem;
+}
+
+.start-practice, .welcome-actions a, .welcome-letter {
+  display: inline-flex;
+  align-items: center;
+}
+
+.start-practice {
+  background: #efd5a4;
+  color: #1a3b3c;
+  padding: .52rem 1rem;
+  gap: 1rem;
+  font-weight: 750;
+}
+
+.start-practice:hover { background: #ffebbd; text-decoration: none; }
+
+.welcome-start { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.welcome-voice-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #fbf7ed;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.welcome-voice-link:hover { color: #ffebbd; }
+.choir-embedded-dialog { width:min(1080px,94vw);height:min(860px,92dvh);padding:0;border:1px solid #bdcfc5;border-radius:12px;overflow:hidden; }
+.choir-embedded-dialog::backdrop { background:#172e3666; }
+.choir-embedded-dialog header { min-height:3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 .9rem;background:#f1f6f1;color:#173831; }
+.choir-embedded-dialog iframe { width:100%;height:calc(100% - 3rem);border:0;display:block;background:white; }
+
+.editor-guide .welcome-hero { padding-block:clamp(1.4rem,5vh,3rem); }
+.editor-guide-body { display:grid;grid-template-columns:minmax(10rem,14rem) minmax(0,1fr);gap:clamp(1rem,4vw,3rem);max-width:calc(67rem + 2 * var(--welcome-space));margin:auto;padding:1.65rem var(--welcome-space) 3rem; }
+.editor-guide-nav { align-self:start;position:sticky;top:1rem;display:grid;border-inline-start:2px solid var(--welcome-border);padding-inline-start:.7rem; }
+.editor-guide-nav a { display:block;color:#23574f;padding:.48rem .6rem;border-radius:.32rem; }
+.editor-guide-nav a[aria-current] { background:#e1ebe3;color:#173d37;font-weight:700; }
+.editor-guide-steps { overflow-wrap:anywhere; }
+.editor-guide-steps section { padding:0 0 1.5rem;border-bottom:1px solid var(--welcome-border);margin-bottom:1.5rem;scroll-margin-top:.9rem; }
+.editor-guide-steps section:last-child { border-bottom:0;margin-bottom:0; }
+.editor-guide-steps h2 { font-size:clamp(1.24rem,2.6vw,1.58rem);margin:0 0 .7rem; }
+.editor-guide-steps p,.editor-guide-steps li { margin:.55rem 0; }
+.editor-guide-steps ul { padding-inline-start:1.25rem; }
+.editor-guide-steps dt { font-weight:720;margin-top:.75rem; }
+.editor-guide-steps dd { margin:.18rem 0 0; }
+.editor-guide-steps code { padding:.03rem .28rem;background:#e7ebe3;border-radius:.24rem;color:#173f38; }
+.editor-guide-steps .editor-guide-example { padding:.75rem .9rem;background:#fffaf0;border-inline-start:3px solid #b98a46;border-radius:.25rem;margin-top:1rem; }
+@media(max-width:710px) {
+  .editor-guide-body { grid-template-columns:1fr; }
+  .editor-guide-nav { position:static;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));padding:0 0 .8rem;border-inline-start:0;border-bottom:1px solid var(--welcome-border); }
+  .editor-guide-nav a { padding:.55rem .35rem; }
+}
+
+.welcome-tools {
+  max-width: calc(67rem + 2 * var(--welcome-space));
+  padding: clamp(1rem, 3vw, 1.8rem) var(--welcome-space) 2.25rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: .9rem 1.3rem;
+  align-items: start;
+}
+
+.welcome-download {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem 1.5rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--welcome-border);
+  border-radius: .6rem;
+  background: #fffcf5;
+}
+
+.welcome-download p { color: #516158; font-size: .91rem; }
+.welcome-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.welcome-actions a { padding: .36rem .76rem; color: var(--welcome-ink); border: 1px solid #b6c4b7; }
+.welcome-actions a:first-child { background: #e8f1e9; font-weight: 700; }
+
+.welcome-guide {
+  min-width: 0;
+  grid-column: 1;
+  scroll-margin-top: .75rem;
+}
+
+.welcome-guide[open] { grid-column: 1/-1; }
+.welcome-guide summary { padding: .55rem .7rem; width: fit-content; color: var(--welcome-ink); }
+.welcome-guide summary span { margin-left: .35rem; color: #565d50; font-size: .86rem; font-weight: 400; }
+.welcome-guide[open] summary { background: #e9eee1; }
+.welcome-letter { padding: .45rem .2rem; justify-self: end; color: var(--welcome-ink); text-decoration: underline; text-underline-offset: .23em; }
+
+.guide-content {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .74rem;
+  margin-top: .65rem;
+}
+
+.guide-content section {
+  min-width: 0;
+  padding: .75rem .9rem;
+  border: 1px solid var(--welcome-border);
+  border-radius: .54rem;
+  background: #fffcf5;
+}
+.guide-content section.guide-voices {
+  grid-column: 1/-1;
+  border-color: #aabfb2;
+  background: #edf4ea;
+  padding: .85rem 1rem;
+}
+.guide-voices ol { margin: .5rem 0; padding-inline-start: 1.5rem; }
+.guide-voices li + li { margin-top: .25rem; }
+.guide-content h2 { color: var(--welcome-ink); }
+.guide-content p { margin-top: .3rem; overflow-wrap: anywhere; }
+.guide-content a { text-decoration: underline; text-underline-offset: .2em; }
+
+.letter-main {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2.65rem) clamp(.4rem, 4vw, 1.45rem);
+  font-size: 1.0625rem;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.letter-main h1 { margin: 1.15rem 0 1.35rem; }
+.letter-main p { margin-block: 1.05rem; }
+.letter-main .letter-contact {
+  padding: .62rem .8rem;
+  border-left: 3px solid #b08d58;
+  background: #fffaf0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .6rem;
+}
+.letter-contact a { text-decoration: underline; text-underline-offset: .22em; }
+
+@media(max-width: 620px) {
+  .welcome-hero {
+    background-size: min(24%, 8rem) 89px;
+    background-position: right 4% center;
+  }
+  .welcome-tools { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .welcome-letter { justify-self: start; padding-inline: .7rem; }
+  .guide-content { grid-template-columns: minmax(0,1fr); }
+}
+@media(prefers-reduced-motion: reduce) {
+  .song-card, .song-actions a, .file-links a { transition: none; }
+}
+
+
+
+/* Five wave crests share one contour, which straightens beneath the notes. */
+.welcome-page:not(.editor-guide) { background:#f1f4ef; min-height:100svh; color:#17343f; }
+.welcome-page:not(.editor-guide) .welcome-hero {
+  position:relative; isolation:isolate; overflow:hidden;
+  color:#fff9e9; background:radial-gradient(ellipse at 84% 27%,#235773 0%,transparent 58%),linear-gradient(113deg,#0a293f 14%,#113957 65%,#16475e);
+  border:0; border-bottom:3px solid #86bbb2; padding:clamp(5.5rem,9.6vw,8.75rem) max(var(--welcome-space),calc((100% - 70rem)/2));
+}
+.welcome-page:not(.editor-guide) .welcome-content { position:relative; width:47%; margin:0; z-index:1; }
+.welcome-group { display:flex; align-items:center; gap:.8rem; font-size:.86rem; font-weight:700; }
+.welcome-content .welcome-group { color:#bfe5dd; letter-spacing:.18em; }
+.welcome-group::before { content:""; width:1.7rem; height:12px; background:repeating-linear-gradient(to bottom,#98c8bf 0 1px,transparent 1px 2.7px); }
+.welcome-group .release-version { color:#b3d1d0; }
+.welcome-page:not(.editor-guide) h1 {
+  margin:.65rem 0; color:#fff6de; font:700 clamp(2.9rem,5.3vw,5.25rem)/1.23 "STSong","SimSun","Songti SC",serif; letter-spacing:.045em;
+}
+.welcome-page:not(.editor-guide) .welcome-subtitle { color:#d0e2dc; font-size:clamp(1rem,1.45vw,1.16rem); margin:0 0 1.7rem; }
+.welcome-page:not(.editor-guide) .welcome-start { gap:.4rem 1rem; }
+.welcome-page:not(.editor-guide) .welcome-voice-link { color:#ecf3e9; font-size:.91rem; text-decoration-color:#8db8b4; }
+.welcome-page:not(.editor-guide) .start-practice { color:#113845; background:#f2d39b; padding:.62rem 1.22rem; border-radius:.38rem; }
+.welcome-page:not(.editor-guide) .start-practice:hover { background:#ffdfaa; }
+.tide-scene { position:absolute; inset:0 0 0 43%; display:grid; align-items:end; pointer-events:none; overflow:hidden; }
+.tide-art { display:block; width:100%; height:auto; max-height:100%; align-self:end; mask-image:linear-gradient(to right,transparent,#000 10%); }
+.tide-phrase { color:#ffedbd; }
+.tide-replay { position:absolute; right:clamp(1rem,3vw,3.4rem); bottom:1rem; z-index:2;
+  display:flex; align-items:center; gap:.35rem; min-height:40px; padding:.2rem .75rem; font:600 .78rem/1.2 system-ui,sans-serif;
+  background:#0c3343; color:#e5f2ea; border:1px solid #609593; border-radius:2rem; }
+.tide-replay span { font-size:1.15rem; }
+.tide-replay:hover:not(:disabled) { background:#174b58; }
+.welcome-page .welcome-tools { gap:1.15rem 2rem; padding-block:clamp(1.3rem,4vw,3rem); }
+.welcome-page .welcome-download { padding:clamp(1.1rem,2.5vw,1.75rem); border-radius:.55rem; background:#fffefa;
+  border:1px solid #c8d6cf; border-inline-start:4px solid #558f8b; }
+.welcome-download h2,.library-sources summary { color:#173e48; }
+.welcome-tools .welcome-actions a { border-color:#b5cbc2; color:#224e54; }
+.welcome-tools .welcome-actions a:first-child { background:#e6f0e9; }
+.welcome-tools .welcome-guide summary,.welcome-tools .welcome-letter { color:#234d52; }
+.editor-guide .welcome-hero { background-color:#123846; }
+.editor-guide .release-version { color:#d6e9e4; margin-inline-start:.8rem; }
+.letter-main { color:#304044; }.letter-main h1 { color:#1c4251; }
+.letter-main .release-version { margin-inline-start:.8rem; }
+@media (max-width:760px) {
+  .welcome-page:not(.editor-guide) .welcome-hero { padding:2rem var(--welcome-space) 0; }
+  .welcome-page:not(.editor-guide) .welcome-content { width:100%; }
+  .welcome-page:not(.editor-guide) .welcome-subtitle { margin:.35rem 0 1.1rem; }
+  .tide-scene { position:relative; inset:auto; margin:.25rem calc(-1 * var(--welcome-space)) 0; height:clamp(9rem,43vw,15rem); }
+  .tide-art { height:100%; max-height:none; width:100%; mask-image:none; }
+  .tide-replay { bottom:.5rem; min-height:38px; font-size:.72rem; }
+  .welcome-page .welcome-tools { padding-top:1.15rem; gap:.7rem; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .tide-line { animation:tide-to-staff 1.65s cubic-bezier(.45,.02,.23,1) both; }
+  .tide-clef,.tide-barline { animation:tide-ink .46s .96s ease-out both; }
+  .tide-note { animation:tide-accent .58s var(--beat) ease-out both; }
+  .tide-beam { animation:tide-ink .26s 1.6s ease-out both; }
+  .start-practice span { transition:transform .18s ease-out; }
+  .start-practice:is(:hover,:focus-visible) span { transform:translateX(.23rem); }
+  @keyframes tide-to-staff {
+    from { d:path("M-20 13 C48 43 81 -38 146 -47 C207 -55 221 45 281 36 C333 28 341 -45 394 -45 C460 -45 480 30 544 29 C601 27 611 -28 665 -28 C728 -28 756 22 810 15"); }
+    to { d:path("M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"); }
+  }
+  @keyframes tide-ink { from { opacity:0; } to { opacity:1; } }
+  @keyframes tide-accent { 0% { opacity:0; color:#b1e8e2; } 40% { opacity:1; color:#fffef1; } 100% { opacity:1; color:#ffedbd; } }
+}
+@media(prefers-reduced-motion:reduce) { .tide-replay { display:none; } }
+
+
+.welcome-download .windows-help { flex-basis:100%; font-size:.86rem; line-height:1.55; }

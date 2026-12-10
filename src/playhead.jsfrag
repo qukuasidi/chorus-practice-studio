@@ -1,0 +1,30 @@
+    // Convert screen coordinates into the engraved page's own units once per
+    // measure. Zoom and scroll then transform both notation and cursor together.
+    if (!playheadGeometry || playheadGeometry.measure!==measure || playheadGeometry.anchors!==barAnchors) {
+      const bounds=measure.getBoundingClientRect();
+      const ctm=svg.getScreenCTM();
+      if(!ctm || bounds.width<=0) return;
+      const matrix=ctm.inverse();
+      const point=(x,y)=>new DOMPoint(x,y).matrixTransform(matrix);
+      const top=point(bounds.left+2,bounds.top),bottom=point(bounds.right-2,bounds.bottom);
+      const [start,end]=details.cue;
+      const byTime=new Map([[start,top.x],[end,bottom.x]]);
+      for(const note of barAnchors) {
+        if(byTime.has(note.start) && note.start!==start) continue;
+        const head=svg.querySelector('#n'+note.id+' .notehead');
+        if(!head) continue;
+        const rect=head.getBoundingClientRect();
+        byTime.set(note.start,point(rect.left+rect.width/2,rect.top).x);
+      }
+      const times=[...byTime.keys()].sort((a,b)=>a-b);
+      playheadGeometry={measure,anchors:barAnchors,times,x:times.map(t=>byTime.get(t)),top:top.y,bottom:bottom.y};
+    }
+    const {times,x,top,bottom}=playheadGeometry;
+    const left=lastAtOrBefore(times,details.pos),right=Math.min(left+1,times.length-1);
+    const amount=right===left?0:within((details.pos-times[left])/(times[right]-times[left]),0,1);
+    const position=x[left]+(x[right]-x[left])*amount;
+    if(!line) {
+      line=document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('class','studio-playhead');svg.append(line);
+    }
+    for(const [attr,value] of [['x1',position],['y1',top],['x2',position],['y2',bottom]]) line.setAttribute(attr,value);

@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+
+<meta charset="utf-8">
+<meta name="application-version" content="2.0.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>合唱练习台</title>
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="interface.css">
+</head>
+<body>
+<header class="site-header" id="site-header" hidden><div class="top">
+<a href="#library" class="brand">蓝海合唱团<span>合唱练习台</span></a>
+<nav class="top-nav" aria-label="主导航">
+  <a class="mode" href="#welcome">欢迎页</a><a class="mode" href="#guide">使用指南</a><a class="mode studio-entry" href="#studio">制谱工作台</a>
+</nav>
+</div></header>
+<details class="archive" id="practice-archive" hidden>
+  <summary>练习存档 <span>保存或读取个人设置</span></summary>
+  <div class="archive-tools">
+    <label for="archive-name">练习存档</label>
+    <input id="archive-name" type="text" value="跟唱练习" maxlength="70" spellcheck="false" aria-label="存档名称">
+    <button id="archive-save" type="button">保存存档</button>
+    <button id="archive-open" type="button">读取存档</button>
+    <input id="archive-file" type="file" accept=".json,application/json" hidden>
+  </div>
+  <p id="archive-status" role="status"></p>
+</details>
+<main id="app"></main>
+<noscript><p class="load-message">请用浏览器打开此 HTML 并开启 JavaScript。手机文件预览无法播放曲谱。</p></noscript>
+
+<template id="welcome-template">
+  <div class="welcome-page">
+    <section class="welcome-hero">
+      <div class="welcome-content">
+        <p class="welcome-group">蓝海合唱团 <span class="release-version" data-version></span></p>
+        <h1>合唱练习台</h1>
+        <p class="welcome-subtitle">听清自己的声部，跟着五线谱练习。</p>
+        <div class="welcome-start">
+          <a class="start-practice" href="#library">开始练习 <span aria-hidden="true">→</span></a>
+          <a class="welcome-voice-link" href="#guide">怎么切换声部</a>
+          <a class="welcome-voice-link" href="#editing-guide">制谱编辑指南</a>
+        </div>
+      </div>
+      <div class="tide-scene" aria-hidden="true">
+        <svg class="tide-art" viewBox="0 0 830 355" fill="none" focusable="false" aria-hidden="true">
+          <defs>
+            <linearGradient id="tidal-ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="815" y2="0">
+              <stop stop-color="#68c4c0" stop-opacity=".12"/><stop offset=".22" stop-color="#9dded4"/>
+              <stop offset=".58" stop-color="#dfebd7"/><stop offset="1" stop-color="#ffdea0"/>
+            </linearGradient>
+            <linearGradient id="tide-current" x1="0" y1="0" x2="1" y2=".55" gradientUnits="objectBoundingBox">
+              <stop stop-color="#61b4ac" stop-opacity=".2"/><stop offset=".58" stop-color="#5ba9ab"/><stop offset="1" stop-color="#86c6c3"/>
+            </linearGradient>
+            <pattern id="moon-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+              <path d="M0 0V5" stroke="#9a7648" stroke-width="1.4"/>
+            </pattern>
+          </defs>
+          <g class="tide-moon">
+            <circle cx="650" cy="70" r="46" fill="#f4d49a"/>
+            <circle cx="650" cy="70" r="46" fill="url(#moon-hatch)" opacity=".35"/>
+            <path d="M593 76a58 58 0 0 1 69-63" stroke="#f5dba5" opacity=".38"/>
+          </g>
+          <g fill="#dae6d8"><circle cx="180" cy="59" r="1.7"/><circle cx="332" cy="28" r="1.25"/><circle cx="505" cy="74" r="1.6"/><circle cx="734" cy="33" r="1.25"/></g>
+          <g fill="none" stroke="#a3c5c6" stroke-linecap="round" opacity=".32">
+            <path d="M577 114h24m6 0h34m81 0h36M687 126h46m8 0h26" stroke-width="1.1"/>
+          </g>
+          <g class="tide-water">
+            <path d="M-35 258 C108 316 158 206 252 223 S383 320 510 271 S711 195 864 253 V380 H-35Z" fill="#206875"/>
+            <path d="M-35 303 C93 342 194 249 275 261 S410 342 539 294 S729 247 864 282 V380 H-35Z" fill="#195760"/>
+            <g fill="none" stroke="url(#tide-current)" stroke-width="1.3">
+              <path d="M-35 258 C96 316 154 206 250 223 S386 322 510 271 S711 197 864 253"/>
+              <path d="M-35 264 C98 320 157 211 252 228 S388 326 512 276 S712 204 864 258"/>
+              <path d="M-35 270 C100 324 160 216 254 233 S390 330 514 281 S713 211 864 263"/>
+              <path d="M-35 276 C102 328 163 221 256 238 S392 334 516 286 S714 218 864 268"/>
+              <path d="M-35 282 C104 332 166 226 258 243 S394 338 518 291 S715 225 864 273"/>
+              <path d="M-35 288 C106 336 169 231 260 248 S396 342 520 296 S716 232 864 278"/>
+              <path d="M-35 294 C108 340 172 236 262 253 S398 346 522 301 S717 239 864 283"/>
+              <path d="M-35 300 C110 344 175 241 264 258 S400 350 524 306 S718 246 864 288"/>
+              <path d="M-35 306 C112 348 178 246 266 263 S402 354 526 311 S719 253 864 293"/>
+              <path d="M-35 312 C114 352 181 251 268 268 S404 358 528 316 S720 260 864 298"/>
+              <path d="M-35 318 C116 356 184 256 270 273 S406 362 530 321 S721 267 864 303"/>
+              <path d="M-35 324 C118 360 187 261 272 278 S408 366 532 326 S722 274 864 308"/>
+              <path d="M-35 330 C120 364 190 266 274 283 S410 370 534 331 S723 281 864 313"/>
+              <path d="M-35 336 C122 368 193 271 276 288 S412 374 536 336 S724 288 864 318"/>
+              <path d="M-35 342 C124 372 196 276 278 293 S414 378 538 341 S725 295 864 323"/>
+            </g>
+          </g>
+          <g stroke="url(#tidal-ink)" stroke-linecap="round" stroke-width="2" fill="none">
+            
+            <path class="tide-line" transform="translate(0 162)" d="M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"/>
+            <path class="tide-line" transform="translate(0 174)" d="M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"/>
+            <path class="tide-line" transform="translate(0 186)" d="M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"/>
+            <path class="tide-line" transform="translate(0 198)" d="M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"/>
+            <path class="tide-line" transform="translate(0 210)" d="M-20 15 C48 45 78 -57 143 -62 C211 -69 206 31 267 31 C321 31 336 0 394 0 C463 0 485 0 544 0 C594 0 616 0 665 0 C721 0 762 0 810 0"/>
+          </g>
+          <g class="tide-clef" fill="#fff0ca"><g transform="translate(405 198) scale(.049)"><path transform="scale(1,-1)" d="M441 -245c-23 -4 -48 -6 -76 -6c-59 0 -102 7 -130 20c-88 42 -150 93 -187 154c-26 44 -43 103 -48 176c0 6 -1 13 -1 19c0 54 15 111 45 170c29 57 65 106 110 148s96 85 153 127c-3 16 -8 46 -13 92c-4 43 -5 73 -5 89c0 117 16 172 69 257c34 54 64 82 89 82 c21 0 43 -30 69 -92s39 -115 41 -159v-15c0 -109 -21 -162 -67 -241c-13 -20 -63 -90 -98 -118c-13 -9 -25 -19 -37 -29l31 -181c8 1 18 2 28 2c58 0 102 -12 133 -35c59 -43 92 -104 98 -184c1 -7 1 -15 1 -22c0 -123 -87 -209 -181 -248c8 -57 17 -110 25 -162 c5 -31 6 -58 6 -80c0 -30 -5 -53 -14 -70c-35 -64 -88 -99 -158 -103c-5 0 -11 -1 -16 -1c-37 0 -72 10 -108 27c-50 24 -77 59 -80 105v11c0 29 7 55 20 76c18 28 45 42 79 44h6c49 0 93 -42 97 -87v-9c0 -51 -34 -86 -105 -106c17 -24 51 -36 102 -36c62 0 116 43 140 85 c9 16 13 41 13 74c0 20 -1 42 -5 67c-8 53 -18 106 -26 159zM461 939c-95 0 -135 -175 -135 -286c0 -24 2 -48 5 -71c50 39 92 82 127 128c40 53 60 100 60 140v8c-4 53 -22 81 -55 81h-2zM406 119l54 -326c73 25 110 78 110 161c0 7 0 15 -1 23c-7 95 -57 142 -151 142h-12 zM382 117c-72 -2 -128 -47 -128 -120v-7c2 -46 43 -99 75 -115c-3 -2 -7 -5 -10 -10c-70 33 -116 88 -123 172v11c0 68 44 126 88 159c23 17 49 29 78 36l-29 170c-21 -13 -52 -37 -92 -73c-50 -44 -86 -84 -109 -119c-45 -69 -67 -130 -67 -182v-13c5 -68 35 -127 93 -176 s125 -73 203 -73c25 0 50 3 75 9c-19 111 -36 221 -54 331z"></path></g></g>
+          <g class="tide-phrase" fill="currentColor" stroke="currentColor" stroke-width="2.6">
+            <g class="tide-note" style="--beat:1.16s"><ellipse cx="484" cy="204" rx="9.3" ry="5.8" transform="rotate(-19 484 204)" stroke="none"/><path d="M492.3 202V161"/></g>
+            <g class="tide-note" style="--beat:1.58s"><ellipse cx="550" cy="198" rx="9.3" ry="5.8" transform="rotate(-19 550 198)" stroke="none"/><path d="M558.2 196V155"/></g>
+            <g class="tide-note" style="--beat:1.79s"><ellipse cx="589" cy="192" rx="9.3" ry="5.8" transform="rotate(-19 589 192)" stroke="none"/><path d="M597.2 190V150"/></g>
+            <path class="tide-beam" d="M557 154L598.5 148.5V154L557 159.5Z" stroke="none"/>
+            <g class="tide-note" style="--beat:2s"><ellipse cx="661" cy="180" rx="9.3" ry="5.8" transform="rotate(-19 661 180)" stroke="none"/><path d="M652.8 182V222"/></g>
+            <g class="tide-note" style="--beat:2.42s"><ellipse cx="738" cy="186" rx="9.3" ry="5.8" transform="rotate(-19 738 186)" stroke="none"/><path d="M729.8 188V228"/></g>
+          </g>
+          <path class="tide-barline" d="M795 162V210m6-48v48" stroke="#efd5a2" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <button class="tide-replay" type="button"><span aria-hidden="true">↻</span> 重看动效</button>
+    </section>
+    <div class="welcome-tools">
+      <section class="welcome-download" aria-labelledby="offline-heading">
+        <div>
+          <h2 id="offline-heading">下载后离线练习</h2>
+          <p id="download-hint">建议同学们下载到本机再打开，看谱、播放和编辑会更快。</p>
+        </div>
+        <div class="welcome-actions">
+          <a id="welcome-windows" download>下载 Windows 桌面版（x64）</a>
+          <a id="welcome-html" hidden download>下载单文件 HTML</a>
+          <a id="welcome-zip" hidden download>下载网页版 ZIP</a>
+        </div>
+        <p class="windows-help">Windows 用户请完整解压，再打开「Windows桌面版」文件夹中的「合唱练习台.exe」。</p>
+      </section>
+      <details class="welcome-guide" id="welcome-guide">
+        <summary>使用指南 <span>换声部、看谱、存档</span></summary>
+        <div class="guide-content">
+          <section class="guide-voices" aria-labelledby="guide-voices-title">
+            <h2 id="guide-voices-title">怎么切换声部</h2>
+            <ol>
+              <li>在曲库找到歌曲，点<strong>「快速跟唱」</strong>。</li>
+              <li>点底部播放栏的<strong>「分声部混音」</strong>。上下滚动声部列表即可切换到其他声部。</li>
+              <li>找到自己那一行，比如<strong>「女高音 S1」</strong>或<strong>「男高音 T2」</strong>，点行末的<strong>「突出」</strong>。按钮显示「已突出」后，播放时这一轨会更明显。若同一声部有多行，认准行名末尾的「声部 1」「声部 2」等编号。</li>
+            </ol>
+            <p><strong>想只听自己</strong>，在「试听声部」选择自己的声部。有同时分唱的小节时，点旁边的「分唱 · 第 … 小节」就能从第一处分唱开始练。要同时听几组人，可展开「分声部混音」勾选对应的「独奏」。独奏会保留这条音轨里同一拍的多个音。点「恢复默认混音」会重置本曲的混音，男声回到 90%，女声回到 100%，钢琴左右手各回到 125%。</p>
+            <p>「歌词声部」用来选读哪一行的歌词。要换播放时听到的声部，用「试听声部」。</p>
+            <p>跟唱时在「试听声部」选择要听的一部。练和弦时，点「屏蔽音符」，再点谱上的和弦，逐个屏蔽或恢复音高。选好「起唱小节」后，点「从这节重唱」即可反复练习。</p>
+          </section>
+          <section><h2>打开与选曲</h2>
+            <p>下载 HTML 后，用浏览器打开。下载 ZIP 后，先完整解压，再打开里面的 <code>index.html</code>。回到这里可点页面上方的「欢迎页」。</p>
+            <p>点<a href="#library">开始练习</a>进入曲库，用「查找曲目」搜歌名。「快速跟唱」与「编辑预设」打开同一份曲谱。「原谱 PDF」可以对照印刷谱。</p>
+          </section>
+          <section><h2>播放、变速与循环</h2>
+            <p>点「播放」，用播放倍率或速度选项放慢，点「节拍器」听拍点。乐谱前面较长时间没有音时，可点「跳到有声处」或「跳到首个有声处」。在工作台可以用「精细定位」缩小拖动范围，再用「−1 秒」和「+1 秒」微调。</p>
+            <p>先在想练的起点按「设 A」，到终点按「设 B」，再点「A–B 循环」。再点一次退出循环。想放慢练习，可在「播放设置」调速度。</p>
+          </section>
+          <section><h2>看谱、看歌词</h2>
+            <p>工作台上方可切换「可编辑谱」和「原谱 PDF」。点「定位谱上歌词」可直接看到五线谱音符下的字。有前奏时，谱面上方会注明从第几小节开始有词。《那天一個衝動我加入合唱團》从第 5 小节男声开始。「谱面设置」里的「显示歌词」另开跟读栏，默认自动选择当前有词的声部。点「横向连谱」会默认开启「跟随播放」。红线会随音乐前进，谱面连续向左滚动，反复段按演奏次序接在后面；点「恢复分页」回到分页。「清晰读谱」恢复日常阅读大小，「整页预览」用来看全页。可用缩放条、双指或 Ctrl／⌘ 加滚轮放大可编辑谱。</p>
+            <p>点音符、五线或小节空白，绿色标出小节，淡蓝色标出声部。横向连谱里的声部名固定在左侧。</p>
+          </section>
+          <section><h2>改音高、时值和小节</h2>
+            <p>从快速跟唱点「编辑」，按「音符」「小节」「谱表」「连线」修改。改完点「保存到曲库」，返回跟唱试听。<a href="#editing-guide">查看按钮位置、录入示例和常见问题</a>。</p>
+          </section>
+          <section><h2>保存和分享</h2>
+            <p>「保存到曲库」将改动保存在当前浏览器。换设备时，可在快速跟唱页「练习存档」导出或读取 JSON，也可从「工程与曲目」导出单首工程。工作台还可以导出 MusicXML 或 WAV、打印曲谱。</p>
+            <p>发现疑似错音时，可切换到「原谱 PDF」对照小节。反馈时写上曲名、声部和小节号。</p>
+          </section>
+        </div>
+      </details>
+      <a class="welcome-letter" href="#letter">给蓝海合唱团的成员的话</a>
+    </div>
+  </div>
+</template>
+
+<template id="editing-guide-template">
+  <div class="welcome-page editor-guide">
+    <header class="welcome-hero">
+      <div class="welcome-content">
+        <a class="welcome-voice-link" href="#welcome">返回欢迎页</a> <span class="release-version" data-version></span>
+        <h1>制谱编辑指南</h1>
+        <p class="welcome-subtitle">按工作台的位置查按钮，跟着范例录入第一小节。</p>
+        <div class="welcome-start"><a class="start-practice" href="#studio/new">打开空白制谱台</a><a class="welcome-voice-link" href="#library">从曲库选预设</a></div>
+      </div>
+    </header>
+    <div class="editor-guide-body">
+      <nav class="editor-guide-nav" aria-label="编辑指南目录">
+        <a href="#editing-guide/start">打开工作台</a><a href="#editing-guide/notes">写音符与休止</a><a href="#editing-guide/tuplets">三连音与其他连音</a><a href="#editing-guide/expressions">力度、歌词与静默</a><a href="#editing-guide/bars">小节与行曲</a><a href="#editing-guide/staves">谱表、谱号与调号</a><a href="#editing-guide/links">延音线与渐强</a><a href="#editing-guide/play">试听与手机操作</a><a href="#editing-guide/save">保存与导出</a>
+      </nav>
+      <article class="editor-guide-steps">
+        <section id="edit-guide-start">
+          <h2 tabindex="-1">打开工作台，找到要改的符号</h2>
+          <p>想保留原预设并另作一份，从曲库进入曲目，在「工程与曲目」中点「复制原始预设到编辑台」。副本曲名带「副本」，可改名，修改后点「保存到曲库」。要从零开始，点曲库最后一张带加号的虚线卡「新建五线谱」。</p>
+          <ul>
+            <li><strong>谱面上方</strong>用「小节」跳转，点「上页」「下页」翻页，或切换「横向连谱」「恢复分页」。缩放可用谱面上方的减号、加号、滑条、双指，或在电脑上按住 Ctrl／⌘ 滚轮。预设的「原谱 PDF」供对照，可另开或下载。</li>
+            <li><strong>电脑右侧／手机下方</strong>是「编辑工具」。选择「谱表」与「独立声部」后，切换「音符」「小节」「谱表」「连线」标签。可用「收起」「返回谱面」整理视图。</li>
+            <li><strong>点击谱面</strong>可定位音符、休止、连线、力度、装饰音、谱号、调号或拍号的设置。点和弦里的单个音头可单独选择。淡紫色表示可点选或已选的符号，深蓝色线与音符显示播放位置。难点中的符号也可在「音符 → 当前小节音符」里选。</li>
+          </ul>
+        </section>
+        <section id="edit-guide-notes">
+          <h2 tabindex="-1">音符工具栏怎么填</h2>
+          <dl>
+            <dt>音高或和弦</dt><dd><code>C4</code> 是中央 C，<code>F#4</code> 是升 F。降号可键入小写 <code>b</code>（例如 <code>Bb3</code>），也可复制 <code>♭</code>。<code>C4 Eb4 G4</code> 是和弦，<code>0</code> 写休止。输入的是实际音高。临时记号用于编辑谱面写法与升降，还原、重升、重降也可在这里选。</dd>
+            <dt>时间坐标</dt><dd>每小节从 <code>0</code> 开始，以一个四分音符长度为 <code>1</code>。坐标 <code>2</code> 表示小节开始后两个四分音符长度。6/8 的六个八分拍从 <code>0</code>、<code>1/2</code>、<code>1</code>、<code>3/2</code>、<code>2</code>、<code>5/2</code> 起。</dd>
+            <dt>音值、附点、自定时值</dt><dd>音值和附点决定谱面写法，顺带给出默认时长。附点一个加原值的 1/2，第二个再加 1/4。用「自定时值」可单独填实际长度，例如 <code>2/3</code> 或 <code>1.5</code>。下方会同时显示谱面写法、实际时值和当前拍号下的占拍。</dd>
+            <dt>写入音符、写下一个、应用音符属性</dt><dd>新音填完后点「写入音符」，看工具栏的成功提示，再点「写下一个」把光标移到当前音结束。点已有音时，按钮变为「应用音符属性」。点自动补出的休止后也可「写入此处」。请按红字补齐字段，例如音高为空时需要填音名或 <code>0</code>。</dd>
+            <dt>删除、撤销、重做</dt><dd>「删除」作用于当前所选音符或按比例录入的整组。撤销、重做在标签附近，电脑还可用 Ctrl／⌘＋Z，重做加 Shift。焦点在谱面上时，A–G 写音、0 写休止，1–6 选常用音值，Delete 删除，左右方向键换小节。</dd>
+          </dl>
+          <p class="editor-guide-example"><strong>试写一个 4/4 小节。</strong>四分音符 <code>C4</code> 放在 <code>0</code>，写下一个 <code>D4</code> 在 <code>1</code>。将音值换成二分，然后在 <code>2</code> 写 <code>0</code>。如果把最后一个符号改得过长，或让原先填满的小节变短，查看工具栏红字及谱面标红的位置，再检查起点和实际时值。修正之后可继续试听和输出。</p>
+        </section>
+        <section id="edit-guide-tuplets">
+          <h2 tabindex="-1">只画连音记号，或按比例写节奏</h2>
+          <p><strong>只画记号。</strong>点「连音标记」，填 <code>3</code>、<code>5</code> 或其他数字。点选起点，按「设所选符号为起点」，再选同谱表、同声部的终点，按「标记到所选符号」。两端可含休止符，也可跨小节。数字和括号由制谱者决定，实际播放仍取音符的时间坐标和实际时值。点记号可「应用标记数字」「重选范围」或「移除标记」。</p>
+          <p><strong>自动算时值。</strong>在「音符」下方展开「按比例写入连音组」，填连音比、基本音值、时间坐标和各项。例如用八分音值、<code>3:2</code>、起点 <code>3</code>、内容 <code>C4@8, 0@8, E4@8</code>，点「在起点插入连音组」，得到占一拍的八分三连音。已有按比例录入的组可点「应用当前连音组」。</p>
+          <p class="editor-guide-example"><strong>写三连音时，为什么会提示时值？</strong>普通八分每个是 <code>1/2</code> 拍，八分三连音每个是 <code>1/3</code> 拍。若 4/4 中两个四分音后还有两拍，要让三个音平分剩下的时间，每个应为 <code>2/3</code> 拍，标准写法用四分音符 <code>3:2</code>。基本音值选四分，起点填 <code>2</code>，内容可填 <code>C4@4, D4@4, E4@4</code>。仅补画括号时用自由标记，正式印谱前对照原谱复核数字、范围和实际时值。</p>
+        </section>
+        <section id="edit-guide-expressions">
+          <h2 tabindex="-1">力度、装饰音、歌词和单音静默</h2><p>触屏可点在音头附近。若两音太近，会列出候选音名供你点选；练习模式下点「屏蔽音符」，再点和弦，即可选择需要屏蔽或恢复的音高。</p>
+          <ul>
+            <li><strong>音符 → 音符表情与奏法。</strong>选择力度后点「应用音符属性」。<code>pp</code>、<code>mf</code>、<code>ff</code> 从该音的起音起作用于同一谱表，直到下一处力度变化。<code>sfz</code> 等强调起音，<code>fp</code> 强起后转弱。这里也能改颤音、波音等装饰音、震音线条数、琶音方向、延长记号和短倚音，以及重音、断奏、保持、换气等。倚音时长留空由播放器安排，填分数可占指定拍长。</li>
+            <li><strong>音符 → 歌词与音节。</strong>给当前音填写它所唱的字或音节。汉字逐字填可用「自动」。一个词唱在一音上选「整词」，例如 <em>mu-sic</em> 分两音时，分别填 <em>mu</em> 选「词首」、<em>sic</em> 选「词尾」。三个音以上中间选「词中」。</li>
+            <li><strong>音符 → 屏蔽音符。</strong>选谱面音符后可静默整音，也可用和弦中各音高对应的按钮静默单个音头。静默部分呈半透明，占拍与谱位照旧，试听和 WAV 会略去其声音。再次点击恢复。</li>
+          </ul>
+        </section>
+        <section id="edit-guide-bars">
+          <h2 tabindex="-1">小节、速度、反复和回跳</h2>
+          <ul>
+            <li><strong>小节 → 拍号与速度。</strong>按「拍数」和「每拍音值」设置 4/4、6/8 等拍号。弱起可填「实际小节长度」，仍以四分音符为 1，填 <code>0</code> 使用完整拍号。设好后点「应用本小节」。</li>
+            <li><strong>起始／小节末速度。</strong>填起始 BPM 后再填末速度，播放从起始速度渐变到本小节末。末速度留空时，本小节用起始 BPM，已有原谱分拍速度且其余节拍参数照旧时则沿用原曲线。下一小节用自身的速度。「整曲 BPM」可成比例缩放原有变速，也可统一整曲速度。试听区的倍速用于练习。</li>
+            <li><strong>插入、删除、左移、右移。</strong>在「小节」底部操作，左移或右移会交换相邻小节。「复制音符」取当前谱表当前小节的音符，切到目标小节或谱表后点「粘贴音符」，会替换那一格的内容，可用撤销恢复。</li>
+            <li><strong>调号、段落与谱号。</strong>可写段落标记、表情术语和小节线样式。「反复和一、二房」填起止小节、遍数及房号后点「设置反复段」。选对应区段可「移除此反复段」。「回跳与尾声」里可为 D.C.、D.S.、Fine、Coda 等设目标代号和遍次，先放目标记号再填跳转指令。</li>
+          </ul>
+        </section>
+        <section id="edit-guide-staves">
+          <h2 tabindex="-1">谱表、谱号与调号改了会怎样</h2>
+          <p><strong>谱表。</strong>选好当前谱表后，可改名称、基础谱号、乐器和独立声部数，再点「应用谱表」。用「新增谱表」增加五线谱，或「移除谱表」删除所选谱表。需要同拍不同节奏时选独立声部，同起同止可录成和弦。</p>
+          <p><strong>谱号。</strong>「保留谱线位置，重算音高」按新谱号的线和间重新标出音名与八度。例如固定在底线，高音谱号是 <code>E4</code>，低音谱号是 <code>G2</code>，所以同一谱线位置的发声会改变。「保留实际音高」会重新摆放音符。基础谱号作用于沿用基础设置的区段。如果只想在某处开始换号，用「小节 → 调号、段落与谱号 → 本处换谱号」，它会沿用到同一谱表下一处换谱号。</p>
+          <p><strong>调号。</strong>在「小节」里选调号、调式和应用范围，可只改当前小节，或应用到下一个原有调号前。「按新调号演奏谱面音」会重算该范围内各谱表的相应音名，例如升 F 调号会使默认的 F 发成 F♯。已有临时记号优先，同一谱表同音同八度沿用至小节线。「保留实际音高」会用临时记号表示原来的音。</p>
+        </section>
+        <section id="edit-guide-links">
+          <h2 tabindex="-1">延音线、乐句连线和渐强渐弱</h2>
+          <p>打开「连线」，选「记号」类型，先选首音点「设为起点」，再选末音点「连接到当前音」。同音延音线要求同声部、同音高、前后相接。和弦只把共同音高接起来。乐句连音线可连接不同音高，渐强、渐弱、高八度线和低八度线也从这里添加。</p>
+          <p>点谱面上的已有连线可定位到属性，改类型后按「应用连线属性」，也可从下方列表移除。试听可比较延音是否合并、渐强的音量走向以及八度线的谱面写法。</p>
+        </section>
+        <section id="edit-guide-play">
+          <h2 tabindex="-1">试听、听曲模式与手机输入</h2>
+          <ul>
+            <li><strong>试听区。</strong>用「播放」「停止」或谱面有焦点时的空格，选择速度、节拍器及节拍音量。「只听所选谱表」用于检查一条谱表；「分声部混音」可调音色、音量、声像或静音、独奏、突出，也可「恢复默认混音」，恢复男声 90%、女声 100%、钢琴左右手各 125%。</li>
+            <li><strong>乐器音色。</strong>钢琴混音按左右手独立控制。合并钢琴轨按中央 C 分配练习用左右手，行内标为「自动分手」。在「分声部混音」里，钢琴音色的音量最高可调至 300%。各声部均使用乐器音色，可分别独奏试听。</li>
+            <li><strong>定位与循环。</strong>可拖播放条，用「精细定位」在附近细致拖动，也可按「−1 秒」「+1 秒」微调。点「跳到首个有声处」略过长休止。在起点按「设 A」，到终点按「设 B」，再开启「A–B 循环」，完成后「清除循环」。谱面区的「跟随播放」「显示歌词」「歌词声部」控制视图。</li>
+            <li><strong>听曲模式。</strong>点播放旁的按钮，让相连的音起落更柔和，同音反复和乐句收尾更自然。原有节奏、休止和换气照谱演奏。导出 WAV 会使用当前选中的模式。</li>
+            <li><strong>手机。</strong>点谱后用下方的工具栏。键盘弹出时，当前输入对应的应用按钮和反馈会留在可见区。用 <code>/</code> 填 <code>2/3</code> 等分数，完成后点「收起键盘」继续编辑。</li>
+          </ul>
+        </section>
+        <section id="edit-guide-save">
+          <h2 tabindex="-1">保存、恢复预设和导出</h2>
+          <ul>
+            <li><strong>保存到曲库。</strong>首次保存自带曲目的编辑稿会作为个人曲目加入曲库末尾。再保存会更新这个个人工程。离开有改动的页面时，可选「继续编辑」「放弃本次更改」或「保存到曲库」。想重新对照内置原谱，点「打开原始预设」或在「曲目预设」区用「恢复此预设」。</li>
+            <li><strong>工程与曲目。</strong>可修改曲名和署名，或用「打开工程」载入工程 JSON、MusicXML 或 MXL。「导出工程」保存可再次编辑的 JSON，适合备份和换设备。「曲目预设」可进入其它曲，部分预设附有逐谱符核验链接。</li>
+            <li><strong>交换与输出。</strong>「导出 MusicXML」用于转到制谱软件，「导出 WAV」用于试听分享，「打印编辑谱」可选择输出 PDF。正式分享前，用「原谱 PDF」与输出谱面逐小节对照，并试听涉及连音、反复及换谱号的段落。</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </div>
+</template>
+
+<template id="practice-runtime">
+  <script src="tempo.js"></script><script src="archive.js"></script><script src="tempo-ui.js"></script>
+  <script src="samples.js"></script><script src="grand-piano.js"></script><script src="audio.js"></script><script src="pitch.js"></script><script src="pitch-ui.js"></script>
+  <script src="measure.js"></script><script src="structure.js"></script><script src="measure-ui.js"></script>
+  <script src="scroll.js"></script><script src="engraving.js"></script>
+  <script src="studio-model.js"></script><script src="studio-xml.js"></script><script src="studio-edit.js"></script>
+  <script src="studio-symbols.js"></script><script src="studio-play.js"></script><script src="studio-transport.js"></script>
+  <script src="studio-xml-file.js"></script><script src="studio-voices.js"></script><script src="studio-import.js"></script><script src="studio-store.js"></script><script src="score-pages.js"></script><script src="studio-recovery.js"></script><script src="studio-renderer.js"></script>
+<script src="studio-strip.js"></script><script src="studio-ui.js"></script>
+</template>
+
+<template id="letter-template">
+  <article class="letter-main">
+    <a href="#welcome">返回欢迎页</a> <span class="release-version" data-version></span>
+    <h1>给蓝海合唱团的成员的话</h1>
+    <p>蓝海的各位，大家好！</p>
+    <p>做这个网页，一开始其实是因为我自己。那阵子留给学谱的时间有点紧，我就想稍微「偷懒」一下，试试让 AI 先帮我识谱，再跟着自己的声部练。用着用着，我想到，如果大家也能随时听自己的声部、把难唱的几小节放慢了反复练，或许能让学新曲轻松一点。于是就有了这个网页。</p>
+    <p>团里很多伙伴的乐理知识和读谱经验都比我丰富。AI 识谱也有可能出错，我没能把每首歌、每个声部的每一个音都逐一核对。练习版的准确度也和手头谱面的清晰度、完整度有关，遇到模糊或版本不一致的地方，还得对照原谱和团里的唱法确认。所以我加了乐谱编辑和五线谱制谱工作台。练习时遇到可疑的音，可以对照原谱调整音高，也可以在工作台里修改时值。练习里改过的音和自己的设置，可以存成一份个人存档，下次再接着用。写到这里才发现，原本只想给自己做个跟唱工具，结果功能还真攒了不少。</p>
+    <p>网页里的乐器音色能帮大家熟悉音高和节奏。大家一起唱时的呼吸、咬字和声部之间的呼应，以我现在的能力，还没法模拟出来。曲子最后能唱成什么样，还是靠我们在排练里互相听、一起磨出来。</p>
+    <p>现在网页里收录了我在蓝海能找到的所有谱子。我今年刚入团，以前的谱子还有不少没拿到。以后团里学新曲，我拿到谱子后，会尽量第一时间整理、识谱，再导入网页。</p>
+    <p>如果使用时遇到问题，或者有什么建议、小巧思，都欢迎发邮件给我。要是发现某处唱起来和原谱不一样，告诉我是哪一首、哪个声部、哪几小节，就很有帮助了。我会认真看，能改的就尽量改。</p>
+    <h2>如果以后有人接手这个项目</h2>
+    <p>我把项目的代码地图整理成了一份接手手册。从哪里改谱、怎么加曲、怎样验证播放，到如何打包和发布，都可以顺着手册找到对应文件。如果你想接手，建议同时下载项目 ZIP，里面有同一份地图、源码和一份四小节测试工程。</p>
+    <p>以后每次发布新版本，我会一起更新这份地图，把变更和核验情况写在文末。如果有一天我不能继续维护，也会把地图更新到最后发布的版本，写明当时已经核验的功能和还要接着检查的地方，方便下一位维护者继续做。</p>
+    <p><a href="README.md" download="合唱练习台_代码地图.md">下载项目代码地图（Markdown）</a></p>
+    <p class="letter-contact">反馈邮箱 <a href="mailto:2583393564@qq.com">2583393564@qq.com</a></p>
+    <p>也谢谢帮忙租服务器的同学，让这个网页有了一个大家都能打开的地址。做的过程中确实吃到了时代红利，也感谢 GPT 大人鼎力相助。至于 AI 在学音乐时该帮多少忙，我想每个人都有自己的答案。希望我们用它的时候，还是保留一点谨慎和好奇。遇到拿不准的地方，多听一遍、多翻一眼原谱，也可以找身边的团友一起琢磨。</p>
+    <p>说到用 AI 作曲，我觉得，一段旋律听着顺耳，离真正适合我们唱还有一段距离。比如唱到「想念」两个字，是一个声部轻轻唱出来，还是几个声部慢慢合进来？AI 可以给出好几种写法，可我们心里想的是谁，哪一种唱法最贴近这份心情，还得由人来拿主意。我也提醒自己，别因为生成得快，就把它给的第一版当成定稿，更别随手拿它改掉原谱里的音。做这个练习台，我只想帮大家快一点学会新曲。要是在家先把容易唱串的那两小节练熟，排练时就能少低一会儿头，多看一眼指挥，也多听一听身边的人。</p>
+    <p>先写到这里。以后想到什么，或者网页又有了什么变化，我再回来补上。</p>
+    <p>谢谢大家，排练见！</p>
+  </article>
+</template>
+
+<template id="studio-template">
+  <div class="studio" id="studio">
+    <header class="studio-header">
+      <div><nav class="studio-shortcuts" aria-label="工作台导航"><a class="studio-back" href="#library">练习曲库</a><a class="studio-back" data-resource="assets/studio/about.html" href="assets/studio/about.html" target="_blank" rel="noopener">操作帮助</a></nav><h1 id="st-heading">制谱工作台</h1><span class="release-version" data-version></span></div>
+      <div class="studio-mode-actions" id="st-mode-actions" hidden>
+        <button type="button" id="st-current-mode" aria-pressed="true">跟唱</button><button type="button" id="st-listening" aria-pressed="false" class="listening-toggle" title="启用连奏与轻柔收尾，保留谱面节奏和休止。同样用于导出 WAV。">听曲模式</button>
+        <a id="st-previous" class="studio-mode-link" hidden>打开旧稿</a><a id="st-latest-preset" class="studio-mode-link" hidden>打开新版谱</a><a id="st-switch-mode" class="studio-mode-link"></a>
+        <button id="st-save-shared" type="button" class="studio-solid" hidden>保存到曲库</button>
+        
+        
+      </div>
+    </header>
+    <details class="studio-project" id="st-project">
+      <summary>工程与曲目 <span>打开、保存或导出</span></summary>
+    <div class="studio-commandbar">
+      <section class="studio-command" aria-labelledby="st-project-heading">
+        <h2 id="st-project-heading">工程</h2>
+        <div class="studio-files">
+          <button type="button" id="st-new">新建空白</button><button type="button" id="st-open">打开工程</button>
+          <button type="button" id="st-save" class="studio-solid">导出工程</button>
+          <input type="file" id="st-file" accept=".json,.xml,.musicxml,.mxl" hidden>
+        </div>
+      </section>
+      <details class="studio-command studio-output" id="st-output" open>
+        <summary>交换与输出</summary>
+        <div class="studio-files">
+          <button type="button" id="st-xml">导出 MusicXML</button>
+          <button type="button" id="st-wav">导出 WAV</button>
+          <button type="button" id="st-print">打印编辑谱</button>
+        </div>
+      </details>
+    </div>
+    <section class="studio-presets" aria-labelledby="st-preset-heading">
+      <h2 id="st-preset-heading">曲目预设</h2><a id="st-original" class="studio-mode-link" hidden>打开原始预设</a><a id="st-copy-preset" class="studio-mode-link" hidden>复制原始预设到编辑台</a>
+      <label for="st-preset" class="visually-hidden">曲目预设</label><select id="st-preset"></select>
+      <button type="button" id="st-preset-open">打开预设</button>
+      <button type="button" id="st-preset-reset" hidden>恢复此预设</button>
+      <a id="st-preset-audit" target="_blank" rel="noopener" hidden>逐谱符核验</a>
+    </section>
+    <section class="studio-meta" aria-label="乐谱信息">
+      <label>曲名 <input id="st-title" maxlength="120"></label>
+      <label>署名 <input id="st-composer" maxlength="120"></label>
+      <span id="st-count"></span>
+    </section>
+    </details>
+    <section class="studio-audition" aria-labelledby="st-audition-heading">
+      <div class="studio-strip">
+        <h2 id="st-audition-heading" class="visually-hidden">试听</h2>
+        <label class="studio-listen-part">试听声部 <select id="st-listen-part"></select></label>
+        <button type="button" id="st-divisi-bar" hidden>定位分唱</button>
+        <div class="studio-transport">
+          <button type="button" id="st-play" class="studio-solid" aria-keyshortcuts="Space">播放</button><button type="button" id="st-stop">停止</button>
+          
+                  </div>
+      </div>
+      <details name="studio-playback-panels" class="desk-play-options"><summary>播放设置</summary><div><button type="button" id="st-first-sound">跳到首个有声处</button>
+          <label>速度 <select id="st-rate"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+          <label><input type="checkbox" id="st-click"> 节拍器</label>
+          <label id="st-click-volume-label" hidden>节拍音量 <input id="st-click-volume" type="range" min="0" max="100" value="55" aria-label="节拍器音量"></label>
+          <label><input type="checkbox" id="st-solo"> 只听所选谱表</label>
+</div></details>
+      <details name="studio-playback-panels" class="concert-controls"><summary>定位与循环</summary><div class="studio-position">
+        <div class="studio-timeline">
+          <output id="st-clock"></output>
+          <input type="range" id="st-seek" min="0" step=".001" value="0" aria-label="演奏进度">
+          <button type="button" id="st-fine-seek" aria-pressed="false" title="在当前位置前后约 10 秒内拖动">精细定位</button>
+          <button type="button" id="st-back-second" aria-label="后退一秒">−1 秒</button><button type="button" id="st-forward-second" aria-label="前进一秒">+1 秒</button>
+        </div>
+        <div class="studio-loop" role="group" aria-label="片段循环">
+          <button type="button" id="st-a">设 A</button><button type="button" id="st-b">设 B</button>
+          <button type="button" id="st-loop" aria-pressed="false">A–B 循环</button>
+          <button type="button" id="st-clear-loop">清除循环</button>
+        </div>
+      </div>
+      </details>
+      <details name="studio-playback-panels" class="studio-mix" id="st-mix">
+        <summary class="mix-feature">分声部混音 <span>突出、独奏或静音</span></summary>
+        <section class="studio-mix-panel" aria-labelledby="st-mix-title">
+          <header class="studio-mix-panel-head"><h2 id="st-mix-title">分声部混音</h2><button type="button" id="st-reset-mix">恢复默认混音</button><button type="button" id="st-close-mix">收起</button></header>
+          <div class="studio-mixrows" id="st-mixrows" tabindex="0" role="region" aria-label="声部列表"></div>
+        </section>
+      </details>
+    </section>
+    <div class="studio-feedback"><button type="button" id="st-recovery" hidden>打开上次中断的草稿</button><p id="st-status" role="status" class="studio-status"></p><button type="button" id="st-render-retry" hidden>重试谱面</button></div>
+    <div class="studio-body">
+      <section class="studio-sheet" aria-label="曲谱与歌词">
+        <div class="studio-sheet-top">
+          <div class="studio-sheet-tabs" role="group" aria-label="谱面来源" id="st-sheet-tabs" hidden>
+            <button type="button" id="st-view-score" aria-pressed="true" aria-controls="st-paper">可编辑谱</button>
+            <button type="button" id="st-view-pdf" aria-pressed="false" aria-controls="st-pdf-panel">原谱 PDF</button>
+          </div>
+          <button id="st-find-lyric" type="button" hidden>定位谱上歌词</button>
+          <button id="st-pick-mute" type="button" aria-pressed="false" aria-describedby="st-mute-hint" hidden>屏蔽音符</button>
+          <button class="studio-editor-toggle" id="st-editor-jump" type="button" aria-controls="st-inspector" aria-expanded="false">编辑工具</button>
+        </div>
+        <p id="st-lyric-start" class="studio-hint" hidden></p>
+        <p id="st-mute-hint" role="status" hidden>点谱上要练的和弦，再选要屏蔽的音。再点「屏蔽音符」可取消。</p>
+        <dialog id="st-touch-notes" aria-labelledby="st-touch-title"><h2 id="st-touch-title">点选哪个音？</h2><div id="st-touch-choices"></div><form method="dialog"><button>取消</button></form></dialog>
+        <dialog id="st-mute-dialog" aria-labelledby="st-mute-title"><h2 id="st-mute-title">屏蔽音符</h2><div id="st-mute-body"></div><form method="dialog"><button class="studio-solid">完成</button></form></dialog>
+        <section id="st-lyrics-panel" class="studio-lyrics" aria-label="随谱歌词">
+          <div class="studio-lyrics-head">
+            <h2>随谱歌词</h2>
+            <label>歌词声部 <select id="st-lyrics-part"></select></label>
+            <span id="st-lyrics-location"></span>
+          </div>
+          <p id="st-lyrics-line"></p>
+        </section>
+        <div class="studio-view" id="st-score-controls">
+          <div class="studio-nav-row">
+            <div class="studio-restart"><label><span>起唱<span class="studio-bar-unit">小节</span></span> <select aria-label="起唱小节" id="st-bar"></select></label><button type="button" id="st-restart">从这节重唱</button></div>
+            <div class="studio-page-nav">
+              <button id="st-prev" type="button" aria-label="上一页"><span>上页</span></button><span id="st-page"></span><button id="st-next" type="button" aria-label="下一页"><span>下页</span></button>
+            </div>
+          </div>
+          <div class="studio-size-row">
+            <div class="studio-zoom-tools" role="group" aria-label="乐谱缩放">
+              <label for="st-zoom">缩放</label>
+              <button id="st-zoom-out" type="button" aria-label="缩小乐谱">−</button>
+              <input id="st-zoom" type="range" min="65" max="300" step="1" value="100">
+              <button id="st-zoom-in" type="button" aria-label="放大乐谱">＋</button>
+              <output id="st-zoom-text" for="st-zoom">100%</output>
+            </div>
+            <button type="button" id="st-continuous" aria-pressed="false" aria-controls="st-paper">横向连谱</button>
+            <details class="studio-size-menu"><summary>谱面设置</summary><div class="studio-size-presets">
+            <label class="studio-follow"><input type="checkbox" id="st-follow"> 跟随播放</label>
+            <button type="button" id="st-show-lyrics" aria-controls="st-lyrics-panel" aria-pressed="true">显示歌词</button>
+
+              <button id="st-read-size" type="button">清晰读谱</button><button id="st-fit" aria-pressed="false" type="button">整页预览</button><button id="st-width" type="button">适合宽度</button>
+            </div></details>
+          </div>
+        </div>
+        <div class="studio-notation" id="st-notation-panel">
+          <div class="studio-staff-gutter" id="st-staff-labels" role="group" aria-label="谱表名称" hidden></div>
+          <section class="studio-paper" id="st-paper" tabindex="0" aria-label="可点选的五线谱">
+            <div id="st-render" aria-label="乐谱"></div>
+          </section>
+        </div>
+        <section class="studio-pdf" id="st-pdf-panel" aria-label="曲目原谱 PDF" hidden>
+          <div class="studio-pdf-tools">
+            <a id="st-preset-pdf" target="_blank" rel="noopener">在新窗口打开原谱</a>
+            <a id="st-download-pdf" download hidden>下载 PDF</a>
+          </div>
+          <p id="st-pdf-fallback" class="studio-hint" hidden>此浏览器使用外部 PDF 阅读器。可在新窗口打开原谱。</p>
+          <iframe id="st-pdf-frame" title="曲目原谱 PDF" hidden></iframe>
+        </section>
+      </section>
+      <aside class="studio-inspector" id="st-inspector" tabindex="-1" aria-label="乐谱编辑" hidden>
+        <div class="studio-inspector-toolbar">
+        <div class="studio-inspector-head"><h2>编辑工具</h2><div class="studio-inspector-actions"><button class="studio-jump-paper" id="st-jump-paper" type="button">返回谱面</button><button class="studio-editor-toggle" id="st-close-editor" type="button" aria-controls="st-inspector" aria-expanded="true">收起</button></div></div>
+        <div class="studio-edit-feedback">
+          <p id="st-edit-status" role="status" class="studio-status"></p>
+          <p id="st-rhythm-status" class="studio-status" data-error="true" hidden></p>
+        </div>
+        <div class="studio-edit-location" aria-live="polite"><span id="st-edit-position"></span><span id="st-edit-staff"></span></div>
+        <div class="studio-actions studio-primary-actions">
+          <button id="st-add-note" type="submit" form="st-note-form" class="studio-solid">写入音符</button><button type="button" id="st-free-note">写下一个</button><button type="button" id="st-del-note">删除</button><button type="button" id="st-jump-tuplet-mark">连音标记</button>
+        </div>
+        <div class="studio-keyboard-actions">
+          <button type="button" id="st-keyboard-submit" class="studio-solid" hidden>应用</button>
+          <button type="button" id="st-keyboard-done">收起键盘</button>
+        </div>
+        </div>
+        <div class="studio-context">
+          <label>谱表 <select id="st-part"></select></label><label>记谱层 <select id="st-voice"></select></label>
+        </div>
+        <div class="studio-tabs" role="tablist" aria-label="编辑项目">
+          <button type="button" role="tab" aria-selected="true" aria-controls="st-note-pane" id="st-tab-note">音符</button>
+          <button type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="st-bar-pane" id="st-tab-bar">小节</button>
+          <button type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="st-part-pane" id="st-tab-part">谱表</button>
+          <button type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="st-link-pane" id="st-tab-link">连线</button>
+        </div>
+        <div class="studio-history" role="group" aria-label="编辑历史"><button type="button" id="st-undo" title="Ctrl+Z">撤销</button><button type="button" id="st-redo" title="Ctrl+Shift+Z">重做</button></div>
+        <section id="st-note-pane" role="tabpanel" aria-labelledby="st-tab-note">
+          <form id="st-note-form" novalidate>
+            <section class="studio-note-mute" id="st-note-mute" hidden>
+              <strong>屏蔽音符</strong>
+              <div class="studio-actions"><button type="button" id="st-mute-note" aria-pressed="false">屏蔽整音</button><div id="st-mute-heads" class="studio-actions"></div></div>
+              <p class="studio-field-help">点不想听的音高即可屏蔽，点「恢复」可重新加入。屏蔽的音头在谱上变淡，保留原有时值；试听和 WAV 导出均采用当前选择。</p>
+            </section>
+            <div class="studio-durations" id="st-duration-options" aria-label="常用时值"></div>
+            <div class="studio-grid">
+              <label class="wide">音高或和弦 <input id="st-pitches" placeholder="C4、Bb3 或 C4 Eb4 G4" aria-describedby="st-pitch-help"></label>
+              <p class="studio-field-help wide" id="st-pitch-help">中央 C 写 C4。降号可键入小写 <code>b</code>，例如 <code>Bb3</code>，也可复制 <code>♭</code> 写成 <code>B♭3</code>。升号用 <code>#</code>。和弦用空格分隔，例如 C4 Eb4 G4。休止符填 0，音高以实际发声为准。</p>
+              <label>时间坐标 <input id="st-at" value="0" placeholder="如 0、1/2、2.75" aria-describedby="st-tick-help"></label>
+              <label>音值 <select id="st-base"></select></label>
+              <p class="studio-field-help wide" id="st-tick-help">每小节从 0 开始，按四分音符长度累计。八分音符之后是 1/2，两个四分音符之后是 2。6/8 小节的六个八分拍依次在 0、1/2、1、3/2、2、5/2。</p>
+              <label id="st-exact-label">自定时值 <input id="st-exact" placeholder="如 1/3、1.5" aria-describedby="st-exact-help"></label>
+              <label>附点 <select id="st-dots"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
+              <label>临时记号 <select id="st-acc"><option value="auto">自动</option><option value="natural">♮ 还原</option><option value="flat">♭ 降</option><option value="sharp">♯ 升</option><option value="flat-flat">𝄫 重降</option><option value="double-sharp">𝄪 重升</option><option value="natural-flat">♮♭ 还原后降</option><option value="natural-sharp">♮♯ 还原后升</option></select></label>
+              <p class="studio-field-help wide" id="st-exact-help">仍以四分音符为 1。填 1/3 会发声三分之一个四分音符的长度，填 1.5 相当于附点四分。留空按所选音值和附点计算。</p>
+            </div>
+            <div id="st-duration-readout" class="studio-duration-readout" aria-live="polite" aria-atomic="true">
+              <dl>
+                <div><dt>谱面写法</dt><dd id="st-duration-written"></dd></div>
+                <div><dt>实际时值</dt><dd id="st-duration-net"></dd></div>
+                <div><dt>实际占拍</dt><dd id="st-duration-beats"></dd></div>
+              </dl>
+              <p id="st-duration-detail" hidden></p>
+            </div>
+            <details class="studio-tuplets" id="st-lyric-entry" open>
+              <summary>歌词与音节</summary>
+              <div class="studio-grid">
+                <label>歌词 <input id="st-lyric" maxlength="80" placeholder="写入此音符的歌词"></label>
+                <label>歌词音节 <select id="st-syllabic"><option value="">自动</option><option value="single">整词</option><option value="begin">词首</option><option value="middle">词中</option><option value="end">词尾</option></select></label>
+              <p class="studio-field-help wide">一个词唱在一个音上选「整词」。如果 <em>mu-sic</em> 分在两个音上，分别填写 <em>mu</em> 和 <em>sic</em>，选「词首」和「词尾」。三段及以上的中间部分选「词中」。汉字逐字演唱时可用自动。</p>
+              </div>
+            </details>
+            <details class="studio-tuplets" id="st-expression">
+              <summary>音符表情与奏法</summary>
+              <div class="studio-grid">
+                <label>力度 <select id="st-dyn"></select></label>
+                <p class="studio-field-help wide">p、mf、ff 等从这个音的起音起生效，作用于同一谱表，直到下一处力度变化。sf、sfz、fz 只强调该拍起音。fp、sfp 强起后转弱。</p>
+                <label>装饰音 <select id="st-orn"></select></label>
+                <label>震音线 <select id="st-tremolo"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+                <label>琶音 <select id="st-arpeggio"><option value="">无</option><option value="up">由低到高</option><option value="down">由高到低</option></select></label>
+              </div>
+              <div class="studio-checks" id="st-art"></div>
+              <div class="studio-checks"><label><input type="checkbox" id="st-fermata"> 延长记号</label><label><input type="checkbox" id="st-grace"> 短倚音</label></div>
+              <label id="st-grace-timing" hidden>倚音占拍（四分音符为 1）<input id="st-grace-duration" placeholder="自动"></label>
+            </details>
+          </form>
+          <details class="studio-tuplets" open>
+            <summary>当前小节音符</summary>
+            <ul id="st-events" aria-label="本小节音符"></ul>
+          </details>
+          <details class="studio-tuplets" id="st-tuplet-mark-details">
+            <summary>连音标记（只改谱面）</summary>
+            <form id="st-tuplet-mark-form">
+              <label>显示数字 <input id="st-tuplet-mark-count" type="number" inputmode="numeric" min="2" max="999" step="1" value="3" aria-describedby="st-tuplet-mark-help" required></label>
+              <p id="st-tuplet-mark-help" class="studio-field-help">同一谱表、同一声部内选择起点和终点，可以跨小节，也可以选休止符。数字由你指定。操作只改变括号和数字，保留实际节奏。</p>
+              <div class="studio-actions">
+                <button type="button" id="st-mark-tuplet">设所选符号为起点</button>
+                <button type="button" id="st-tuplet-mark-cancel" hidden>取消选择</button>
+                <button type="submit" id="st-apply-tuplet-mark" hidden>应用标记数字</button>
+                <button type="button" id="st-remove-tuplet-mark" hidden>移除标记</button>
+              </div>
+            </form>
+          </details>
+          <details class="studio-tuplets" id="st-tuplet-details">
+            <summary>按比例写入连音组（计算时值）</summary>
+            <p id="st-tuplet-time" class="studio-hint" role="status"></p>
+            <div class="studio-grid">
+              <label>连音比 <input id="st-tuplet" list="st-tuplet-ratios" value="3:2" placeholder="例如 3:2"></label>
+              <datalist id="st-tuplet-ratios"><option value="3:2"><option value="2:3"><option value="5:4"><option value="6:4"><option value="7:4"><option value="9:8"></datalist>
+              <label>基本音值 <select id="st-tuplet-base"></select></label>
+              <label class="wide">时间坐标（四分音符为 1，从 0 起） <input id="st-tuplet-at" value="0" placeholder="如 0、1/2、2"></label>
+              <label class="wide">每项音高与音值 <input id="st-tuplet-notes" placeholder="C4@8, 0@8, E4@8"></label>
+              <p class="studio-hint">0 为休止。使用 C4@4 写四分音符，D4@8. 写附点八分；省略 @ 时沿用基本音值。可为各项填不同音值，整组仍须填满规定拍长。</p>
+            </div>
+            <div class="studio-actions">
+              <button type="button" id="st-add-tuplet">在起点插入连音组</button>
+              <button type="button" id="st-apply-tuplet" class="studio-solid" hidden>应用当前连音组</button>
+            </div>
+          </details>
+        </section>
+        <section id="st-bar-pane" role="tabpanel" aria-labelledby="st-tab-bar" hidden>
+          <details class="studio-whole-tempo">
+            <summary>整曲 BPM</summary>
+            <form id="st-whole-tempo" class="studio-grid">
+              <label>首小节 BPM <input id="st-whole-bpm" type="number" min="12" max="480" step="any"></label>
+              <label>变速方式 <select id="st-tempo-mode"><option value="relative">保留原有变速</option><option value="absolute">全曲统一 BPM</option></select></label>
+              <button class="studio-solid">应用整曲 BPM</button>
+            </form>
+          </details>
+          <form id="st-bar-form">
+            <fieldset class="studio-fieldset"><legend>拍号与速度</legend>
+            <div class="studio-grid">
+              <label>拍数 <input id="st-beats" type="number" min="1" max="32"></label>
+              <label>每拍音值 <select id="st-unit"></select></label>
+              <label>起始 ♩ BPM <input id="st-bpm" type="number" min="12" max="480" step="any"></label>
+              <label>小节末速度 ♩ BPM <input id="st-tempo-end" type="number" min="12" max="480" step="any" placeholder="留空保持起始速度" aria-describedby="st-tempo-help"></label>
+              <p id="st-tempo-help" class="studio-field-help wide"></p>
+              <label class="wide">实际小节长度（四分音符为 1，0 按拍号） <input id="st-pickup"></label>
+            </div></fieldset>
+            <details class="studio-tuplets">
+              <summary>调号、段落与谱号</summary>
+              <div class="studio-grid">
+              <label>调号 <select id="st-key"></select></label>
+              <label>调式 <select id="st-mode"><option value="major">大调</option><option value="minor">小调</option></select></label>
+              <label>段落标记 <input id="st-rehearsal" maxlength="30"></label>
+              <label>表情术语 <input id="st-words" maxlength="120"></label>
+              <label>小节线 <select id="st-barline"><option value="regular">普通</option><option value="double">双小节线</option><option value="final">终止线</option><option value="dashed">虚线</option></select></label>
+              <label>本处换谱号 <select id="st-local-clef"></select></label>
+              <label class="wide">更改调号时 <select id="st-key-policy"><option value="written">按新调号演奏谱面音</option><option value="sound">保留实际音高</option></select></label>
+              <label class="wide">调号范围 <select id="st-key-scope"><option value="section">从本小节到下一处原有调号前</option><option value="bar">仅本小节</option></select></label>
+              <p class="studio-field-help wide">调号作用于所选范围各谱表的相应音名和各八度。临时记号优先，同一谱表的同音同八度沿用至小节线。保留实际音高时，以临时记号表示原音。</p>
+              <label class="wide">本处换谱号时 <select id="st-local-clef-policy"><option value="written">保留谱线位置，重算音高</option><option value="sound">保留实际音高，重排谱线位置</option></select></label>
+              <p class="studio-field-help wide">本处谱号从这小节起沿用，直到同谱表下一次明确换谱号。</p>
+              </div>
+            </details>
+            <details class="studio-tuplets">
+              <summary>回跳与尾声</summary>
+              <div class="studio-grid">
+              <label>行曲记号 <select id="st-navigation"></select></label>
+              <label>记号或 Segno 代号 <input id="st-nav-label" maxlength="32" placeholder="如 S2，留空为默认"></label>
+              <label>目标 Fine／Coda 代号 <input id="st-nav-coda" maxlength="32" placeholder="如 C2，留空为默认"></label>
+              <label>指令演奏遍次 <input id="st-nav-passes" maxlength="48" placeholder="如 1,3；留空为最后一遍"></label>
+              </div>
+            </details>
+            <div class="studio-actions"><button class="studio-solid">应用本小节</button><button type="button" id="st-insert-bar">插入小节</button><button type="button" id="st-delete-bar">删除小节</button></div>
+            <div class="studio-actions"><button type="button" id="st-left">左移</button><button type="button" id="st-right">右移</button><button type="button" id="st-copy-bar">复制音符</button><button type="button" id="st-paste-bar">粘贴音符</button></div>
+          </form>
+          <details class="studio-tuplets">
+            <summary>反复和一、二房</summary>
+            <p class="studio-hint">可设置嵌套反复和多处回跳。使用 D.C. 或 D.S. 时先放置带相同代号的目标记号。</p>
+            <label><input id="st-repeat-afterjump" type="checkbox"> 回跳后仍演奏此反复</label>
+            <div class="studio-grid">
+              <label>从小节 <input type="number" min="1" id="st-repeat-from"></label><label>到小节 <input type="number" min="1" id="st-repeat-to"></label>
+              <label>遍数 <input type="number" id="st-repeat-times" min="2" max="8" value="2"></label>
+              <label>第一房从小节（可空） <input type="number" min="1" id="st-ending1"></label>
+              <label>第二房结束小节（可空） <input type="number" min="1" id="st-ending2"></label>
+            </div>
+            <div class="studio-actions"><button type="button" id="st-repeat-add">设置反复段</button><button type="button" id="st-repeat-clear">移除此反复段</button></div>
+          </details>
+        </section>
+        <section id="st-part-pane" role="tabpanel" aria-labelledby="st-tab-part" hidden>
+          <form id="st-part-form">
+            <div class="studio-grid">
+              <label class="wide">谱表名称 <input id="st-part-name" maxlength="80"></label>
+              <label>基础谱号 <select id="st-clef"></select></label>
+              <label class="wide">更改基础谱号时 <select id="st-clef-policy"><option value="written">保留谱线位置，重算音高</option><option value="sound">保留实际音高，重排谱线位置</option></select></label>
+              <p class="studio-field-help wide">谱号给每条线和间指定音名与八度。例如高音谱号底线是 E4，低音谱号底线是 G2。重算只作用于使用基础谱号的区段，明确换谱号后的区段沿用其设置。</p>
+              <label>乐器 <select id="st-tone"></select></label>
+              <label>记谱层数 <select id="st-voices"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+            </div>
+            <div class="studio-actions"><button class="studio-solid">应用谱表</button><button type="button" id="st-add-part">新增谱表</button><button type="button" id="st-del-part">移除谱表</button></div>
+            <p class="studio-hint">不同声部可同时有独立节奏。相同起止的叠音可写成和弦。</p>
+          </form>
+        </section>
+        <section id="st-link-pane" role="tabpanel" aria-labelledby="st-tab-link" hidden>
+          <label>记号 <select id="st-link-kind"></select></label>
+          <div class="studio-actions"><button type="button" id="st-link-from">设为起点</button><button type="button" id="st-link-to" class="studio-solid">连接到当前音</button><button type="button" id="st-apply-link" class="studio-solid" hidden>应用连线属性</button></div>
+          <p class="studio-hint" id="st-link-info">在谱面或音符列表选择起点和终点。</p>
+          <ul id="st-links"></ul>
+        </section>
+      </aside>
+    </div>
+    <dialog id="st-leave" class="studio-leave">
+      <h2>保存当前乐谱？</h2>
+      <p id="st-leave-message"></p>
+      <form method="dialog" class="studio-actions">
+        <button value="stay">继续编辑</button><button value="discard">放弃本次更改</button><button value="save" class="studio-solid">保存到曲库</button>
+      </form>
+    </dialog>
+  </div>
+</template>
+
+<template id="home">
+  <section class="intro"><h1>练习曲库</h1><span class="release-version" data-version></span><p>打开曲目试听，或将它作为新工程修改和演奏。</p></section>
+  <div class="list-head"><h2>全部曲目</h2><label class="song-search">查找曲目 <input id="song-search" type="search" placeholder="输入曲名"></label><span id="count"></span></div>
+  
+  <div class="song-list" id="songs"><a class="song-card song-create" href="#studio/new"><span class="song-create-plus" aria-hidden="true">＋</span><strong>新建五线谱</strong></a></div><p id="song-empty" class="notice" hidden>没有找到匹配的曲目。</p>
+<details class="library-sources"><summary>曲谱核验与音源</summary><p class="piano-summary"><a href="assets/lyrics-review.html">歌词与谱面核验</a> · <a href="assets/dropout-audit.html">曲库核验记录</a> · <a href="assets/practice-audit.html">前版逐音核验</a> · <a href="assets/samples/credits.html">乐器采样来源</a></p>
+  <p id="piano-summary" class="piano-summary"></p></details>
+</template>
+<template id="player">
+  <a class="back" href="#library">返回曲目</a>
+  <div class="song-title">
+    <div><h1 id="song-name"></h1><div id="source"></div></div>
+    <div class="practice-files" aria-label="曲谱工具">
+      <section class="file-links" aria-label="编辑">
+        <a id="studio-open" class="practice-studio-link">制谱工作台</a>
+        <a id="measure-open" class="pitch-open">小节编辑</a>
+        <a id="pitch-open">音高编辑</a>
+      </section>
+      <details class="practice-references">
+        <summary>原谱与核验资料</summary>
+        <div class="file-links">
+          <a id="source-link">乐谱 PDF</a><a id="scan-original-link" hidden>原始扫描</a><a id="staff-guide-link" hidden>声部标注 PDF</a>
+          <a id="piano-audit-link" hidden>钢琴核验表</a><a id="audit-link">T2 核验表</a>
+          <a id="tenor-audit-link" hidden>T1 / T2 复核表</a><a id="dropout-audit-link" hidden>漏音核验</a>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div id="track-notice" class="notice" hidden></div>
+  <section class="transport panel" id="practice-controls" aria-label="全曲播放控制">
+    <div class="seek-block"><span id="elapsed">00:00.0</span><label class="visually-hidden" for="seek">播放进度</label><div class="seek-track"><div id="loop-band" hidden></div><input id="seek" type="range" min="0" step="0.01" value="0"></div><span id="duration"></span></div>
+    <div class="play-tools"><div class="play-group"><button class="primary" id="play" aria-keyshortcuts="Space">播放</button><button id="restart">回到开头</button><button type="button" id="listening" aria-pressed="false" class="listening-toggle" title="让连续音的衔接更柔和，保留原节奏。">听曲模式</button><button class="mix-feature" id="mix-jump" type="button" aria-controls="practice-mixer">分声部混音</button><label>播放倍率 <select id="speed"><option value=".5">0.50×</option><option value=".65">0.65×</option><option value=".75">0.75×</option><option value=".85">0.85×</option><option value="1" selected>1.00×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option><option value="1.5">1.50×</option></select></label></div>
+    <div class="loop-tools"><button id="set-a">设 A <span id="a-point"></span></button><button id="set-b">设 B <span id="b-point"></span></button><button id="loop" aria-pressed="false">A–B 循环</button><button id="clear-loop">清除</button></div></div>
+    <div class="metronome-tools"><button id="jump-sound" type="button" hidden>跳到有声处</button>
+      <button id="metronome" type="button" aria-pressed="false">节拍器</button>
+      <label class="metronome-volume">节拍音量
+        <input id="metronome-volume" type="range" min="0" max="100" step="1" value="55" aria-label="节拍器音量">
+        <output id="metronome-level" for="metronome-volume">55%</output>
+      </label>
+    </div>
+    <p id="message" class="message" role="status"></p>
+  </section>
+  <div class="player-grid">
+    <div class="score-tools">
+    <section class="score panel" aria-labelledby="score-title">
+      <div class="panel-head"><h2 id="score-title">乐谱</h2><div class="score-nav"><button id="page-prev" aria-label="上一谱行">上一行</button><span id="page-label"></span><button id="page-next" aria-label="下一谱行">下一行</button></div></div>
+      <p id="arrangement-note" class="staff-note" hidden>当前小节使用自定义设置，红线按小节进度走原谱。打开「小节编辑」可查看改动。</p>
+      <p id="staff-note" class="staff-note" hidden></p>
+      <div class="score-reference">
+        <div id="staff-rail" class="staff-rail" aria-label="当前谱行声部标记" hidden></div>
+        <div class="score-viewport" id="score-window" tabindex="0" aria-label="横向滚动乐谱"><div id="score-rail" class="score-rail"><div id="scanline" class="scanline" aria-label="当前播放位置"></div></div></div>
+      </div>
+      <div class="engraving-help">
+        <label id="score-staff-options" hidden>显示谱表 <select id="score-staff-view"><option value="choir" selected>合唱四部</option><option value="all">合唱与钢琴</option><option value="piano">钢琴</option></select></label>
+        <span id="engraving-help" hidden>滚轮或双指缩放。拖动横向浏览，单击定位，双击编辑小节。</span>
+      </div>
+      <div class="score-foot"><label><input id="follow" type="checkbox" checked> 跟随播放</label><span id="position-label"></span><label for="scale">缩放 <select id="scale"><option value="100">100%</option><option value="125">125%</option><option value="150">125%</option><option value="200">200%</option></select></label></div>
+    </section>
+  <section class="tempo panel" aria-labelledby="tempo-heading">
+    <div class="panel-head"><h2 id="tempo-heading">乐谱速度</h2><span id="tempo-summary"></span></div>
+    <div class="tempo-tools">
+      <label>整曲 BPM <input id="whole-bpm" type="number" min="12" max="480" step="any" inputmode="decimal" aria-label="整曲 BPM"></label>
+      <label>速度模式 <select id="tempo-mode"><option value="relative">保留原谱变速</option><option value="absolute">全曲统一 BPM</option></select></label>
+      <button id="edit-current" type="button">编辑当前小节</button>
+      <button id="reset-tempo" type="button">恢复原谱速度</button>
+    </div>
+    <p class="tempo-error message" id="tempo-error" role="status"></p>
+    <details id="bar-editor"><summary>逐小节编辑 BPM</summary>
+      <p class="tempo-note">此处的 BPM 为基础设置，反复段共用。独立「小节编辑」里的 BPM 优先，并可按遍次设置。</p>
+      <div class="tempo-table"><table>
+        <thead><tr><th scope="col">小节</th><th scope="col">原谱 BPM</th><th scope="col">自定 BPM</th></tr></thead>
+        <tbody id="bar-bpms"></tbody>
+      </table></div>
+    </details>
+  </section>
+    </div>
+    <section class="mixer panel" id="practice-mixer" aria-labelledby="mixer-title" tabindex="-1">
+      <div class="panel-head"><h2 id="mixer-title">分声部混音</h2><div class="mixer-actions"><button id="mix-back" type="button">返回播放</button><button id="reset-mix">恢复默认</button></div></div>
+      <label class="focus-control">突出声部 <select id="focus"></select></label>
+      <div id="tracks"></div>
+      <p class="mix-help">每条音轨音量为 0%–200%，可单独静音或独奏。</p>
+    </section>
+  </div>
+</template>
+<template id="pitch-editor">
+  <section class="pitch-editor" aria-labelledby="pitch-title">
+    <a id="pitch-back" class="back">← 返回跟唱</a>
+    <div class="pitch-header">
+      <div><p id="pitch-song"></p><h1 id="pitch-title">音高编辑</h1></div>
+      <span id="pitch-total" aria-live="polite"></span>
+    </div>
+    <section class="panel pitch-panel" aria-labelledby="pitch-table-title">
+      <div class="panel-head"><h2 id="pitch-table-title">逐音对照</h2><a id="pitch-score" target="_blank" rel="noopener">查看原谱</a></div>
+      <div class="pitch-tools">
+        <label>声部 <select id="pitch-track"></select></label>
+        <label>小节 <select id="pitch-measure"></select></label>
+        <div class="pitch-buttons">
+          <button type="button" id="pitch-previous">上一小节</button>
+          <button type="button" id="pitch-next">下一小节</button>
+        </div>
+        <div class="pitch-buttons">
+          <button type="button" id="pitch-listen-measure">试听本小节</button>
+          <button type="button" id="pitch-stop" disabled>停止试听</button>
+        </div>
+      </div>
+      <p class="pitch-help">可输入音名（如 C4、F♯4 或 Bb3）或 MIDI 数字。回车应用，清空后恢复默认。反复可按遍次单独改；延音沿用起音的设置。</p>
+      <div class="pitch-table"><table>
+        <thead><tr><th scope="col">拍位</th><th scope="col">默认音高</th><th scope="col">练习音高</th><th scope="col">操作</th></tr></thead>
+        <tbody id="pitch-notes"></tbody>
+      </table></div>
+      <p id="pitch-empty" class="pitch-help" hidden>这个声部在本小节休止。</p>
+      <div class="pitch-tools">
+        <button type="button" id="pitch-reset-measure">恢复本声部本小节</button>
+        <button type="button" id="pitch-reset-all">恢复本曲全部声部</button>
+        <button type="button" id="pitch-undo">撤销上一步</button>
+      </div>
+      <p id="pitch-message" class="message pitch-help" role="status"></p>
+      <datalist id="pitch-names"></datalist>
+    </section>
+    <details class="panel pitch-diff">
+      <summary id="pitch-count">音高差异</summary>
+      <p class="pitch-help">存档会记录每个被改的音。用页面上方的「保存存档」「读取存档」管理文件。</p>
+      <p id="pitch-none" class="pitch-help">本曲暂无改动。</p>
+      <div class="pitch-table"><table>
+        <thead><tr><th scope="col">声部</th><th scope="col">小节</th><th scope="col">默认 → 自定义</th><th scope="col">拍位和原始时间</th></tr></thead>
+        <tbody id="pitch-differences"></tbody>
+      </table></div>
+    </details>
+  </section>
+</template>
+<noscript>请启用浏览器的 JavaScript 后重新打开本页。</noscript>
+<template id="measure-editor">
+  <section class="arr-editor" aria-labelledby="arr-heading">
+    <a class="back" id="arr-back">← 返回跟唱</a>
+    <div class="arr-heading">
+      <div><p id="arr-song"></p><h1 id="arr-heading">小节编辑</h1></div>
+      <output id="arr-status"></output>
+    </div>
+    <section class="panel" aria-label="选择小节与拍号">
+      <div class="arr-toolbar arr-nav">
+        <label>小节 <select id="arr-select"></select></label>
+        <button type="button" id="arr-prev">上一小节</button>
+        <button type="button" id="arr-next">下一小节</button>
+        <a id="arr-score" target="_blank" rel="noopener">原谱 PDF</a>
+      </div><div class="arr-toolbar">
+        <strong id="arr-total-bars"></strong>
+        <button type="button" id="arr-insert-bar">在此后插入小节</button>
+        <button type="button" id="arr-delete-bar">删除当前小节</button>
+        <span class="arr-reorder" id="arr-reorder" hidden>
+          <button type="button" id="arr-move-left">当前小节左移</button>
+          <button type="button" id="arr-move-right">当前小节右移</button>
+        </span>
+        <button type="button" id="arr-reset-order">恢复原小节顺序</button>
+      </div>
+      <form id="arr-form" class="arr-toolbar arr-settings">
+        <label>拍号 <input id="arr-num" type="number" min="1" max="32" step="1" required aria-label="拍号分子"></label>
+        <span aria-hidden="true">/</span><select id="arr-den" aria-label="拍号分母"><option>1</option><option>2</option><option>4</option><option>8</option><option>16</option><option>32</option></select>
+        <label>♩ BPM <input id="arr-bpm" type="number" min="12" max="480" step="any" aria-label="小节 BPM"></label>
+        <button type="submit" class="primary">应用拍号与 BPM</button>
+        <button type="button" id="arr-restore">恢复原小节</button>
+        <button type="button" id="arr-undo">撤销</button>
+      </form>
+      <p id="arr-baseline" class="arr-help"></p>
+      <p id="arr-meter-help" class="arr-help">BPM 留空沿用当前的基础速度。缩短小节时，超出新拍号的音符会裁切。</p>
+    </section>
+    <section class="panel arr-events" aria-labelledby="arr-events-title">
+      <div class="panel-head"><h2 id="arr-events-title">小节内的音符</h2><span id="arr-track-status"></span></div>
+      <div class="arr-toolbar">
+        <label>声部 <select id="arr-track"></select></label>
+        <button type="button" class="primary" id="arr-listen">试听本小节</button>
+        <button type="button" id="arr-stop" disabled>停止</button>
+        <label><input type="checkbox" id="arr-all"> 试听全部声部</label>
+        <label><input type="checkbox" id="arr-click"> 试听节拍器</label>
+      </div>
+      <section id="arr-engraving" class="arr-engraving" aria-label="当前声部五线谱" hidden>
+        <div class="arr-toolbar"><strong>五线谱预览</strong><span>空拍会自动显示为休止符。</span></div>
+        <div id="arr-engraving-window" class="score-viewport" tabindex="0" aria-label="当前小节五线谱">
+          <div id="arr-engraving-rail" class="score-rail"><div id="arr-engraving-line" class="scanline" hidden></div></div>
+        </div>
+      </section>
+      <div class="arr-plot">
+        <div id="arr-ruler" aria-label="小节拍数"></div>
+        <div id="arr-roll" aria-label="自定义音符时间轴"></div>
+        <div id="arr-playhead" hidden></div>
+      </div>
+      <p class="arr-help">从 0 开始填拍位，四分音符的时值为 1。可填小数或分数，例如 1/2、1/3。回车或离开输入框后应用。同拍不同音高可组成和弦。勾选「接续」可连接前一个连续同音。</p>
+      <div class="arr-toolbar arr-commands">
+        <button type="button" id="arr-add-note">添加音符</button>
+        <button type="button" id="arr-add-rest">添加休止符</button>
+        <button type="button" id="arr-copy">复制此声部</button>
+        <button type="button" id="arr-paste">粘贴到此声部</button>
+        <button type="button" id="arr-clear">清空此声部</button>
+        <button type="button" id="arr-restore-track">恢复此声部</button>
+      </div>
+      <p id="arr-message" class="arr-message" role="status"></p>
+      <p id="arr-empty" class="arr-help">当前声部没有音符，可添加音符或休止符。</p>
+      <div class="arr-table"><table><thead><tr>
+        <th>类型</th><th>起始拍位</th><th>时值</th><th>音高</th><th>接续同音</th><th>操作</th>
+      </tr></thead><tbody id="arr-notes"></tbody></table></div>
+    </section>
+    <details class="panel arr-diff"><summary>对照原轨音符</summary>
+      <p class="arr-help" id="arr-original-empty">原轨在此小节没有起音或延音。</p>
+      <div class="arr-table"><table><thead><tr><th>起始拍位</th><th>时值</th><th>原音高</th><th>衔接</th></tr></thead><tbody id="arr-original-body"></tbody></table></div>
+    </details>
+    <details class="panel arr-diff"><summary id="arr-change-count">已修改的小节</summary>
+      <p class="arr-help">页面上方的「保存存档」和「读取存档」包含小节编辑。</p>
+      <p class="arr-help" id="arr-no-changes">本曲暂无自定义小节。</p>
+      <div id="arr-changes" class="arr-toolbar"></div>
+    </details>
+  </section>
+</template>
+
+<script src="runtime.js"></script>
+</body></html>

@@ -1,0 +1,54 @@
+{
+  "browser": "Edg/158.0.4370.45",
+  "format": "PCM 16-bit stereo 44100 Hz",
+  "clips": [
+    {
+      "id": "wind",
+      "a": 26,
+      "b": 49,
+      "rate": 1,
+      "click": false,
+      "listening": false,
+      "frames": 1027530,
+      "peakDbFS": -6.182197543593024,
+      "rmsDbFS": -25.997570363965533,
+      "fullScaleSamples": 0,
+      "samePcmSamples": 2054980,
+      "changedPcmSamples": 80,
+      "peakDifferenceLsb": 1,
+      "relativeRmsError": 0.000003798055648457619
+    },
+    {
+      "id": "zigu",
+      "a": 31,
+      "b": 52.6,
+      "rate": 0.75,
+      "click": true,
+      "listening": true,
+      "frames": 1283310,
+      "peakDbFS": -2.9042899535308155,
+      "rmsDbFS": -18.17395910220754,
+      "fullScaleSamples": 0,
+      "samePcmSamples": 2537801,
+      "changedPcmSamples": 28819,
+      "peakDifferenceLsb": 208,
+      "relativeRmsError": 0.0006214933348060542
+    },
+    {
+      "id": "world",
+      "a": 60,
+      "b": 71.5,
+      "rate": 1.25,
+      "click": false,
+      "listening": false,
+      "frames": 418950,
+      "peakDbFS": -3.696665353305592,
+      "rmsDbFS": -19.37155516702852,
+      "fullScaleSamples": 0,
+      "samePcmSamples": 837772,
+      "changedPcmSamples": 128,
+      "peakDifferenceLsb": 1,
+      "relativeRmsError": 0.0000035086230568296048
+    }
+  ]
+}
