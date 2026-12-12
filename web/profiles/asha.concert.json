@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "songId": "asha",
+  "style": "dramatic",
+  "tracks": [
+    {
+      "staffId": "aff2d02adef349658862b49c0e2b87cb",
+      "tone": "flute",
+      "pan": -0.45
+    },
+    {
+      "staffId": "02e5fa3538fc4f47b8c42f855231fe20",
+      "tone": "violin",
+      "pan": -0.29
+    },
+    {
+      "staffId": "ce220c7590b94ff5a231e0564c384733",
+      "tone": "oboe",
+      "pan": -0.13
+    },
+    {
+      "staffId": "17b61eee59804008a42cc0aab4f295a2",
+      "tone": "clarinet",
+      "pan": 0.2
+    },
+    {
+      "staffId": "6985145d465c4e8b99d1865f706f619e",
+      "tone": "cello",
+      "pan": 0.38
+    },
+    {
+      "staffId": "54901d91dd564794871bb9d398c02030",
+      "tone": "viola",
+      "pan": 0
+    },
+    {
+      "staffId": "000282f7a7d44dd39782e3e36ba661b1",
+      "tone": "grand",
+      "pan": 0.04
+    }
+  ],
+  "wet": 0.225,
+  "pedalSensitivity": 0.74,
+  "overlapMs": 24,
+  "dynamicCurve": [
+    0,
+    0.21,
+    0.52,
+    0.82,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "6470311939eb4b1c8d8fa0aff8459f39",
+      "toBarId": "437aed5a697c4d9fa521ce3ad7822786",
+      "gainDb": -1.2
+    },
+    {
+      "fromBarId": "0aa2e5d03ff04774878bb7793d1c4c59",
+      "toBarId": "57c3cbf02b4c47b88d3afc74708d6279",
+      "gainDb": -0.5
+    },
+    {
+      "fromBarId": "f42e08f62c4f481c84fe232ca6ea58b9",
+      "toBarId": "4b6a04092bbf43cdb4d7029524d334ed",
+      "gainDb": 0.6
+    },
+    {
+      "fromBarId": "fe0f890af57d4e3abc5c47ae95b33a4c",
+      "toBarId": "0c4f8d61be1d4b77ad88b68b9e9fdb87",
+      "gainDb": 0.9
+    },
+    {
+      "fromBarId": "648bcf7633be42d0b6a31ab662ea6725",
+      "toBarId": "99eb2c63b8f0499c8474b03cecec6efb",
+      "gainDb": 0.2
+    }
+  ]
+}

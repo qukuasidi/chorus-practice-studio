@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "songId": "hope",
+  "style": "lyrical",
+  "tracks": [
+    {
+      "staffId": "27be760b216e465a8511d428a6af4c98",
+      "tone": "violin",
+      "pan": -0.37
+    },
+    {
+      "staffId": "fd98d2d80b6647498a83f812078df273",
+      "tone": "oboe",
+      "pan": -0.15
+    },
+    {
+      "staffId": "3394cc0d65e64075aba8dcbc3ab1f28e",
+      "tone": "clarinet",
+      "pan": 0.08
+    },
+    {
+      "staffId": "fdbd1b65ac40493f84bc9e6741933e01",
+      "tone": "cello",
+      "pan": 0.27
+    },
+    {
+      "staffId": "6fd68a404e364a408884d26ef7fdbe9a",
+      "tone": "viola",
+      "pan": 0.42
+    },
+    {
+      "staffId": "4384fbaeb4a84b2195fb8c6d81eb6c24",
+      "tone": "grand",
+      "pan": 0.01
+    }
+  ],
+  "wet": 0.235,
+  "pedalSensitivity": 0.54,
+  "overlapMs": 39,
+  "dynamicCurve": [
+    0,
+    0.19,
+    0.47,
+    0.77,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "5f3b3903927c46a4b1673a482d11a9b5",
+      "toBarId": "d62c05967e6f491690939e2bf6a89049",
+      "gainDb": -1.1
+    },
+    {
+      "fromBarId": "1ee6a56669c14d84ab3b3cf8929484df",
+      "toBarId": "edfecb7050bf4fccb90c6f544acc9677",
+      "gainDb": -0.4
+    },
+    {
+      "fromBarId": "fa840531583f42958abca6372a2582bc",
+      "toBarId": "3aef95a45e71488391034a5dd5b8500a",
+      "gainDb": 0.4
+    },
+    {
+      "fromBarId": "a71f3d63c17043a1a6d8921c5af01497",
+      "toBarId": "d3e0dfcfe56b4e9a991b98b36bdee975",
+      "gainDb": 1.1
+    },
+    {
+      "fromBarId": "03a0e61d46da4fb6a8cf4227446f7a2c",
+      "toBarId": "b31e41af66114e91bdbdef4e02216752",
+      "gainDb": -0.2
+    },
+    {
+      "fromBarId": "7964f00718cd484ea3ddb0d1df07145b",
+      "toBarId": "b99a3e29e14246c6960f7917e9925798",
+      "gainDb": -1.6
+    }
+  ]
+}

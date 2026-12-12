@@ -1,0 +1,22 @@
+# 系统与编辑器
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+
+# 依赖
+node_modules/
+
+# ---- 以下为大体积 / 版权资源，仅本地交付包保留，不入版本库 ----
+# 1) 曲谱扫描件 19 个，约 81.5 MB；影响「原谱 PDF / 原件」视图（其余功能不受影响）
+*.pdf
+# 2) 内置 Node 运行时，83.0 MB；缺失时 Start.bat 会回退到 PATH 中的 node / python
+runtime/node.exe
+# 3) reference/ 下的溯源副本，116 个文件约 42.6 MB，与 web/ 内资源重复
+*.source
+
+# 需要临时纳入某个被忽略的文件时：git add -f 路径

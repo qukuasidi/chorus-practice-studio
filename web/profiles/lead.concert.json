@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "songId": "lead",
+  "style": "dramatic",
+  "tracks": [
+    {
+      "staffId": "995c29d8d7824300a9a75e109315ef89",
+      "tone": "flute",
+      "pan": -0.52
+    },
+    {
+      "staffId": "bfea6cd3ee6446239a0b61dfd099fe31",
+      "tone": "violin",
+      "pan": -0.38
+    },
+    {
+      "staffId": "fd0909b06e20476abe654cc58b9a7033",
+      "tone": "oboe",
+      "pan": -0.24
+    },
+    {
+      "staffId": "6f33ea3f3b814720ba0d1aee81b38133",
+      "tone": "viola",
+      "pan": -0.11
+    },
+    {
+      "staffId": "9fe1077a35814cdeb2d3dd2726b89c6f",
+      "tone": "clarinet",
+      "pan": 0.11
+    },
+    {
+      "staffId": "8b1464c9769148a68f04afb6d0e2f576",
+      "tone": "trumpet",
+      "pan": 0.24
+    },
+    {
+      "staffId": "97484d1e26d14dceb5b46cf1e87c6b76",
+      "tone": "cello",
+      "pan": 0.37
+    },
+    {
+      "staffId": "2d33109202d3483bb03f21cdf31ad443",
+      "tone": "organ",
+      "pan": 0.52
+    },
+    {
+      "staffId": "37ab4c516cd941859617cc9f8c00f347",
+      "tone": "grand",
+      "pan": 0.02
+    }
+  ],
+  "wet": 0.27,
+  "pedalSensitivity": 0.66,
+  "overlapMs": 28,
+  "dynamicCurve": [
+    0,
+    0.18,
+    0.43,
+    0.76,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "cf767a20ee47448b93c7df96e9d869c5",
+      "toBarId": "8d7ae4053c0d473aae26dfea81ae536c",
+      "gainDb": -1.5
+    },
+    {
+      "fromBarId": "26d999fd595b41c69d710f74b590e3aa",
+      "toBarId": "d566b939352d493ba0a01621bc43b87d",
+      "gainDb": -0.4
+    },
+    {
+      "fromBarId": "a02683ba5b9e4385b0c9e93831c93af1",
+      "toBarId": "d9a83a149b44494eaf4a1625305aa3dc",
+      "gainDb": 0.3
+    },
+    {
+      "fromBarId": "5758c7c22f2b4a67b2d94a99af4fe1d0",
+      "toBarId": "6cab083e75d647f19281423bfaf768dd",
+      "gainDb": 0.8
+    },
+    {
+      "fromBarId": "09003ec9c0104cbf929f3abb2a4447be",
+      "toBarId": "41e6507bd9d447468e248229252efa72",
+      "gainDb": 0.4
+    },
+    {
+      "fromBarId": "ae81b66f73ec42ef88786714cb0cca00",
+      "toBarId": "871c64cb42e445ebb34c15e80d6a4c36",
+      "gainDb": 1.4
+    }
+  ]
+}

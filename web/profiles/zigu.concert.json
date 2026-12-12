@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "songId": "zigu",
+  "style": "dramatic",
+  "tracks": [
+    {
+      "staffId": "0f9c81759872431bbed25c05fb285efb",
+      "tone": "violin",
+      "pan": -0.51
+    },
+    {
+      "staffId": "3458f2b491dc61dcda00d409da1ed883",
+      "tone": "flute",
+      "pan": -0.38
+    },
+    {
+      "staffId": "29e50c05a2d3441cbe17e2d1f4660464",
+      "tone": "oboe",
+      "pan": -0.24
+    },
+    {
+      "staffId": "955f13ef82cfe9ac9e0aa7849a2e4aad",
+      "tone": "viola",
+      "pan": -0.1
+    },
+    {
+      "staffId": "6d3ce18b2ec142118826608190586024",
+      "tone": "clarinet",
+      "pan": 0.11
+    },
+    {
+      "staffId": "791f034bbc6b8c5e9b71e1a4bac23782",
+      "tone": "cello",
+      "pan": 0.22
+    },
+    {
+      "staffId": "d942b9233cc74667965857bfaa328e5d",
+      "tone": "trumpet",
+      "pan": 0.36
+    },
+    {
+      "staffId": "8d3c526fce88336ec27e8e5867bef534",
+      "tone": "cello",
+      "pan": 0.5
+    },
+    {
+      "staffId": "154150ab3ef0486dab972ea98a58dd54",
+      "tone": "grand",
+      "pan": 0.22
+    },
+    {
+      "staffId": "3e14aefafe7846b48407393f33a1ba3a",
+      "tone": "grand",
+      "pan": -0.2
+    }
+  ],
+  "wet": 0.24,
+  "pedalSensitivity": 0.79,
+  "overlapMs": 23,
+  "dynamicCurve": [
+    0,
+    0.16,
+    0.44,
+    0.8,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "63d862ad52d74acb8c6db89d98550bff",
+      "toBarId": "6e0860a58071433092395685474493fa",
+      "gainDb": 0.2
+    },
+    {
+      "fromBarId": "2d222cdc1e1f4b1e90e49650d396b850",
+      "toBarId": "e27c6675fd7147148881f0541df84d1f",
+      "gainDb": -0.7
+    },
+    {
+      "fromBarId": "1b059457dbef41bfacb983b6212b3732",
+      "toBarId": "04c51ceb166046ce820746e645de3884",
+      "gainDb": -1.1
+    },
+    {
+      "fromBarId": "aa6a759e88ad403e8389b02b304ae874",
+      "toBarId": "949793b1eac1405b8ca7dc1fc6c68d5e",
+      "gainDb": -0.7
+    },
+    {
+      "fromBarId": "5f910ea3f115458391b1d1346956424b",
+      "toBarId": "b9a1ef05015f44b98ae32c384638080b",
+      "gainDb": -0.4
+    },
+    {
+      "fromBarId": "64f67727aabd4869af7da8b7f5ab7eaf",
+      "toBarId": "74dc5cbad64f4be19cd1ccf7c0726ec7",
+      "gainDb": -0.1
+    },
+    {
+      "fromBarId": "3d1e8ae82af94894b4e2b8fa00cbdc46",
+      "toBarId": "fc010bccad074b8eaa4726e9ebcd4eec",
+      "gainDb": 0.3
+    },
+    {
+      "fromBarId": "b1c7743907564ed3a9ccae6441bd1fec",
+      "toBarId": "0dc3216821f249289bf5e467b0d9c9f3",
+      "gainDb": 1.1
+    },
+    {
+      "fromBarId": "9bf2f4bcb2dd405299d89c9980ae0345",
+      "toBarId": "54defc8a83164cf18104635c1fcf3a37",
+      "gainDb": 0.6
+    },
+    {
+      "fromBarId": "12b352315d674470b98a8275ca02eab7",
+      "toBarId": "5fd7b795d9c44f08ab69275aff47e74e",
+      "gainDb": 1.4
+    }
+  ]
+}

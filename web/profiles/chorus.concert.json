@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "songId": "chorus",
+  "style": "rhythmic",
+  "tracks": [
+    {
+      "staffId": "215a50cff16f42c58a4b70b18918bd26",
+      "tone": "flute",
+      "pan": -0.32
+    },
+    {
+      "staffId": "bb8626774c104185b09abb73f05c8807",
+      "tone": "oboe",
+      "pan": -0.13
+    },
+    {
+      "staffId": "07caa7c2a0a54153938d449d58575c96",
+      "tone": "clarinet",
+      "pan": 0.14
+    },
+    {
+      "staffId": "553ce865078944b7869ee64d891a754d",
+      "tone": "cello",
+      "pan": 0.34
+    },
+    {
+      "staffId": "ed8cddbf0edc41b9a0e1293b570e724a",
+      "tone": "grand",
+      "pan": 0.02
+    }
+  ],
+  "wet": 0.15,
+  "pedalSensitivity": 0.83,
+  "overlapMs": 21,
+  "dynamicCurve": [
+    0,
+    0.24,
+    0.53,
+    0.82,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "2a3d5fb0d965468f9bc8a5933e9efec3",
+      "toBarId": "3fcfcaf69ba34f918bddf44ad236f90a",
+      "gainDb": -0.8
+    },
+    {
+      "fromBarId": "c552e938e01e4f33ad6cf515115d7e52",
+      "toBarId": "cb58cabc6fc84be6a9948cdeb8e5567a",
+      "gainDb": -0.1
+    },
+    {
+      "fromBarId": "235a287a013b4fe3b9d5176c955bf3f4",
+      "toBarId": "b395c10bee2b4eadb460a8330adf922f",
+      "gainDb": 0.7
+    },
+    {
+      "fromBarId": "b25f9628a8674029b6037d0dadbb1885",
+      "toBarId": "92e7359ca77d4e56bb85d72bd29a5f1d",
+      "gainDb": 0.2
+    },
+    {
+      "fromBarId": "50469ec1e4a34256bde814009c2c0e77",
+      "toBarId": "5e4391331a724175b0c3374d32ac20de",
+      "gainDb": 1
+    },
+    {
+      "fromBarId": "88a3f054ee4b4010a2380aecf897b025",
+      "toBarId": "af40db2d51094d8ba4ca6a59d3cc5304",
+      "gainDb": -1.5
+    },
+    {
+      "fromBarId": "6351a6f5c86c4ea58cae0cf5c5a5c9ea",
+      "toBarId": "5877ff609e9d4abaa495820238030be3",
+      "gainDb": 0.4
+    },
+    {
+      "fromBarId": "e7cdb577eb9a43fd98e83013cf131249",
+      "toBarId": "fa833b94f2224c8488c15c479d080376",
+      "gainDb": 1.2
+    },
+    {
+      "fromBarId": "3257218e10f644a9a01bd5b085be2230",
+      "toBarId": "e002b6809cca4f3387bb20b90c9d136d",
+      "gainDb": -0.8
+    }
+  ]
+}

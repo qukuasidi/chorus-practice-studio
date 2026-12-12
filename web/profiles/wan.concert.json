@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "songId": "wan",
+  "style": "dramatic",
+  "tracks": [
+    {
+      "staffId": "f59c0ed9d05f4e64b39c35d7a822ae9b",
+      "tone": "flute",
+      "pan": -0.35
+    },
+    {
+      "staffId": "2230f608ea65425c83758c0441038de7",
+      "tone": "oboe",
+      "pan": -0.18
+    },
+    {
+      "staffId": "f9dbb7b040774a9fa4a3c6cd5f6084aa",
+      "tone": "clarinet",
+      "pan": 0.16
+    },
+    {
+      "staffId": "405270e4975b4fffa3ad508427a9993a",
+      "tone": "cello",
+      "pan": 0.38
+    },
+    {
+      "staffId": "85d69f65809f4cf58a29eedf6d1c945a",
+      "tone": "violin",
+      "pan": 0
+    }
+  ],
+  "wet": 0.26,
+  "pedalSensitivity": 0,
+  "overlapMs": 38,
+  "dynamicCurve": [
+    0,
+    0.22,
+    0.46,
+    0.8,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "d71e498c1fce4cb18dcc7631818ee752",
+      "toBarId": "9189f23887ee4cc58feb47dbcef442d3",
+      "gainDb": -1
+    },
+    {
+      "fromBarId": "6a5ca724565345cdbeab0e5d347c3f84",
+      "toBarId": "bb0bb7e1556b499c85dfe4b67f8174f7",
+      "gainDb": 0.2
+    },
+    {
+      "fromBarId": "5aeaeb0223f94cd2bfe01786a5330008",
+      "toBarId": "56c97dacc8464f1687b172a2024d13a4",
+      "gainDb": 0.5
+    },
+    {
+      "fromBarId": "bcab1a6d550e4438b7b447c4bef1603a",
+      "toBarId": "2a8abeb99cd345dea3bd78306f0fa08e",
+      "gainDb": -1
+    },
+    {
+      "fromBarId": "90bfa6dfc5994c579fc78eb5a1ece952",
+      "toBarId": "bb10cccfe172422ba39c595fbf237d71",
+      "gainDb": -0.8
+    },
+    {
+      "fromBarId": "aff08716963f46408fec0b2e3415c790",
+      "toBarId": "7110dd8fe48e4368ad18f1fe9a9836d7",
+      "gainDb": 0.3
+    },
+    {
+      "fromBarId": "8a52ce2c57c7485f8af4f77f7e85ceeb",
+      "toBarId": "e6e03609e7334da888a952917eb49d50",
+      "gainDb": 1.1
+    },
+    {
+      "fromBarId": "6231b7956f7a41cf9dc5ee64e0e90275",
+      "toBarId": "c909ffba950446b986ad4ffa93980f6c",
+      "gainDb": -0.4
+    }
+  ]
+}

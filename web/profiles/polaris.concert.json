@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "songId": "polaris",
+  "style": "rhythmic",
+  "tracks": [
+    {
+      "staffId": "32ff54493d524d84980fa9dc3d0e0e08",
+      "tone": "flute",
+      "pan": -0.38
+    },
+    {
+      "staffId": "8acf21088bac42e2a2469af29231e291",
+      "tone": "violin",
+      "pan": -0.24
+    },
+    {
+      "staffId": "ff00a94b052c4759ac6d7a2222535bc1",
+      "tone": "oboe",
+      "pan": -0.09
+    },
+    {
+      "staffId": "b6cbc68f30974a23a41ece5cfa9997f0",
+      "tone": "viola",
+      "pan": 0.09
+    },
+    {
+      "staffId": "a6b58431bd144f1ab00b7a4b1b43b5f5",
+      "tone": "clarinet",
+      "pan": 0.24
+    },
+    {
+      "staffId": "6a32dac801c141fbaa2f401870c36c7e",
+      "tone": "cello",
+      "pan": 0.38
+    }
+  ],
+  "wet": 0.29,
+  "pedalSensitivity": 0,
+  "overlapMs": 43,
+  "dynamicCurve": [
+    0,
+    0.19,
+    0.43,
+    0.72,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "2fc0f03e22a345a7817bd5d6d0b2b96e",
+      "toBarId": "8c269a6a4200476fb5f4cb250943c106",
+      "gainDb": -1.8
+    },
+    {
+      "fromBarId": "22d8459428454c9cb19e598ac342be4b",
+      "toBarId": "9814627ca7f44f589d8b36dc38fe5bb6",
+      "gainDb": -0.8
+    },
+    {
+      "fromBarId": "cc9fd9b83b844906b42db2c2757d73f9",
+      "toBarId": "1182b9c962f64f02821931aac14d2fbd",
+      "gainDb": 0.5
+    },
+    {
+      "fromBarId": "d1328f26030d4801bbae1dff758cbf48",
+      "toBarId": "063297b933a149a1831d94af6f632941",
+      "gainDb": 1
+    },
+    {
+      "fromBarId": "e7b01d1838524b2aa70adcd90316dfee",
+      "toBarId": "afcbc45b691e45e38567b1c40dbf276e",
+      "gainDb": -1.3
+    }
+  ]
+}

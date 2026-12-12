@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "songId": "world",
+  "style": "lyrical",
+  "tracks": [
+    {
+      "staffId": "122f68c956f44d8290997599335866b2",
+      "tone": "flute",
+      "pan": -0.5
+    },
+    {
+      "staffId": "26ccb8f7e4a943e8b2b685e6d8df93fe",
+      "tone": "violin",
+      "pan": -0.36
+    },
+    {
+      "staffId": "4c41118f93c4442692215e883a3c28b5",
+      "tone": "oboe",
+      "pan": -0.25
+    },
+    {
+      "staffId": "51e51f6e31d246328dc957cfa703f8e4",
+      "tone": "viola",
+      "pan": -0.14
+    },
+    {
+      "staffId": "38eaeb3c6aed4a4786d45d8a05e7d41c",
+      "tone": "viola",
+      "pan": -0.04
+    },
+    {
+      "staffId": "5856d69b6a4a4f8b9d15b8370e9f01d4",
+      "tone": "clarinet",
+      "pan": 0.11
+    },
+    {
+      "staffId": "f80f2295c2514795a5042e937e8662f0",
+      "tone": "violin",
+      "pan": 0.22
+    },
+    {
+      "staffId": "fa5c6b2b29b740c28b2a8e1ebd1be52e",
+      "tone": "cello",
+      "pan": 0.35
+    },
+    {
+      "staffId": "824be3639abb4fd28c7819326d446287",
+      "tone": "organ",
+      "pan": 0.49
+    }
+  ],
+  "wet": 0.21,
+  "pedalSensitivity": 0,
+  "overlapMs": 35,
+  "dynamicCurve": [
+    0,
+    0.23,
+    0.49,
+    0.75,
+    1
+  ],
+  "sections": [
+    {
+      "fromBarId": "7dbeba5dd4244fe89016b87e7066d44f",
+      "toBarId": "4e96c4549cdf42b0815aa5c19af84868",
+      "gainDb": -1.6
+    },
+    {
+      "fromBarId": "b25dd8560f2549389dd4095cb5b97e28",
+      "toBarId": "32db78f65a134282996f0fdbfab778b7",
+      "gainDb": -0.3
+    },
+    {
+      "fromBarId": "02d8d98447fc4ed8b451c07e5af63109",
+      "toBarId": "eb48b784470f48f5aaee5473d6f727ec",
+      "gainDb": 0.5
+    },
+    {
+      "fromBarId": "ed5e65e16df043b9a7c9af3352f846c9",
+      "toBarId": "4fff5f8dcb0a44e0988c86de87133494",
+      "gainDb": -0.5
+    },
+    {
+      "fromBarId": "be0f30806a2840d187900b02fc909d26",
+      "toBarId": "cea61db3c6084244affb8b6fcb0bbee3",
+      "gainDb": 0.2
+    },
+    {
+      "fromBarId": "4c6fa99f7d164967b9add16094bb4b3f",
+      "toBarId": "4aa0184b331f4b0585be2d8dbe9d1c29",
+      "gainDb": 0.9
+    },
+    {
+      "fromBarId": "758987e9ec1c42699623a5be3c2eb9cc",
+      "toBarId": "e85c276a99f14cea8d61ade94b5864cf",
+      "gainDb": 1.2
+    },
+    {
+      "fromBarId": "bd72bb5ca13d4a278e7dd93b35ee1b4e",
+      "toBarId": "e20448419b794c31880cad32c7b84653",
+      "gainDb": -1.1
+    }
+  ]
+}
