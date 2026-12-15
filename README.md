@@ -1,4 +1,4 @@
-# 蓝海合唱团 · 合唱练习台 V3.0.0
+# 蓝海合唱团 · 合唱练习台 V3.2.1
 
 离线合唱练习与制谱工作台，纯静态前端：原生 HTML / CSS / JavaScript，配 Verovio 排版与 Web Audio 播放。
 `web/` 是可直接运行的完整应用，不需要构建步骤。
@@ -17,7 +17,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `web/` | 应用本体：`catalog.json` 曲库索引、`scores/` 乐谱、`samples/` 音源、`originals/` 原件图、`vendor/` 第三方库、`CODE_MAP.md` |
+| `web/` | 应用本体：`catalog.json` 曲库索引、`scores/` 乐谱、`samples/` 音源、`voices/` 视唱练耳与跟唱录音（106 个 mp3，约 236 MB）、`originals/` 原件图、`vendor/` 第三方库、`CODE_MAP.md` |
 | `reference/` | 与 `web/` 对应的溯源副本与构建参考，`.source` 文件未入库 |
 | `docs/` | `VERSIONING.md` 版本治理、`PROOFREADING.md` 校订记录 |
 | `runtime/` | 内置 Node 运行时，`node.exe` 未入库 |
@@ -31,7 +31,7 @@
 
 | 路径 | 体积 | 缺失影响 |
 | --- | --- | --- |
-| `web/originals/**/*.pdf` | 81.5 MB | 克隆后「原谱 PDF / 原件」视图无图可显示，练习与播放不受影响 |
+| `web/originals/**/*.pdf` | 82.1 MB | 克隆后「原谱 PDF / 原件」视图无图可显示，练习与播放不受影响 |
 | `runtime/node.exe` | 83.0 MB | 未装 Node 或 Python 的机器，`Start.bat` 会回退到直接打开 `index.html` |
 | `reference/**/*.source` | 42.6 MB | 仅用于溯源，与 `web/` 下资源内容对应 |
 
@@ -39,7 +39,7 @@
 
 ## 版本
 
-`3.0.0`，与 `web/VERSION` 及 `index.html` 标题一致。
+`3.2.1`，与 `web/VERSION` 及 `index.html` 标题一致。
 
-本仓库当前标记为候选版 `v3.0.0-rc.1`（口径见 `docs/VERSIONING.md`），正式发行另行签认。
-上一版 V2 保留在标签 `v2.0.0`。
+本仓库当前标记为 γ 团内测试版 `v3.2.1-gamma`（口径见 `docs/VERSIONING.md`）。
+更早的版本保留在标签 `v3.0.0-rc.1` 和 `v2.0.0`。

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "songId": "bruin",
+  "style": "lyrical",
+  "tracks": [
+    {"staffId":"S1","tone":"flute","pan":-0.42},
+    {"staffId":"S2","tone":"violin","pan":-0.22},
+    {"staffId":"A","tone":"oboe","pan":-0.06},
+    {"staffId":"T","tone":"clarinet","pan":0.18},
+    {"staffId":"B","tone":"cello","pan":0.37},
+    {"staffId":"PR","tone":"piano","pan":0.13},
+    {"staffId":"PL","tone":"piano","pan":-0.13}
+  ],
+  "wet": 0.19,
+  "pedalSensitivity": 0.55,
+  "overlapMs": 30,
+  "dynamicCurve": [0,0.23,0.5,0.77,1],
+  "sections": [
+    {"fromBarId":"br1","toBarId":"br7","gainDb":-1.4},
+    {"fromBarId":"br8","toBarId":"br16","gainDb":-0.6},
+    {"fromBarId":"br17","toBarId":"br26","gainDb":0.5},
+    {"fromBarId":"br27","toBarId":"br30","gainDb":-1.1},
+    {"fromBarId":"br31","toBarId":"br38","gainDb":-0.2},
+    {"fromBarId":"br39","toBarId":"br46","gainDb":0.8},
+    {"fromBarId":"br47","toBarId":"br48","gainDb":-0.4},
+    {"fromBarId":"br49","toBarId":"br57","gainDb":-0.8},
+    {"fromBarId":"br58","toBarId":"br61","gainDb":-1.7}
+  ]
+}

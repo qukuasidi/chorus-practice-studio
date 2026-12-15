@@ -1,10 +1,27 @@
 {
-  "_compile-DCXKxSXU.js": {
-    "file": "assets/compile-DCXKxSXU.js",
+  "_capture-kSmqYmKa.js": {
+    "file": "assets/capture-kSmqYmKa.js",
+    "name": "capture",
+    "imports": [
+      "_compile-BD2_1IVh.js",
+      "_tempo-DCx-vBG7.js",
+      "_melody-DAxbyF_0.js"
+    ]
+  },
+  "_compile-BD2_1IVh.js": {
+    "file": "assets/compile-BD2_1IVh.js",
     "name": "compile",
     "imports": [
       "_validate-C9ViX75W.js",
       "_tempo-DCx-vBG7.js"
+    ]
+  },
+  "_concert-B90_dckG.js": {
+    "file": "assets/concert-B90_dckG.js",
+    "name": "concert",
+    "imports": [
+      "_validate-C9ViX75W.js",
+      "_compile-BD2_1IVh.js"
     ]
   },
   "_concert-BnWxgmmP.js": {
@@ -14,44 +31,74 @@
       "_validate-C9ViX75W.js"
     ]
   },
-  "_concert-DGXWob_I.js": {
-    "file": "assets/concert-DGXWob_I.js",
-    "name": "concert",
+  "_excerpts-BJqdlUm6.js": {
+    "file": "assets/excerpts-BJqdlUm6.js",
+    "name": "excerpts",
+    "isDynamicEntry": true,
     "imports": [
-      "_validate-C9ViX75W.js",
-      "_compile-DCXKxSXU.js"
+      "_index-C8mTCuXC.js",
+      "src/adapters/audio/samples.ts",
+      "src/adapters/audio/realtime.ts",
+      "_melody-DAxbyF_0.js",
+      "_tempo-DCx-vBG7.js",
+      "src/app/transport.ts"
+    ],
+    "dynamicImports": [
+      "src/ui/workbench.ts",
+      "src/ui/piano.ts",
+      "src/adapters/audio/piano.ts",
+      "src/bootstrap/workbenchVoice.ts"
     ]
   },
-  "_geometry-DbLkvCfe.js": {
-    "file": "assets/geometry-DbLkvCfe.js",
+  "_geometry-BmKEPdCt.js": {
+    "file": "assets/geometry-BmKEPdCt.js",
     "name": "geometry"
   },
-  "_graph-wMkxs7Pk.js": {
-    "file": "assets/graph-wMkxs7Pk.js",
-    "name": "graph",
+  "_geometry-CdVPWv8-.js": {
+    "file": "assets/geometry-CdVPWv8-.js",
+    "name": "geometry",
     "imports": [
-      "_tempo-DCx-vBG7.js"
+      "_geometry-BmKEPdCt.js"
     ]
   },
-  "_history-B3-aXn3r.js": {
-    "file": "assets/history-B3-aXn3r.js",
+  "_graph-CLCQXm9S.js": {
+    "file": "assets/graph-CLCQXm9S.js",
+    "name": "graph",
+    "imports": [
+      "_tempo-DCx-vBG7.js",
+      "src/adapters/audio/voices.ts"
+    ]
+  },
+  "_history-CVOAFYLx.js": {
+    "file": "assets/history-CVOAFYLx.js",
     "name": "history",
     "imports": [
       "_score-DbI_XDu8.js",
-      "_compile-DCXKxSXU.js",
+      "_compile-BD2_1IVh.js",
       "_tempo-DCx-vBG7.js",
       "_validate-C9ViX75W.js",
-      "_model-D0hCxo8n.js"
+      "_model-BJiXRsT-.js"
     ]
   },
-  "_index-CAjOJe5A.css": {
-    "file": "assets/index-CAjOJe5A.css",
-    "src": "_index-CAjOJe5A.css"
+  "_homework-DdLn3L2O.js": {
+    "file": "assets/homework-DdLn3L2O.js",
+    "name": "homework",
+    "imports": [
+      "_graph-CLCQXm9S.js",
+      "_capture-kSmqYmKa.js",
+      "_tempo-DCx-vBG7.js"
+    ]
   },
-  "_index-aE6NvqjV.js": {
-    "file": "assets/index-aE6NvqjV.js",
+  "_index-1vynsA3x.css": {
+    "file": "assets/index-1vynsA3x.css",
+    "src": "_index-1vynsA3x.css"
+  },
+  "_index-C8mTCuXC.js": {
+    "file": "assets/index-C8mTCuXC.js",
     "name": "index",
     "dynamicImports": [
+      "src/ui/reading.ts",
+      "_excerpts-BJqdlUm6.js",
       "src/adapters/storage/projects.ts",
       "src/ui/files.ts",
       "src/adapters/exchange/xml.ts",
@@ -65,24 +112,55 @@
       "src/adapters/audio/samples.ts",
       "src/app/transport.ts",
       "src/app/editor.ts",
+      "src/ui/piano.ts",
+      "src/adapters/audio/piano.ts",
       "src/app/editor.ts",
       "src/adapters/audio/realtime.ts",
       "src/adapters/audio/samples.ts",
       "src/app/transport.ts",
-      "src/ui/practice.ts",
+      "src/bootstrap/practice.ts",
+      "src/adapters/audio/voices.ts",
       "src/app/editor.ts",
       "src/app/editor.ts",
       "src/ui/reading.ts"
     ],
     "css": [
-      "assets/index-CAjOJe5A.css"
+      "assets/index-1vynsA3x.css"
     ]
   },
-  "_model-D0hCxo8n.js": {
-    "file": "assets/model-D0hCxo8n.js",
+  "_layout-wAc8wSbb.js": {
+    "file": "assets/layout-wAc8wSbb.js",
+    "name": "layout",
+    "imports": [
+      "_source-C27WTr_T.js"
+    ]
+  },
+  "_melody-DAxbyF_0.js": {
+    "file": "assets/melody-DAxbyF_0.js",
+    "name": "melody",
+    "imports": [
+      "_compile-BD2_1IVh.js"
+    ]
+  },
+  "_model-BJiXRsT-.js": {
+    "file": "assets/model-BJiXRsT-.js",
     "name": "model",
     "imports": [
       "_validate-C9ViX75W.js"
+    ]
+  },
+  "_panorama-BulaTYA9.js": {
+    "file": "assets/panorama-BulaTYA9.js",
+    "name": "panorama",
+    "imports": [
+      "_geometry-CdVPWv8-.js"
+    ]
+  },
+  "_report-LIIBZhGE.js": {
+    "file": "assets/report-LIIBZhGE.js",
+    "name": "report",
+    "imports": [
+      "_capture-kSmqYmKa.js"
     ]
   },
   "_score-DbI_XDu8.js": {
@@ -107,60 +185,104 @@
       "_validate-C9ViX75W.js"
     ]
   },
-  "_tools-cmNeSrRw.js": {
-    "file": "assets/tools-cmNeSrRw.js",
+  "_tools-CLHLTwtj.js": {
+    "file": "assets/tools-CLHLTwtj.js",
     "name": "tools",
     "imports": [
-      "_index-aE6NvqjV.js"
+      "_index-C8mTCuXC.js"
     ]
   },
   "_validate-C9ViX75W.js": {
     "file": "assets/validate-C9ViX75W.js",
     "name": "validate"
   },
+  "_workbenchSinging-T9bzhWAu.js": {
+    "file": "assets/workbenchSinging-T9bzhWAu.js",
+    "name": "workbenchSinging",
+    "imports": [
+      "_excerpts-BJqdlUm6.js",
+      "_tempo-DCx-vBG7.js"
+    ]
+  },
+  "src/adapters/audio/assessment.ts": {
+    "file": "assets/assessment-BOZ9hoRs.js",
+    "name": "assessment",
+    "src": "src/adapters/audio/assessment.ts",
+    "isEntry": true,
+    "imports": [
+      "_capture-kSmqYmKa.js",
+      "_report-LIIBZhGE.js",
+      "_compile-BD2_1IVh.js",
+      "_validate-C9ViX75W.js",
+      "_tempo-DCx-vBG7.js",
+      "_melody-DAxbyF_0.js"
+    ]
+  },
+  "src/adapters/audio/piano.ts": {
+    "file": "assets/piano-NTJ__75b.js",
+    "name": "piano",
+    "src": "src/adapters/audio/piano.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/adapters/audio/samples.ts",
+      "_index-C8mTCuXC.js"
+    ]
+  },
   "src/adapters/audio/realtime.ts": {
-    "file": "assets/realtime-Das17t9b.js",
+    "file": "assets/realtime-BonhMhIt.js",
     "name": "realtime",
     "src": "src/adapters/audio/realtime.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_graph-wMkxs7Pk.js",
+      "_graph-CLCQXm9S.js",
       "_tempo-DCx-vBG7.js",
+      "src/adapters/audio/voices.ts",
+      "_index-C8mTCuXC.js",
       "_validate-C9ViX75W.js"
     ]
   },
   "src/adapters/audio/samples.ts": {
-    "file": "assets/samples-hEH2RONc.js",
+    "file": "assets/samples-CRPpyT9Q.js",
     "name": "samples",
     "src": "src/adapters/audio/samples.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_index-aE6NvqjV.js"
+      "_index-C8mTCuXC.js"
+    ]
+  },
+  "src/adapters/audio/voices.ts": {
+    "file": "assets/voices-BUCURvF2.js",
+    "name": "voices",
+    "src": "src/adapters/audio/voices.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-C8mTCuXC.js"
     ]
   },
   "src/adapters/audio/wav.ts": {
-    "file": "assets/wav-Ct-kRA7S.js",
+    "file": "assets/wav-CFn0fJAm.js",
     "name": "wav",
     "src": "src/adapters/audio/wav.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_graph-wMkxs7Pk.js",
+      "_graph-CLCQXm9S.js",
       "src/adapters/audio/samples.ts",
       "_tempo-DCx-vBG7.js",
       "_validate-C9ViX75W.js",
-      "_index-aE6NvqjV.js"
+      "src/adapters/audio/voices.ts",
+      "_index-C8mTCuXC.js"
     ]
   },
   "src/adapters/exchange/archive.ts": {
-    "file": "assets/archive-5ZM4rYxS.js",
+    "file": "assets/archive-CkWCyOe0.js",
     "name": "archive",
     "src": "src/adapters/exchange/archive.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_model-D0hCxo8n.js",
-      "_history-B3-aXn3r.js",
-      "_compile-DCXKxSXU.js",
-      "_index-aE6NvqjV.js",
+      "_model-BJiXRsT-.js",
+      "_history-CVOAFYLx.js",
+      "_compile-BD2_1IVh.js",
+      "_index-C8mTCuXC.js",
       "src/adapters/exchange/mxl.ts",
       "src/adapters/exchange/xml.ts",
       "_validate-C9ViX75W.js",
@@ -175,18 +297,18 @@
     "isDynamicEntry": true
   },
   "src/adapters/exchange/xml.ts": {
-    "file": "assets/xml-DzBhqGmo.js",
+    "file": "assets/xml-CbA5LbrK.js",
     "name": "xml",
     "src": "src/adapters/exchange/xml.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_model-D0hCxo8n.js",
+      "_model-BJiXRsT-.js",
       "_score-DbI_XDu8.js",
-      "_history-B3-aXn3r.js",
+      "_history-CVOAFYLx.js",
       "src/adapters/exchange/mxl.ts",
       "_validate-C9ViX75W.js",
       "_tempo-DCx-vBG7.js",
-      "_compile-DCXKxSXU.js"
+      "_compile-BD2_1IVh.js"
     ]
   },
   "src/adapters/storage/projects.ts": {
@@ -196,35 +318,101 @@
     "isDynamicEntry": true
   },
   "src/app/editor.ts": {
-    "file": "assets/editor-DxlmY39g.js",
+    "file": "assets/editor-DGUeQWDE.js",
     "name": "editor",
     "src": "src/app/editor.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_history-B3-aXn3r.js",
-      "_model-D0hCxo8n.js",
+      "_history-CVOAFYLx.js",
+      "_model-BJiXRsT-.js",
       "_concert-BnWxgmmP.js",
-      "_concert-DGXWob_I.js",
+      "_concert-B90_dckG.js",
+      "_geometry-BmKEPdCt.js",
       "_score-DbI_XDu8.js",
       "_tempo-DCx-vBG7.js",
       "_validate-C9ViX75W.js",
-      "_compile-DCXKxSXU.js"
+      "_compile-BD2_1IVh.js"
     ]
   },
   "src/app/transport.ts": {
-    "file": "assets/transport-3Gi_3Khe.js",
+    "file": "assets/transport-YvnGDrT8.js",
     "name": "transport",
     "src": "src/app/transport.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_compile-DCXKxSXU.js",
-      "_concert-DGXWob_I.js",
+      "_compile-BD2_1IVh.js",
+      "_concert-B90_dckG.js",
       "_tempo-DCx-vBG7.js",
       "_validate-C9ViX75W.js"
     ]
   },
+  "src/bootstrap/homework.ts": {
+    "file": "assets/homework-Dd0iDCPN.js",
+    "name": "homework",
+    "src": "src/bootstrap/homework.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_homework-DdLn3L2O.js",
+      "_index-C8mTCuXC.js",
+      "_tempo-DCx-vBG7.js",
+      "_layout-wAc8wSbb.js",
+      "_panorama-BulaTYA9.js",
+      "_geometry-BmKEPdCt.js",
+      "_capture-kSmqYmKa.js",
+      "_report-LIIBZhGE.js",
+      "_graph-CLCQXm9S.js",
+      "src/adapters/audio/voices.ts",
+      "_validate-C9ViX75W.js",
+      "_source-C27WTr_T.js",
+      "_geometry-CdVPWv8-.js",
+      "_compile-BD2_1IVh.js",
+      "_melody-DAxbyF_0.js"
+    ]
+  },
+  "src/bootstrap/practice.ts": {
+    "file": "assets/practice-DowKgqBs.js",
+    "name": "practice",
+    "src": "src/bootstrap/practice.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-C8mTCuXC.js",
+      "_panorama-BulaTYA9.js",
+      "_layout-wAc8wSbb.js",
+      "_geometry-CdVPWv8-.js",
+      "_tools-CLHLTwtj.js",
+      "_geometry-BmKEPdCt.js",
+      "_source-C27WTr_T.js",
+      "_validate-C9ViX75W.js"
+    ],
+    "dynamicImports": [
+      "src/bootstrap/homework.ts"
+    ]
+  },
+  "src/bootstrap/workbenchVoice.ts": {
+    "file": "assets/workbenchVoice-BFpb9sfX.js",
+    "name": "workbenchVoice",
+    "src": "src/bootstrap/workbenchVoice.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/adapters/audio/samples.ts",
+      "_homework-DdLn3L2O.js",
+      "_capture-kSmqYmKa.js",
+      "_workbenchSinging-T9bzhWAu.js",
+      "_tempo-DCx-vBG7.js",
+      "_index-C8mTCuXC.js",
+      "_graph-CLCQXm9S.js",
+      "src/adapters/audio/voices.ts",
+      "_compile-BD2_1IVh.js",
+      "_validate-C9ViX75W.js",
+      "_melody-DAxbyF_0.js",
+      "_excerpts-BJqdlUm6.js",
+      "src/adapters/audio/realtime.ts",
+      "src/app/transport.ts",
+      "_concert-B90_dckG.js"
+    ]
+  },
   "src/foundation.ts": {
-    "file": "assets/foundation-CFaUyAVJ.js",
+    "file": "assets/foundation-BphVNjvI.js",
     "name": "foundation",
     "src": "src/foundation.ts",
     "isEntry": true,
@@ -234,71 +422,119 @@
       "_score-DbI_XDu8.js",
       "_concert-BnWxgmmP.js",
       "_source-C27WTr_T.js",
-      "_compile-DCXKxSXU.js",
-      "_concert-DGXWob_I.js"
+      "_compile-BD2_1IVh.js",
+      "_concert-B90_dckG.js"
     ]
   },
   "src/ui/files.ts": {
-    "file": "assets/files-BKz5atFW.js",
+    "file": "assets/files-vTApWnGQ.js",
     "name": "files",
     "src": "src/ui/files.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_index-aE6NvqjV.js",
-      "_geometry-DbLkvCfe.js"
+      "_index-C8mTCuXC.js",
+      "_geometry-CdVPWv8-.js",
+      "_geometry-BmKEPdCt.js"
     ]
   },
   "src/ui/mine.ts": {
-    "file": "assets/mine-DY3dCA6r.js",
+    "file": "assets/mine-Z08wBZST.js",
     "name": "mine",
     "src": "src/ui/mine.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_index-aE6NvqjV.js",
-      "_model-D0hCxo8n.js",
+      "_index-C8mTCuXC.js",
+      "_model-BJiXRsT-.js",
       "_validate-C9ViX75W.js"
     ]
   },
-  "src/ui/practice.ts": {
-    "file": "assets/practice-BQSlpAna.js",
-    "name": "practice",
-    "src": "src/ui/practice.ts",
+  "src/ui/piano.ts": {
+    "file": "assets/piano-JidU7rSF.js",
+    "name": "piano",
+    "src": "src/ui/piano.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_source-C27WTr_T.js",
-      "_index-aE6NvqjV.js",
-      "_geometry-DbLkvCfe.js",
-      "_tools-cmNeSrRw.js",
-      "_validate-C9ViX75W.js"
+      "_index-C8mTCuXC.js"
     ]
   },
   "src/ui/reading.ts": {
-    "file": "assets/reading-DNRVRWLm.js",
+    "file": "assets/reading-DZFjTdSB.js",
     "name": "reading",
     "src": "src/ui/reading.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_index-aE6NvqjV.js"
+      "_index-C8mTCuXC.js"
     ]
   },
   "src/ui/studio.ts": {
-    "file": "assets/studio-Co_Aa7wE.js",
+    "file": "assets/studio-O6lSasYT.js",
     "name": "studio",
     "src": "src/ui/studio.ts",
     "isDynamicEntry": true,
     "imports": [
       "src/app/editor.ts",
-      "_index-aE6NvqjV.js",
-      "_model-D0hCxo8n.js",
-      "_geometry-DbLkvCfe.js",
-      "_tools-cmNeSrRw.js",
-      "_history-B3-aXn3r.js",
+      "_index-C8mTCuXC.js",
+      "_model-BJiXRsT-.js",
+      "_panorama-BulaTYA9.js",
+      "_geometry-CdVPWv8-.js",
+      "_tools-CLHLTwtj.js",
+      "_history-CVOAFYLx.js",
       "_score-DbI_XDu8.js",
       "_tempo-DCx-vBG7.js",
       "_validate-C9ViX75W.js",
-      "_compile-DCXKxSXU.js",
+      "_compile-BD2_1IVh.js",
       "_concert-BnWxgmmP.js",
-      "_concert-DGXWob_I.js"
+      "_concert-B90_dckG.js",
+      "_geometry-BmKEPdCt.js"
+    ]
+  },
+  "src/ui/workbench.ts": {
+    "file": "assets/workbench-Czqw2Hou.js",
+    "name": "workbench",
+    "src": "src/ui/workbench.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_workbenchSinging-T9bzhWAu.js",
+      "_index-C8mTCuXC.js",
+      "_tempo-DCx-vBG7.js",
+      "_layout-wAc8wSbb.js",
+      "_panorama-BulaTYA9.js",
+      "_geometry-BmKEPdCt.js",
+      "_excerpts-BJqdlUm6.js",
+      "src/adapters/audio/samples.ts",
+      "src/adapters/audio/realtime.ts",
+      "_graph-CLCQXm9S.js",
+      "src/adapters/audio/voices.ts",
+      "_validate-C9ViX75W.js",
+      "_melody-DAxbyF_0.js",
+      "_compile-BD2_1IVh.js",
+      "src/app/transport.ts",
+      "_concert-B90_dckG.js",
+      "_source-C27WTr_T.js",
+      "_geometry-CdVPWv8-.js"
+    ],
+    "dynamicImports": [
+      "src/ui/workbenchEar.ts"
+    ]
+  },
+  "src/ui/workbenchEar.ts": {
+    "file": "assets/workbenchEar-DWge5ByO.js",
+    "name": "workbenchEar",
+    "src": "src/ui/workbenchEar.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-C8mTCuXC.js",
+      "_excerpts-BJqdlUm6.js",
+      "src/adapters/audio/samples.ts",
+      "src/adapters/audio/realtime.ts",
+      "_graph-CLCQXm9S.js",
+      "_tempo-DCx-vBG7.js",
+      "_validate-C9ViX75W.js",
+      "src/adapters/audio/voices.ts",
+      "_melody-DAxbyF_0.js",
+      "_compile-BD2_1IVh.js",
+      "src/app/transport.ts",
+      "_concert-B90_dckG.js"
     ]
   }
 }
