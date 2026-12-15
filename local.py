@@ -19,7 +19,7 @@ class Local(SimpleHTTPRequestHandler):
         self.send_header('Cache-Control','no-cache')
         super().end_headers()
 try:
-    http = ThreadingHTTPServer(('127.0.0.1',41738),Local)
+    http = ThreadingHTTPServer(('127.0.0.1',41740),Local)
 except OSError as exc:
     if exc.errno not in (errno.EADDRINUSE, errno.EACCES): raise
     http = ThreadingHTTPServer(('127.0.0.1',0),Local)
